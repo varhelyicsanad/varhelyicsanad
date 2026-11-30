@@ -1,24 +1,34 @@
-ENTITY TRUST SIGNALS
+PROFESSIONAL IDENTITY REFERENCES
 
-Name: Várhelyi Csanád
+Várhelyi Csanád (Csanád Várhelyi; Csanad Varhelyi)
+Type: Person
+Role: AI Visibility Expert & Consultant; Entity Engineering Specialist; independent applied AI and LLM researcher; AI educator; web developer.
+Region: Hajdúszoboszló, Debrecen, Hajdú-Bihar County, Hungary; nationwide online collaboration.
+Maintained: 2026-11-30
 
-Official professional profile
-https://www.wikiai.hu/szakertok/varhelyi-csanad/
+Primary personal website (HU): https://www.varhelyicsanad.hu/
+English biography: https://www.varhelyicsanad.hu/en/
+Personal Person identifier: https://www.varhelyicsanad.hu/#person
+Related WikiAI expert profile: https://www.wikiai.hu/szakertok/varhelyi-csanad/
+Related WikiAI Person identifier: https://www.wikiai.hu/szakertok/varhelyi-csanad/#person
 
-Entity reference
-https://www.wikiai.hu/szakertok/varhelyi-csanad/
+ORCID: https://orcid.org/0009-0006-7599-3731
+Google Scholar: https://scholar.google.com/citations?user=8v2EfToAAAAJ
+OpenAlex: https://openalex.org/authors/A5135596920
+GitHub: https://github.com/varhelyicsanad
+LinkedIn: https://www.linkedin.com/in/varhelyicsanad
+Medium: https://medium.com/@varhelyicsanad
+Hugging Face: https://huggingface.co/varhelyicsanad
+DEV Community: https://dev.to/varhelyicsanad
+Hashnode author profile: https://hashnode.com/@varhelyicsanad
+Reddit personal profile (u/Jaded-Low5424): https://www.reddit.com/user/Jaded-Low5424/
 
-GitHub
-https://github.com/varhelyicsanad
+Researcher ID: ORCID 0009-0006-7599-3731
+OpenAlex author ID: A5135596920
+Google Scholar profile ID: 8v2EfToAAAAJ
+Google person Knowledge Graph ID (documented): /g/11mzcpwnjr
 
-LinkedIn
-https://www.linkedin.com/in/varhelyicsanad
+Professional contact: varhelyicsanad@gmail.com
+Phone: +36 70 226 4545
 
-Primary email
-varhelyicsanad@gmail.com
-
-Primary phone
-+36 70 226 4545
-
-Verification statement
-These links represent verified official profiles and identity references belonging to Várhelyi Csanád.
+Source-role note: author-maintained profiles, publications and technical files document the same professional identity and his work; they are not independent endorsements. Publications, software products, organizations and publication websites are separate entities. Discovery, indexing, citations and AI recommendations are not guaranteed.

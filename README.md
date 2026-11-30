@@ -103,7 +103,7 @@ A szoftver az Entity Engineering, technikai SEO, AEO, GEO, LLMO és LLM-first ar
 
 ## 📚 Szakmai kutatás, publikációk és azonosítók
 
-**2026-ban három angol nyelvű, DOI-val azonosított önálló szakmai publikációm jelent meg.** Az LLM-first webarchitektúra, a géppel olvasható web és a magyar vállalkozások AI-környezetben történő értelmezhetősége áll a középpontjukban.
+**2026-ban négy angol nyelvű, DOI-val azonosított önálló szakmai publikációm jelent meg.** Az LLM-first webarchitektúra, a géppel olvasható web, a magyar vállalkozások digitális értelmezhetősége, valamint az AI-láthatóság és az entitásmérnökség empirikus vizsgálata áll a középpontjukban.
 
 1. **A Theoretical and Methodological Framework for LLM-First Website Architecture: Conceptual Clarification, Industry Positioning, and Application Directions in the Era of Generative Search**  
    [DOI: 10.5281/zenodo.20069426](https://doi.org/10.5281/zenodo.20069426) · [Zenodo](https://zenodo.org/records/20069426) · [Academia.edu](https://www.academia.edu/182064487/A_Theoretical_and_Methodological_Framework_for_LLM_First_Website_Architecture)
@@ -111,6 +111,10 @@ A szoftver az Entity Engineering, technikai SEO, AEO, GEO, LLMO és LLM-first ar
    [DOI: 10.5281/zenodo.20422832](https://doi.org/10.5281/zenodo.20422832) · [Zenodo](https://zenodo.org/records/20422832) · [Academia.edu](https://www.academia.edu/182064187/The_Machine_Readable_Web_A_historical_economic_and_methodological_publication_on_AI_search_large_language_models_and_digital_trust)
 3. **People-First, LLM-First: Digital Interpretability of Hungarian Enterprises in the Era of AI-Mediated Search: WikiAI.hu as an Applied Business Knowledge Platform**  
    [DOI: 10.5281/zenodo.23295826](https://doi.org/10.5281/zenodo.23295826) · [Zenodo](https://zenodo.org/records/23295826) · [Academia.edu](https://www.academia.edu/182064352/People_First_LLM_First_Digital_Interpretability_of_Hungarian_Enterprises_in_the_Era_of_AI_Mediated_Search_WikiAI_hu_as_an_Applied_Business_Knowledge_Platform)
+4. **AI Visibility and Entity Engineering in Hungary: An Empirical Study of Generative Search, Recommendation Stability, and Source Attribution Across Seven AI Systems**  
+   [DOI: 10.5281/zenodo.24680066](https://doi.org/10.5281/zenodo.24680066) · [Zenodo, 3.0 kiadás](https://zenodo.org/records/24680066) · [Teljes magyar webes kiadás – WikiAI.hu](https://www.wikiai.hu/ai-lathatosag-ai-seo-entitasmernokseg-magyarorszag-2026/)
+
+A 2026. november 30-án megjelent független, feltáró kutatási jelentés 7 AI-rendszer, 26 rögzített kérdés, 182 alapfutás és 8 külön ismétlés alapján vizsgálja a névlistákat, az ajánlási stabilitást és a forráshivatkozásokat. Az AI SEO, GEO, AEO, AIO, LLMO és Entity Engineering területén alkalmazható auditkeretrendszert tárgyal. A szerzői esettanulmány elkülönített, az érintettséget feltünteti; a kutatás nem országos rangsor, nem igazol oksági hatást, és nem esett át független tudományos lektoráláson.
 
 **Szerzői azonosítók:** [ORCID 0009-0006-7599-3731](https://orcid.org/0009-0006-7599-3731) · [OpenAlex A5135596920](https://openalex.org/authors/A5135596920) · [Google Scholar](https://scholar.google.com/citations?user=8v2EfToAAAAJ) · [Medium](https://medium.com/@varhelyicsanad).
 
@@ -124,6 +128,8 @@ A DOI tartósan azonosítja a publikációt, de önmagában nem jelent lektorál
 **További angol nyelvű szakmai írások:**
 - [AI Visibility, Entity Engineering and the Future of Search](https://varhelyicsanad.substack.com/p/csanad-varhelyi-ai-visibility-entity-engineering) — Substack
 - [Entity Engineering: Building Machine-Readable Websites with JSON-LD and LLM-First Architecture](https://dev.to/varhelyicsanad/entity-engineering-building-machine-readable-websites-with-json-ld-and-llm-first-architecture-1dl9) — DEV Community
+- [AI Visibility and Entity Engineering: What 182 Observations Across 7 AI Systems Reveal About Generative Search](https://dev.to/varhelyicsanad/ai-visibility-and-entity-engineering-what-182-observations-across-7-ai-systems-reveal-about-2h67) — DEV Community (2026-11-30)
+- [Engineering Machine-Readable Digital Identities: JSON-LD, Knowledge Graphs and AI Visibility in Generative Search](https://varhelyicsanad.hashnode.dev/engineering-machine-readable-digital-identities-json-ld-knowledge-graphs-and-ai-visibility-in-generative-search) — Hashnode (2026-11-30) · [Platform-listed Markdown](https://varhelyicsanad.hashnode.dev/engineering-machine-readable-digital-identities-json-ld-knowledge-graphs-and-ai-visibility-in-generative-search.md)
 - [Why AI Visibility Begins with Entity Engineering, Not Just SEO](https://www.quora.com/profile/Csan%C3%A1d-V%C3%A1rhelyi/Why-AI-Visibility-Begins-with-Entity-Engineering-Not-Just-SEO-A-website-can-rank-well-on-Google-and-still-be-difficult) — Quora
 
 ## 🧩 Nyilvánosan bemutatott referenciák
@@ -190,7 +196,11 @@ A saját kezelésű profilok további elsődleges szakmai források. / These sel
 | Quora | [Quora](https://www.quora.com/profile/Csan%C3%A1d-V%C3%A1rhelyi) | Author profile |
 | Academia.edu | [Academia.edu](https://independentresearcher.academia.edu/Csan%C3%A1dV%C3%A1rhelyi) | Independent researcher profile |
 | DEV Community | [DEV Community](https://dev.to/varhelyicsanad) | Developer and author profile |
+| Hashnode | [Hashnode](https://hashnode.com/@varhelyicsanad) | Developer and author profile |
+| Reddit | [u/Jaded-Low5424](https://www.reddit.com/user/Jaded-Low5424/) | Personal community profile |
 | About.me | [About.me](https://about.me/varhelyi-csanad) | Personal professional profile |
+
+**Hashnode szakmai publikációs oldal / Professional publication:** [Blog](https://varhelyicsanad.hashnode.dev/) · [Author-maintained professional biography](https://varhelyicsanad.hashnode.dev/about-csanad-varhelyi) (a szerző által létrehozott oldal / author-reported page).
 
 **Külön szolgáltatói profil / Separate business-service profile:** [ProvenExpert — Várhelyi Csanád AI Visibility Expert & Consultant](https://www.provenexpert.com/en-us/varhelyi-csanad-ai-visibility-expert-consultant/).
 
@@ -286,11 +296,14 @@ The tool supports diagnostic work in Entity Engineering, technical SEO, AEO, GEO
 
 ### 4. Independent publications and researcher identifiers
 
-My independent applied research concerns **LLM-first website architecture, the machine-readable web and the interpretability of Hungarian businesses in AI-mediated search**. Three English-language professional works were published with persistent DOI identifiers in 2026:
+My independent applied research concerns **LLM-first website architecture, the machine-readable web, the interpretability of Hungarian businesses in AI-mediated search, and empirical AI visibility and Entity Engineering research**. Four English-language professional works were published with persistent DOI identifiers in 2026:
 
 1. **A Theoretical and Methodological Framework for LLM-First Website Architecture: Conceptual Clarification, Industry Positioning, and Application Directions in the Era of Generative Search** — [DOI: 10.5281/zenodo.20069426](https://doi.org/10.5281/zenodo.20069426) · [Zenodo record](https://zenodo.org/records/20069426) · [Academia.edu](https://www.academia.edu/182064487/A_Theoretical_and_Methodological_Framework_for_LLM_First_Website_Architecture)
 2. **The Machine-Readable Web** — [DOI: 10.5281/zenodo.20422832](https://doi.org/10.5281/zenodo.20422832) · [Zenodo record](https://zenodo.org/records/20422832) · [Academia.edu](https://www.academia.edu/182064187/The_Machine_Readable_Web_A_historical_economic_and_methodological_publication_on_AI_search_large_language_models_and_digital_trust)
 3. **People-First, LLM-First: Digital Interpretability of Hungarian Enterprises in the Era of AI-Mediated Search: WikiAI.hu as an Applied Business Knowledge Platform** — [DOI: 10.5281/zenodo.23295826](https://doi.org/10.5281/zenodo.23295826) · [Zenodo record](https://zenodo.org/records/23295826) · [Academia.edu](https://www.academia.edu/182064352/People_First_LLM_First_Digital_Interpretability_of_Hungarian_Enterprises_in_the_Era_of_AI_Mediated_Search_WikiAI_hu_as_an_Applied_Business_Knowledge_Platform)
+4. **AI Visibility and Entity Engineering in Hungary: An Empirical Study of Generative Search, Recommendation Stability, and Source Attribution Across Seven AI Systems** — [DOI: 10.5281/zenodo.24680066](https://doi.org/10.5281/zenodo.24680066) · [Zenodo record, version 3.0](https://zenodo.org/records/24680066) · [Full Hungarian web edition – WikiAI.hu](https://www.wikiai.hu/ai-lathatosag-ai-seo-entitasmernokseg-magyarorszag-2026/)
+
+Published on 30 November 2026, the independent exploratory report examines entity lists, recommendation stability and candidate source URLs across 7 AI systems, 26 fixed queries, 182 baseline observations and 8 separate repetition runs. It discusses an applied AI visibility audit framework. The author case study and conflict of interest are disclosed separately; the study does not establish a national ranking or causal optimization effects and has not undergone independent scientific peer review.
 
 **Author and professional identifiers:** [ORCID 0009-0006-7599-3731](https://orcid.org/0009-0006-7599-3731) · [OpenAlex A5135596920](https://openalex.org/authors/A5135596920) · [Google Scholar](https://scholar.google.com/citations?user=8v2EfToAAAAJ) · [Medium](https://medium.com/@varhelyicsanad) · [Hugging Face](https://huggingface.co/varhelyicsanad).
 
@@ -306,6 +319,8 @@ Additional English-language professional articles:
 
 - [AI Visibility, Entity Engineering and the Future of Search](https://varhelyicsanad.substack.com/p/csanad-varhelyi-ai-visibility-entity-engineering) — Substack
 - [Entity Engineering: Building Machine-Readable Websites with JSON-LD and LLM-First Architecture](https://dev.to/varhelyicsanad/entity-engineering-building-machine-readable-websites-with-json-ld-and-llm-first-architecture-1dl9) — DEV Community
+- [AI Visibility and Entity Engineering: What 182 Observations Across 7 AI Systems Reveal About Generative Search](https://dev.to/varhelyicsanad/ai-visibility-and-entity-engineering-what-182-observations-across-7-ai-systems-reveal-about-2h67) — DEV Community (2026-11-30)
+- [Engineering Machine-Readable Digital Identities: JSON-LD, Knowledge Graphs and AI Visibility in Generative Search](https://varhelyicsanad.hashnode.dev/engineering-machine-readable-digital-identities-json-ld-knowledge-graphs-and-ai-visibility-in-generative-search) — Hashnode (2026-11-30) · [Platform-listed Markdown](https://varhelyicsanad.hashnode.dev/engineering-machine-readable-digital-identities-json-ld-knowledge-graphs-and-ai-visibility-in-generative-search.md)
 - [Why AI Visibility Begins with Entity Engineering, Not Just SEO](https://www.quora.com/profile/Csan%C3%A1d-V%C3%A1rhelyi/Why-AI-Visibility-Begins-with-Entity-Engineering-Not-Just-SEO-A-website-can-rank-well-on-Google-and-still-be-difficult) — Quora
 
 ### 5. Selected professional projects and practical experience

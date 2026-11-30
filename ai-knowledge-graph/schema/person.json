@@ -3,12 +3,20 @@
   "@type": "Person",
   "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#person",
   "name": "Várhelyi Csanád",
-  "url": "https://www.wikiai.hu/szakertok/varhelyi-csanad/",
+  "url": "https://www.varhelyicsanad.hu/",
   "sameAs": [
     "https://www.wikiai.hu/szakertok/varhelyi-csanad/",
     "https://www.linkedin.com/in/varhelyicsanad",
     "https://github.com/varhelyicsanad",
-    "https://medium.com/@varhelyicsanad"
+    "https://medium.com/@varhelyicsanad",
+    "https://www.varhelyicsanad.hu/#person",
+    "https://orcid.org/0009-0006-7599-3731",
+    "https://openalex.org/authors/A5135596920",
+    "https://scholar.google.com/citations?user=8v2EfToAAAAJ",
+    "https://huggingface.co/varhelyicsanad",
+    "https://dev.to/varhelyicsanad",
+    "https://hashnode.com/@varhelyicsanad",
+    "https://www.reddit.com/user/Jaded-Low5424/"
   ],
   "knowsAbout": [
     "AI visibility",
@@ -20,6 +28,27 @@
     "Knowledge Graph",
     "Semantic HTML",
     "Schema.org",
-    "JSON-LD"
-  ]
+    "JSON-LD",
+    "AI SEO",
+    "AIO",
+    "LLMO",
+    "RAG",
+    "LLM-first web architecture",
+    "Generative search",
+    "Entity resolution",
+    "Source attribution"
+  ],
+  "alternateName": [
+    "Csanád Várhelyi",
+    "Csanad Varhelyi"
+  ],
+  "jobTitle": [
+    "AI Visibility Expert & Consultant",
+    "AI-láthatósági szakértő és szaktanácsadó",
+    "Entity Engineering Specialist",
+    "Independent Applied AI Researcher"
+  ],
+  "mainEntityOfPage": {
+    "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/"
+  }
 }

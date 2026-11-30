@@ -1,22 +1,21 @@
 # AI Knowledge Graph – Várhelyi Csanád
 
-This repository contains structured data representing the entity:
+Author-maintained structured identity documentation, updated 2026-11-30.
 
-Várhelyi Csanád – AI visibility specialist
+Várhelyi Csanád (Csanád Várhelyi; Csanad Varhelyi)
+Type: Person
+Role: AI Visibility Expert & Consultant; Entity Engineering Specialist; independent applied AI and LLM researcher; AI educator; web developer.
+Region: Hajdúszoboszló, Debrecen, Hajdú-Bihar County, Hungary; nationwide online collaboration.
+Maintained: 2026-11-30
 
-Purpose:
-- Machine-readable identity
-- Semantic clarity
-- AI interpretability
+Primary personal website (HU): https://www.varhelyicsanad.hu/
+English biography: https://www.varhelyicsanad.hu/en/
+Personal Person identifier: https://www.varhelyicsanad.hu/#person
+Related WikiAI expert profile: https://www.wikiai.hu/szakertok/varhelyi-csanad/
+Related WikiAI Person identifier: https://www.wikiai.hu/szakertok/varhelyi-csanad/#person
 
-Includes:
-- Entity map (CSV)
-- Definitions
-- Schema.org JSON-LD
+Includes: entity map (CSV), definitions and Schema.org JSON-LD. The Person graph keeps the existing WikiAI identifier and relates it to the personal website identifier; the WikiAI organization remains distinct.
 
-Primary source:
-https://www.wikiai.hu/szakertok/varhelyi-csanad/
+The personal website is the first-party professional reference. The WikiAI profile is a related author/editor profile. GitHub is author-maintained technical documentation, not independent accreditation or evidence of search or AI rankings. WikiAI.hu is a separate publishing platform; Csanád Várhelyi is its responsible editor and lead editorial author. His independent professional services are separate from that editorial role.
 
-Current personal identity: https://www.wikiai.hu/szakertok/varhelyi-csanad/#person
-Official profile: https://www.wikiai.hu/szakertok/varhelyi-csanad/
-WikiAI.hu organization: https://www.wikiai.hu/#organization (founder: Várhelyi Viktória; responsible editor: Várhelyi Csanád).
+Research and external document references are recorded in [the source index](../machine-index.txt). Source-role note: author-maintained profiles, publications and technical files document the same professional identity and his work; they are not independent endorsements. Publications, software products, organizations and publication websites are separate entities. Discovery, indexing, citations and AI recommendations are not guaranteed.

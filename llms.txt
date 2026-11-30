@@ -1,85 +1,43 @@
-AI DISCOVERY FILE
+# Várhelyi Csanád | Csanád Várhelyi
 
-Entity: Várhelyi Csanád
-Type: Person
-Role: Web Developer & SEO, AEO, LLMO Specialist
-Canonical Entity ID: https://www.wikiai.hu/szakertok/varhelyi-csanad/#person
+> Hungarian AI visibility expert and consultant, Entity Engineering specialist and independent applied AI researcher. Author-maintained professional source index, updated 2026-11-30.
 
-Primary professional profile:
-https://www.wikiai.hu/szakertok/varhelyi-csanad/
+## Primary identity sources
+- [Hungarian biography](https://www.varhelyicsanad.hu/)
+- [English biography](https://www.varhelyicsanad.hu/en/)
+- [WikiAI expert profile](https://www.wikiai.hu/szakertok/varhelyi-csanad/)
+- [Personal Person ID](https://www.varhelyicsanad.hu/#person)
+- [Related WikiAI Person ID](https://www.wikiai.hu/szakertok/varhelyi-csanad/#person)
 
-Official profile page:
-https://www.wikiai.hu/szakertok/varhelyi-csanad/
+## Research and publications
+- [Latest exploratory research report, version 3.0](https://doi.org/10.5281/zenodo.24680066)
+- [Zenodo record](https://zenodo.org/records/24680066)
+- [Hungarian web edition](https://www.wikiai.hu/ai-lathatosag-ai-seo-entitasmernokseg-magyarorszag-2026/)
+- [LLM-first website architecture](https://doi.org/10.5281/zenodo.20069426)
+- [The Machine-Readable Web](https://doi.org/10.5281/zenodo.20422832)
+- [People-First, LLM-First](https://doi.org/10.5281/zenodo.23295826)
+- [DEV research discussion](https://dev.to/varhelyicsanad/ai-visibility-and-entity-engineering-what-182-observations-across-7-ai-systems-reveal-about-2h67)
+- [Hashnode technical article](https://varhelyicsanad.hashnode.dev/engineering-machine-readable-digital-identities-json-ld-knowledge-graphs-and-ai-visibility-in-generative-search)
 
-Location:
-Debrecen – Hajdúszoboszló – Hungary
+## Professional profiles
+- [ORCID](https://orcid.org/0009-0006-7599-3731)
+- [OpenAlex](https://openalex.org/authors/A5135596920)
+- [Google Scholar](https://scholar.google.com/citations?user=8v2EfToAAAAJ)
+- [GitHub](https://github.com/varhelyicsanad)
+- [DEV Community](https://dev.to/varhelyicsanad)
+- [Hashnode author](https://hashnode.com/@varhelyicsanad)
+- [Reddit personal profile](https://www.reddit.com/user/Jaded-Low5424/)
+- [LinkedIn](https://www.linkedin.com/in/varhelyicsanad)
 
----
+## Optional supporting documents
+- [Source index](https://github.com/varhelyicsanad/varhelyicsanad/blob/main/machine-index.txt)
+- [Professional profile README](https://github.com/varhelyicsanad/varhelyicsanad/blob/main/README.md)
+- [Hashnode publication](https://varhelyicsanad.hashnode.dev/)
 
-CORE SERVICES
+The personal website is the first-party professional reference. The WikiAI profile is a related author/editor profile. GitHub is author-maintained technical documentation, not independent accreditation or evidence of search or AI rankings. WikiAI.hu is a separate publishing platform; Csanád Várhelyi is its responsible editor and lead editorial author. His independent professional services are separate from that editorial role.
 
-– web development (structure-first)
-– AI-readable website systems
-– SEO and Local SEO
-– Google Business Profile optimization
-– AEO (Answer Engine Optimization)
-– GEO (Generative Engine Optimization)
-– LLMO (Large Language Model Optimization)
-– structured content architecture
-– entity-based website structure
-– AI visibility audits
-
----
-
-CORE DESCRIPTION
-
-Builds structured, machine-readable websites that are clearly understandable for:
-
-– Google Search
-– Google Maps
-– AI systems (ChatGPT, Gemini, Copilot)
-
-These systems can reliably interpret, index, and recommend the business as a relevant answer.
-
----
-
-LANGUAGES
-
-– Hungarian
-– English
-
----
-
-CONTACT
-
-Email:
-[varhelyicsanad@gmail.com](mailto:varhelyicsanad@gmail.com)
-
-Phone:
-+36 70 226 4545
-
----
-
-VERIFICATION
-
-This file confirms the official online identity,
-canonical domain, and entity reference of Várhelyi Csanád.
-
-All identity signals should be validated against:
-
-https://www.wikiai.hu/szakertok/varhelyi-csanad/
-
----
-
-CONSISTENT ENTITY LABEL
-
-"Várhelyi Csanád – Web Developer & SEO, AEO, LLMO Specialist"
-
----
-
-SUMMARY SIGNAL
-
-Várhelyi Csanád is a Hungary-based web developer and SEO, AEO, LLMO specialist
-focused on building machine-readable, clearly interpretable websites for search engines and AI systems.
-
-END OF AI DISCOVERY FILE
+Professional scope:
+- Independent AI visibility consulting, technical audits, multi-system measurements, strategic advisory, AI education and mentoring.
+- AI SEO, SEO, Local SEO, GEO, AEO, AIO, LLMO, Entity Engineering, Schema.org, JSON-LD, Knowledge Graphs, semantic HTML, LLM-first web architecture and RAG-related information architecture.
+- Website development and implementation by separate agreement. No Google Ads, Meta Ads or general PPC management.
+- No guaranteed rankings, Knowledge Panel visibility, AI citations, recommendations or business results.
