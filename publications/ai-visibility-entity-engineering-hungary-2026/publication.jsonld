@@ -1,0 +1,100 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#person",
+      "name": "Várhelyi Csanád",
+      "alternateName": [
+        "Csanád Várhelyi",
+        "Csanad Varhelyi"
+      ],
+      "url": "https://www.varhelyicsanad.hu/",
+      "sameAs": [
+        "https://www.varhelyicsanad.hu/#person",
+        "https://orcid.org/0009-0006-7599-3731"
+      ]
+    },
+    {
+      "@type": "Report",
+      "@id": "https://zenodo.org/records/24680066#publication",
+      "url": "https://zenodo.org/records/24680066",
+      "name": "AI Visibility and Entity Engineering in Hungary: An Empirical Study of Generative Search, Recommendation Stability, and Source Attribution Across Seven AI Systems",
+      "author": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#person"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Zenodo",
+        "url": "https://zenodo.org/"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.24680066",
+        "url": "https://doi.org/10.5281/zenodo.24680066"
+      },
+      "sameAs": [
+        "https://doi.org/10.5281/zenodo.24680066",
+        "https://zenodo.org/records/24680066"
+      ],
+      "datePublished": "2026-11-30",
+      "version": "3.0",
+      "inLanguage": "en-US",
+      "genre": [
+        "Independent exploratory empirical research report",
+        "Applied methodological study"
+      ],
+      "description": "One-day purposive study of generative search and AI visibility in Hungary using 26 fixed queries, seven user-facing AI interfaces, 182 baseline run slots and eight separate Q1 repetitions. Includes an explicitly disclosed author case study and a proposed audit framework. Not independently peer reviewed; does not establish representative rankings or causal optimization effects.",
+      "keywords": [
+        "AI visibility",
+        "AI SEO",
+        "generative engine optimization (GEO)",
+        "answer engine optimization (AEO)",
+        "AI optimization (AIO)",
+        "large language model optimization (LLMO)",
+        "entity engineering",
+        "entity resolution",
+        "LLM-first web architecture",
+        "retrieval-augmented generation (RAG)",
+        "information retrieval",
+        "knowledge graphs",
+        "JSON-LD",
+        "Hungary",
+        "AI visibility audit"
+      ],
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "isAccessibleForFree": true,
+      "citation": [
+        "https://doi.org/10.5281/zenodo.20069426",
+        "https://doi.org/10.5281/zenodo.20422832",
+        "https://doi.org/10.5281/zenodo.23295826"
+      ],
+      "workTranslation": {
+        "@id": "https://www.wikiai.hu/ai-lathatosag-ai-seo-entitasmernokseg-magyarorszag-2026/#article"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://www.wikiai.hu/ai-lathatosag-ai-seo-entitasmernokseg-magyarorszag-2026/#article",
+      "url": "https://www.wikiai.hu/ai-lathatosag-ai-seo-entitasmernokseg-magyarorszag-2026/",
+      "name": "AI-láthatóság, AI SEO és entitásmérnökség Magyarországon – 2026",
+      "alternativeHeadline": "Generatív keresés, ajánlási stabilitás és forráshivatkozások: empirikus kutatás és LLM-first auditkeretrendszer",
+      "inLanguage": "hu",
+      "author": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#person"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://www.wikiai.hu/#organization",
+        "name": "WikiAI.hu",
+        "url": "https://www.wikiai.hu/"
+      },
+      "datePublished": "2026-11-30",
+      "translationOfWork": {
+        "@id": "https://zenodo.org/records/24680066#publication"
+      },
+      "description": "Hungarian-language web edition of the same underlying research data version, without a separate DOI."
+    }
+  ]
+}

@@ -10,6 +10,8 @@ Hajdúszoboszló · Debrecen · Hajdú-Bihar · Magyarország | Országos online
 
 **[Magyar szakmai életrajz](https://www.varhelyicsanad.hu/)** · **[English Biography](https://www.varhelyicsanad.hu/en/)** · [WikiAI.hu szakértői profil](https://www.wikiai.hu/szakertok/varhelyi-csanad/) · [LinkedIn](https://www.linkedin.com/in/varhelyicsanad) · [ORCID](https://orcid.org/0009-0006-7599-3731) · [Kapcsolat](mailto:varhelyicsanad@gmail.com)
 
+**[Tudományos és szakmai publikációk / Research publications](publications/README.md)** · [2026-os empirikus AI-láthatósági kutatás / Empirical AI visibility research](publications/ai-visibility-entity-engineering-hungary-2026/README.md) · [DOI 10.5281/zenodo.24680066](https://doi.org/10.5281/zenodo.24680066)
+
 **[AI-láthatósági szaktanácsadás, audit, oktatás és mentorálás](https://www.varhelyicsanad.hu/#tanacsadas)**  
 *Önálló szakértői konzultáció · dokumentált audit · stratégiai döntéstámogatás · külön egyeztetett kivitelezés*
 

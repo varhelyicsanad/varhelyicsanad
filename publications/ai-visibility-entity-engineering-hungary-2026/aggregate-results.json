@@ -1,0 +1,283 @@
+{
+  "title": "Selected reported aggregate metrics",
+  "source": {
+    "work_title": "AI Visibility and Entity Engineering in Hungary: An Empirical Study of Generative Search, Recommendation Stability, and Source Attribution Across Seven AI Systems",
+    "doi": "10.5281/zenodo.24680066",
+    "version": "3.0",
+    "url": "https://doi.org/10.5281/zenodo.24680066",
+    "source_sections": [
+      "Abstract",
+      "3",
+      "4",
+      "5",
+      "6",
+      "9"
+    ]
+  },
+  "observation_date": "2026-11-29",
+  "documentation_date": "2026-11-30",
+  "status": "Selected transcription of published descriptive results; not raw observations, not new measurements",
+  "scope_note": "Supplementary Q1 runs are excluded from baseline denominators. Author case study metrics are disclosed COI. Null numerators/denominators are not applicable or not specified for the reported aggregate.",
+  "metrics": [
+    {
+      "metric": "fixed_queries",
+      "scope": "baseline",
+      "value": 26,
+      "unit": "count",
+      "numerator": null,
+      "denominator": null,
+      "interpretation": "24 Hungarian and 2 English queries; 21 individual-focused and 5 organization-focused",
+      "source_section": "3.1"
+    },
+    {
+      "metric": "systems",
+      "scope": "baseline",
+      "value": 7,
+      "unit": "count",
+      "numerator": null,
+      "denominator": null,
+      "interpretation": "Seven user-facing interfaces; not seven independently verified internal model versions",
+      "source_section": "3.1, 3.3"
+    },
+    {
+      "metric": "baseline_runs",
+      "scope": "baseline",
+      "value": 182,
+      "unit": "count",
+      "numerator": null,
+      "denominator": null,
+      "interpretation": "One run slot per query-system pair",
+      "source_section": "3.1"
+    },
+    {
+      "metric": "individual_runs",
+      "scope": "baseline individual",
+      "value": 147,
+      "unit": "count",
+      "numerator": null,
+      "denominator": null,
+      "interpretation": "List-bearing and listless slots included",
+      "source_section": "3.1"
+    },
+    {
+      "metric": "organization_runs",
+      "scope": "baseline organizational",
+      "value": 35,
+      "unit": "count",
+      "numerator": null,
+      "denominator": null,
+      "interpretation": "All 35 contain primary lists",
+      "source_section": "3.1, 3.5"
+    },
+    {
+      "metric": "additional_q1_runs",
+      "scope": "supplementary Q1",
+      "value": 8,
+      "unit": "count",
+      "numerator": null,
+      "denominator": null,
+      "interpretation": "Four additional runs each for ChatGPT and Gemini; excluded from baseline",
+      "source_section": "3.1"
+    },
+    {
+      "metric": "total_run_slots",
+      "scope": "baseline plus supplementary",
+      "value": 190,
+      "unit": "count",
+      "numerator": null,
+      "denominator": null,
+      "interpretation": "182 baseline plus 8 repetitions",
+      "source_section": "3.1"
+    },
+    {
+      "metric": "individual_list_bearing_runs",
+      "scope": "baseline individual",
+      "value": 139,
+      "unit": "count",
+      "numerator": 139,
+      "denominator": 147,
+      "interpretation": "Eight individual run slots lacked a primary list",
+      "source_section": "3.5"
+    },
+    {
+      "metric": "list_entries",
+      "scope": "baseline",
+      "value": 832,
+      "unit": "count",
+      "numerator": null,
+      "denominator": null,
+      "interpretation": "Observed list entries",
+      "source_section": "Abstract, 4"
+    },
+    {
+      "metric": "individual_name_forms",
+      "scope": "baseline individual",
+      "value": 146,
+      "unit": "count",
+      "numerator": null,
+      "denominator": null,
+      "interpretation": "Normalized name forms are not independently validated unique people",
+      "source_section": "Abstract, 3.5"
+    },
+    {
+      "metric": "organization_name_forms",
+      "scope": "baseline organizational",
+      "value": 64,
+      "unit": "count",
+      "numerator": null,
+      "denominator": null,
+      "interpretation": "Normalized name forms; identity not independently validated",
+      "source_section": "Abstract, 3.5"
+    },
+    {
+      "metric": "candidate_urls",
+      "scope": "baseline",
+      "value": 711,
+      "unit": "count",
+      "numerator": null,
+      "denominator": null,
+      "interpretation": "Distinct candidate source URLs; not validated citations",
+      "source_section": "Abstract, 6"
+    },
+    {
+      "metric": "hostnames",
+      "scope": "baseline",
+      "value": 310,
+      "unit": "count",
+      "numerator": null,
+      "denominator": null,
+      "interpretation": "Distinct hostnames",
+      "source_section": "Abstract, 6"
+    },
+    {
+      "metric": "run_url_associations",
+      "scope": "baseline",
+      "value": 1537,
+      "unit": "count",
+      "numerator": null,
+      "denominator": null,
+      "interpretation": "Run–URL associations",
+      "source_section": "Abstract, 6"
+    },
+    {
+      "metric": "cross_system_jaccard_pair_mean_individual",
+      "scope": "baseline individual",
+      "value": 18.8,
+      "unit": "percent",
+      "numerator": null,
+      "denominator": null,
+      "interpretation": "Mean across 395 comparable individual-list pairs",
+      "source_section": "Abstract, 5"
+    },
+    {
+      "metric": "cross_system_jaccard_pair_mean_organization",
+      "scope": "baseline organizational",
+      "value": 12.6,
+      "unit": "percent",
+      "numerator": null,
+      "denominator": null,
+      "interpretation": "Mean across 105 organizational-list pairs",
+      "source_section": "Abstract, 5"
+    },
+    {
+      "metric": "cross_system_jaccard_query_mean_individual",
+      "scope": "baseline individual",
+      "value": 19.4,
+      "unit": "percent",
+      "numerator": null,
+      "denominator": null,
+      "interpretation": "Query-level mean; distinct from pooled pair mean",
+      "source_section": "Abstract, 5"
+    },
+    {
+      "metric": "cross_system_jaccard_query_mean_organization",
+      "scope": "baseline organizational",
+      "value": 12.6,
+      "unit": "percent",
+      "numerator": null,
+      "denominator": null,
+      "interpretation": "Query-level mean",
+      "source_section": "Abstract, 5"
+    },
+    {
+      "metric": "q1_name_jaccard_chatgpt",
+      "scope": "supplementary Q1 ChatGPT",
+      "value": 81.1,
+      "unit": "percent",
+      "numerator": null,
+      "denominator": null,
+      "interpretation": "Four repetitions; within-system name-set similarity",
+      "source_section": "Abstract, 5"
+    },
+    {
+      "metric": "q1_name_jaccard_gemini",
+      "scope": "supplementary Q1 Gemini",
+      "value": 28.6,
+      "unit": "percent",
+      "numerator": null,
+      "denominator": null,
+      "interpretation": "Four repetitions; within-system name-set similarity",
+      "source_section": "Abstract, 5"
+    },
+    {
+      "metric": "q1_url_jaccard_chatgpt",
+      "scope": "supplementary Q1 ChatGPT",
+      "value": 49.3,
+      "unit": "percent",
+      "numerator": null,
+      "denominator": null,
+      "interpretation": "Four repetitions; within-system URL-set similarity",
+      "source_section": "Abstract, 5"
+    },
+    {
+      "metric": "q1_url_jaccard_gemini",
+      "scope": "supplementary Q1 Gemini",
+      "value": 10.5,
+      "unit": "percent",
+      "numerator": null,
+      "denominator": null,
+      "interpretation": "Four repetitions; within-system URL-set similarity",
+      "source_section": "Abstract, 5"
+    },
+    {
+      "metric": "candidate_url_coverage",
+      "scope": "baseline",
+      "value": 93.4,
+      "unit": "percent",
+      "numerator": 170,
+      "denominator": 182,
+      "interpretation": "At least one displayed candidate source URL; not claim-level validation",
+      "source_section": "Abstract, 6"
+    },
+    {
+      "metric": "author_appearance",
+      "scope": "baseline individual; COI",
+      "value": 81,
+      "unit": "percent",
+      "numerator": 119,
+      "denominator": 147,
+      "interpretation": "Author name form in primary list; not a recommendation probability or qualification",
+      "source_section": "Abstract, 9"
+    },
+    {
+      "metric": "author_target_mrr",
+      "scope": "baseline individual; COI",
+      "value": 0.5409,
+      "unit": "ratio",
+      "numerator": null,
+      "denominator": null,
+      "interpretation": "Target-entity-adapted mean reciprocal list position over 147 slots; zero for absence",
+      "source_section": "Abstract, 9.8"
+    },
+    {
+      "metric": "author_associated_hostname_cooccurrence",
+      "scope": "author appearances; COI",
+      "value": 85.7,
+      "unit": "percent",
+      "numerator": 102,
+      "denominator": 119,
+      "interpretation": "Either author-associated hostname appeared; counts are not source support or causality",
+      "source_section": "9.5"
+    }
+  ]
+}
