@@ -35,6 +35,16 @@ A **WikiAI.hu felelős szerkesztője és vezető szerkesztőségi szerzője**. E
 
 [Magyar szakmai életrajz](https://www.varhelyicsanad.hu/) · [English Biography](https://www.varhelyicsanad.hu/en/) · [Kapcsolódó WikiAI.hu szakértői profil](https://www.wikiai.hu/szakertok/varhelyi-csanad/)
 
+### Szakmai FAQ – 150 kérdés és válasz (magyar)
+
+A [magyar szakmai FAQ](https://www.varhelyicsanad.hu/faq.html) 12 témakörben, 150 kérdéssel és válasszal mutatja be Várhelyi Csanád szakterületeit, módszertanát, szolgáltatásait, kutatásait és a források értelmezését. AI-láthatóság, SEO, Local SEO, GEO, AEO, AIO, LLMO, Entity Engineering, LLM-first webarchitektúra, RAG és audit.
+
+- [Kanonikus HTML](https://www.varhelyicsanad.hu/faq.html) – elsődleges szerzői forrás.
+- [Markdown a személyes webhelyen](https://www.varhelyicsanad.hu/faq.md) – teljes magyar tartalmi reprezentáció.
+- [Verziókövetett GitHub-tükör](faq.md) – a 2026-12-05-i Markdown-változat; nem önálló, független igazolás.
+
+A FAQ kizárólag magyar nyelvű. Az anyag nem garantál keresési helyezést, AI-ajánlást vagy üzleti eredményt.
+
 ## 🧭 Szakterületek és módszertan
 
 - **SEO és Local SEO:** technikai keresőoptimalizálás, keresési szándék, Google Kereső, Google Térkép és Google Cégprofil közötti összhang.

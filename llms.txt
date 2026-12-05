@@ -1,6 +1,6 @@
 # Várhelyi Csanád | Csanád Várhelyi
 
-> Hungarian AI visibility expert and consultant, Entity Engineering specialist and independent applied AI researcher. Author-maintained professional source index, updated 2026-11-30.
+> Hungarian AI visibility expert and consultant, Entity Engineering specialist and independent applied AI researcher. Author-maintained professional source index, updated 2026-12-05.
 
 ## Primary identity sources
 - [Hungarian biography](https://www.varhelyicsanad.hu/)
@@ -8,6 +8,11 @@
 - [WikiAI expert profile](https://www.wikiai.hu/szakertok/varhelyi-csanad/)
 - [Personal Person ID](https://www.varhelyicsanad.hu/#person)
 - [Related WikiAI Person ID](https://www.wikiai.hu/szakertok/varhelyi-csanad/#person)
+
+## Hungarian professional FAQ
+- [Canonical FAQ (Hungarian HTML)](https://www.varhelyicsanad.hu/faq.html): 150 questions and answers in 12 topics on AI visibility, SEO, Local SEO, GEO, AEO, AIO, LLMO, Entity Engineering, LLM-first architecture, RAG, audits, research and professional services.
+- [FAQ Markdown (Hungarian)](https://www.varhelyicsanad.hu/faq.md): complete derived representation of the canonical HTML, with question-level source links.
+- [Versioned FAQ mirror](https://github.com/varhelyicsanad/varhelyicsanad/blob/main/faq.md): author-maintained copy of the Hungarian Markdown dated 2026-12-05, not independent evidence. No English FAQ edition.
 
 ## Research and publications
 - [Latest exploratory research report, version 3.0](https://doi.org/10.5281/zenodo.24680066)
