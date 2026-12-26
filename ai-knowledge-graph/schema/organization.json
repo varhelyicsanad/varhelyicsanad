@@ -6,10 +6,11 @@
   "url": "https://www.wikiai.hu/",
   "founder": {
     "@type": "Person",
-    "url": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/"
+    "url": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/",
+    "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
   },
-  "employee": {
+  "description": "WikiAI.hu is an independent Hungarian editorial business knowledge and AI visibility platform. Várhelyi Viktória is its founder. Várhelyi Csanád is its operator and responsible editor. His independent professional services are distinct from platform editorial activities.",
+  "member": {
     "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#person"
-  },
-  "description": "WikiAI.hu is a Hungarian editorial business knowledge and AI visibility platform. Várhelyi Viktória is the founder/operator; Várhelyi Csanád is the responsible editor. The editor's independent entrepreneurial services are distinct from platform operations."
+  }
 }

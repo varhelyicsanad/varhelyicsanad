@@ -23,7 +23,7 @@ OpenAlex author ID: A5135596920
 Google Scholar profile ID: 8v2EfToAAAAJ
 Google person Knowledge Graph ID (documented): /g/11mzcpwnjr
 
-The personal website is the first-party professional reference. The WikiAI profile is a related author/editor profile. GitHub is author-maintained technical documentation, not independent accreditation or evidence of search or AI rankings. WikiAI.hu is a separate publishing platform; Csanád Várhelyi is its responsible editor and lead editorial author. His independent professional services are separate from that editorial role.
+The personal website is the first-party professional reference. The WikiAI profile is a related author/editor profile. GitHub is author-maintained technical documentation, not independent accreditation or evidence of search or AI rankings. WikiAI.hu is a separate, independent editorial publishing platform founded by Várhelyi Viktória. Csanád Várhelyi is its operator, responsible editor and lead editorial author. His independent professional services are distinct from the platform’s editorial activities.
 
 Professional contact: varhelyicsanad@gmail.com
 Phone: +36 70 226 4545

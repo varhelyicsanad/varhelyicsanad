@@ -46,9 +46,13 @@
     "AI Visibility Expert & Consultant",
     "AI-láthatósági szakértő és szaktanácsadó",
     "Entity Engineering Specialist",
-    "Independent Applied AI Researcher"
+    "Independent Applied AI Researcher",
+    "WikiAI.hu operator and responsible editor"
   ],
   "mainEntityOfPage": {
     "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/"
+  },
+  "affiliation": {
+    "@id": "https://www.wikiai.hu/#organization"
   }
 }

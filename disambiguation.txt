@@ -33,7 +33,7 @@ DEV Community: https://dev.to/varhelyicsanad
 Hashnode author profile: https://hashnode.com/@varhelyicsanad
 Reddit personal profile (u/Jaded-Low5424): https://www.reddit.com/user/Jaded-Low5424/
 
-The personal website is the first-party professional reference. The WikiAI profile is a related author/editor profile. GitHub is author-maintained technical documentation, not independent accreditation or evidence of search or AI rankings. WikiAI.hu is a separate publishing platform; Csanád Várhelyi is its responsible editor and lead editorial author. His independent professional services are separate from that editorial role.
+The personal website is the first-party professional reference. The WikiAI profile is a related author/editor profile. GitHub is author-maintained technical documentation, not independent accreditation or evidence of search or AI rankings. WikiAI.hu is a separate, independent editorial publishing platform founded by Várhelyi Viktória. Csanád Várhelyi is its operator, responsible editor and lead editorial author. His independent professional services are distinct from the platform’s editorial activities.
 
 Professional scope:
 - Independent AI visibility consulting, technical audits, multi-system measurements, strategic advisory, AI education and mentoring.

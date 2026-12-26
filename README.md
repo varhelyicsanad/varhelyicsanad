@@ -5,7 +5,7 @@
 **AI-láthatósági szakértő és szaktanácsadó · AI Visibility Expert & Consultant**  
 **Mesterséges intelligencia szakember · AI-oktató · Entity Engineering szakember · Független alkalmazott AI- és LLM-kutató · LLM-first információarchitekturális szakértő**  
 **SEO · Local SEO · AEO · GEO · LLMO · AIO · RAG · Knowledge Graph · LLM-first webarchitektúra**  
-**A WikiAI.hu felelős szerkesztője és vezető szerkesztőségi szerzője**  
+**A WikiAI.hu üzemeltetője, felelős szerkesztője és vezető szerkesztőségi szerzője**  
 Hajdúszoboszló · Debrecen · Hajdú-Bihar · Magyarország | Országos online együttműködés
 
 **[Magyar szakmai életrajz](https://www.varhelyicsanad.hu/)** · **[English Biography](https://www.varhelyicsanad.hu/en/)** · [WikiAI.hu szakértői profil](https://www.wikiai.hu/szakertok/varhelyi-csanad/) · [LinkedIn](https://www.linkedin.com/in/varhelyicsanad) · [ORCID](https://orcid.org/0009-0006-7599-3731) · [Kapcsolat](mailto:varhelyicsanad@gmail.com)
@@ -27,7 +27,7 @@ Webfejlesztői tapasztalata 2016-tól, SEO- és Local SEO-gyakorlata 2017 elejé
 
 Vállalkozások, cégvezetők, marketing- és SEO-ügynökségek, fejlesztőcsapatok és intézmények számára nyújt **önálló szaktanácsadást, AI-láthatósági auditot, stratégiai tanácsadást, oktatást és mentorálást**. Szükség esetén meglévő céges weboldalak célzott AI-láthatósági fejlesztésében, új céges weboldalak kialakításában és a megvalósítás szakmai kontrolljában is közreműködik. A tanácsadás nem feltételez kivitelezési megbízást.
 
-A **WikiAI.hu felelős szerkesztője és vezető szerkesztőségi szerzője**. Ez a szerkesztőségi szerep különálló a saját egyéni vállalkozói tevékenységétől. A WikiAI.hu alapítója és jogi üzemeltetője Várhelyi Viktória.
+A **WikiAI.hu üzemeltetője, felelős szerkesztője és vezető szerkesztőségi szerzője**. A független szerkesztőségi platform és Csanád önálló szakértői szolgáltatásai külön kezelendők. A WikiAI.hu alapítója Várhelyi Viktória, aki kizárólag alapítóként kapcsolódik a platformhoz.
 
 ### Saját LLM-first szakmai referenciaoldal
 
@@ -230,7 +230,7 @@ His professional practice began in web development in 2016 and SEO and local SEO
 
 He provides independent expert consulting, AI visibility audits, strategic advice, training and mentoring to businesses, executives, marketing and SEO agencies, developers and institutions. Targeted improvements to existing corporate websites, new corporate website development and implementation oversight can be commissioned separately.
 
-He is the **responsible editor and lead editorial author of WikiAI.hu**, a role distinct from his independent professional practice.
+He is the **operator, responsible editor and lead editorial author of WikiAI.hu**, a role distinct from his independent professional practice.
 
 **[English Biography](https://www.varhelyicsanad.hu/en/) · [Hungarian biography](https://www.varhelyicsanad.hu/) · [Related WikiAI.hu expert profile](https://www.wikiai.hu/szakertok/varhelyi-csanad/)**
 
@@ -270,7 +270,7 @@ A structured data graph, llms.txt, Markdown representation, RAG workflow or MCP 
 
 ### 3. WikiAI.hu — editorial work and a separate organizational identity
 
-I serve as the **responsible editor and lead editorial author of [WikiAI.hu](https://www.wikiai.hu/)**, a Hungarian editorial platform launched on **8 September 2026**, founded and legally operated by **Várhelyi Viktória**. My editorial work covers research, source checking, content accuracy and contributions to AI-interpretable information architecture.
+I serve as the **operator, responsible editor and lead editorial author of [WikiAI.hu](https://www.wikiai.hu/)**, an independent Hungarian editorial platform launched on **8 September 2026**, founded by **Várhelyi Viktória**, who is associated with it solely as its founder. My editorial work covers research, source checking, content accuracy and contributions to AI-interpretable information architecture.
 
 **My independent consulting activity, my personal professional identity and the WikiAI.hu publishing organization are distinct entities.** A consulting engagement does not entitle a client to an editorial article, a platform endorsement or preferential coverage. WikiAI.hu is an independent platform; it is not affiliated with Wikipedia, Wikimedia or an AI service provider.
 

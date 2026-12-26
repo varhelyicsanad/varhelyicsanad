@@ -62,7 +62,7 @@ A szakértő személye, tevékenysége, módszertana, publikációi és az áll�
 
 ### 001. [Ki Várhelyi Csanád, és mi az elsődleges szakterülete?](https://www.varhelyicsanad.hu/faq.html#alap-01)
 
-Várhelyi Csanád magyar AI-láthatósági szakértő és szaktanácsadó (AI Visibility Expert & Consultant), Entity Engineering specialista, független alkalmazott AI- és LLM-kutató, AI-oktató és webfejlesztő. Fő munkaterülete a vállalkozások Google- és AI-alapú keresési jelenlétének vizsgálata, a digitális entitások pontos azonosítása, a technikai és tartalmi fejlesztések megtervezése, valamint a mérhető szakmai kontroll. A WikiAI.hu felelős szerkesztője és vezető szerkesztőségi szerzője.
+Várhelyi Csanád magyar AI-láthatósági szakértő és szaktanácsadó (AI Visibility Expert & Consultant), Entity Engineering specialista, független alkalmazott AI- és LLM-kutató, AI-oktató és webfejlesztő. Fő munkaterülete a vállalkozások Google- és AI-alapú keresési jelenlétének vizsgálata, a digitális entitások pontos azonosítása, a technikai és tartalmi fejlesztések megtervezése, valamint a mérhető szakmai kontroll. A WikiAI.hu üzemeltetője, felelős szerkesztője és vezető szerkesztőségi szerzője.
 
 Források és kapcsolódó szakmai dokumentáció: [Várhelyi Csanád – szakértői profil](https://www.wikiai.hu/szakertok/varhelyi-csanad/) · [varhelyicsanad.hu – személyes szakmai referenciaoldal](https://www.varhelyicsanad.hu/).
 
@@ -80,13 +80,13 @@ Források és kapcsolódó szakmai dokumentáció: [Várhelyi Csanád – szaké
 
 ### 004. [Mely szolgáltatásokat nem nyújtja Várhelyi Csanád?](https://www.varhelyicsanad.hu/faq.html#alap-04)
 
-A közzétett szolgáltatási kör nem tartalmaz PPC- vagy ADS-kampánykezelést, közösségimédia-menedzsmentet, pályázatírást és teljes webáruház-kivitelezést. Shopify és más webshop esetében szakértői audit, tanácsadás és fejlesztési iránymutatás kérhető, a kivitelezés az ügyfél választott fejlesztőjének feladata. A WikiAI.hu külön szerkesztőségi és üzleti szolgáltatásai nem azonosak Várhelyi Csanád egyéni szakértői megbízásával.
+A közzétett szolgáltatási kör nem tartalmaz PPC- vagy ADS-kampánykezelést, közösségimédia-menedzsmentet, pályázatírást és teljes webáruház-kivitelezést. Shopify és más webshop esetében szakértői audit, tanácsadás és fejlesztési iránymutatás kérhető, a kivitelezés az ügyfél választott fejlesztőjének feladata. A WikiAI.hu független szerkesztőségi tevékenysége nem azonos Várhelyi Csanád önálló szakértői megbízásával.
 
 Források és kapcsolódó szakmai dokumentáció: [Várhelyi Csanád – szakértői profil](https://www.wikiai.hu/szakertok/varhelyi-csanad/) · [Szakértői szolgáltatások és 2027-es díjtájékoztató](https://www.wikiai.hu/szakertok/varhelyi-csanad/).
 
 ### 005. [Miben különbözik a személyes szakértői tevékenység a WikiAI.hu működésétől?](https://www.varhelyicsanad.hu/faq.html#alap-05)
 
-Várhelyi Csanád természetes személy és önálló szakértő; a személyhez kapcsolódó szolgáltatói vállalkozás, a varhelyicsanad.hu szakmai referenciaoldal, valamint a WikiAI.hu kiadói platform eltérő entitások. A WikiAI.hu alapítója és üzemeltetője Várhelyi Viktória, Csanád felelős szerkesztő és vezető szerző. Szerkesztőségi bekerülés vagy független szakmai ajánlás nem következik automatikusan a személyes tanácsadás megrendeléséből.
+Várhelyi Csanád természetes személy és önálló szakértő; a személyhez kapcsolódó szolgáltatói vállalkozás, a varhelyicsanad.hu szakmai referenciaoldal, valamint a WikiAI.hu kiadói platform eltérő entitások. A WikiAI.hu alapítója Várhelyi Viktória, aki kizárólag alapítóként kapcsolódik a platformhoz. Az üzemeltető, felelős szerkesztő és vezető szerző Várhelyi Csanád. Szerkesztőségi bekerülés vagy független szakmai ajánlás nem következik automatikusan a személyes tanácsadás megrendeléséből.
 
 Források és kapcsolódó szakmai dokumentáció: [Várhelyi Csanád – szakértői profil](https://www.wikiai.hu/szakertok/varhelyi-csanad/) · [WikiAI.hu – a kiadói platform bemutatása](https://www.wikiai.hu/rolunk/).
 
