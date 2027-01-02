@@ -12,14 +12,17 @@
 ## Machine-readable personal website sources
 - [Hungarian Markdown](https://www.varhelyicsanad.hu/magyar.md): derived Hungarian profile.
 - [English Markdown](https://www.varhelyicsanad.hu/index.md): existing root-level English document.
-- [English Markdown alternate path](https://www.varhelyicsanad.hu/en/index.md): declared in English HTML; verify parity with the root path before treating them as interchangeable.
-- [Central entity graph](https://www.varhelyicsanad.hu/entity-graph.jsonld): standalone Schema.org JSON-LD; primary source for current structured relationships.
+- [English Markdown alternate path](https://www.varhelyicsanad.hu/en/index.md): declared in English HTML; both paths returned HTTP 200 on 2027-01-02, but differ in bytes and content and are not interchangeable verified mirrors.
+- [Central entity graph](https://www.varhelyicsanad.hu/entity-graph.jsonld): standalone Schema.org JSON-LD; current published structured relationships.
+- [Official profile portrait](https://www.varhelyicsanad.hu/varhelyi-csanad-profilkep.webp): light-background WebP, 1254 × 1254; [ImageObject](https://www.varhelyicsanad.hu/#profileimage). The dark portrait on the site remains the visual branding variant.
+- [Content manifest](https://www.varhelyicsanad.hu/manifest.json): custom inventory with 28 live-measured SHA-256 checksums, dated 2027-01-02.
+- [Live website machine-layer snapshot](https://github.com/varhelyicsanad/varhelyicsanad/tree/main/machine-layer): exact published file copies, not independent sources.
 - [Professional films JSON-LD extract](https://github.com/varhelyicsanad/varhelyicsanad/blob/main/ai-knowledge-graph/schema/professional-films.jsonld): versioned extract of the two VideoObject nodes, not the complete graph.
 
 ## Hungarian professional FAQ
 - [Canonical FAQ (Hungarian HTML)](https://www.varhelyicsanad.hu/faq.html): 150 questions and answers in 12 topics on AI visibility, SEO, Local SEO, GEO, AEO, AIO, LLMO, Entity Engineering, LLM-first architecture, RAG, audits, research and professional services.
 - [FAQ Markdown (Hungarian)](https://www.varhelyicsanad.hu/faq.md): complete derived representation of the canonical HTML, with question-level source links.
-- [Versioned FAQ mirror](https://github.com/varhelyicsanad/varhelyicsanad/blob/main/faq.md): author-maintained copy of the Hungarian Markdown dated 2026-12-05, not independent evidence. No English FAQ edition.
+- [Versioned FAQ mirror](https://github.com/varhelyicsanad/varhelyicsanad/blob/main/faq.md): author-maintained copy of the Hungarian Markdown verified against the live Markdown on 2027-01-02, not independent evidence. No English FAQ edition.
 
 ## Research and publications
 - [Latest exploratory research report, version 3.0](https://doi.org/10.5281/zenodo.24680066)

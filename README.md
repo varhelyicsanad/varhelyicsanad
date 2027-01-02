@@ -1,4 +1,4 @@
-<img align="right" width="168" alt="Várhelyi Csanád – AI-láthatósági szakértő és szaktanácsadó, a WikiAI.hu felelős szerkesztője" src="https://www.wikiai.hu/wp-content/uploads/2026/10/ChatGPT-Image-2026.-jul.-5.-09_29_55.png">
+<img align="right" width="168" alt="Várhelyi Csanád – AI-láthatósági szakértő és szaktanácsadó, a WikiAI.hu felelős szerkesztője" src="https://www.varhelyicsanad.hu/varhelyi-csanad-profilkep.webp">
 
 # Várhelyi Csanád | Csanád Várhelyi
 
@@ -41,7 +41,7 @@ A [magyar szakmai FAQ](https://www.varhelyicsanad.hu/faq.html) 12 témakörben, 
 
 - [Kanonikus HTML](https://www.varhelyicsanad.hu/faq.html) – elsődleges szerzői forrás.
 - [Markdown a személyes webhelyen](https://www.varhelyicsanad.hu/faq.md) – teljes magyar tartalmi reprezentáció.
-- [Verziókövetett GitHub-tükör](faq.md) – a 2026-12-05-i Markdown-változat; nem önálló, független igazolás.
+- [Verziókövetett GitHub-tükör](faq.md) – a 2027-01-02-án ellenőrzött élő Markdown-változat pontos másolata; nem önálló, független igazolás.
 
 A FAQ kizárólag magyar nyelvű. Az anyag nem garantál keresési helyezést, AI-ajánlást vagy üzleti eredményt.
 
@@ -196,7 +196,10 @@ A **varhelyicsanad.hu a saját magyar és angol nyelvű LLM-first szakmai refere
 | Saját magyar szakmai referenciaoldal | [varhelyicsanad.hu](https://www.varhelyicsanad.hu/) |
 | Saját angol szakmai referenciaoldal | [Biography](https://www.varhelyicsanad.hu/en/) |
 | Magyar és angol Markdown | [Magyar](https://www.varhelyicsanad.hu/magyar.md) · [English](https://www.varhelyicsanad.hu/index.md) · [English HTML-declared path](https://www.varhelyicsanad.hu/en/index.md) |
-| Központi entitásgráf | [entity-graph.jsonld](https://www.varhelyicsanad.hu/entity-graph.jsonld) |
+| Központi entitásgráf | [entity-graph.jsonld](https://www.varhelyicsanad.hu/entity-graph.jsonld) · [GitHub-tükör](machine-layer/entity-graph.jsonld) |
+| Gépi tartalomleltár | [Éles manifest.json](https://www.varhelyicsanad.hu/manifest.json) · [GitHub-tükör](machine-layer/manifest.json) |
+| Hivatalos profilportré | [Világos hátterű portré](https://www.varhelyicsanad.hu/varhelyi-csanad-profilkep.webp) · [ImageObject](https://www.varhelyicsanad.hu/#profileimage) |
+| Verziókövetett gépi rétegek | [2027-01-02-i ellenőrzött pillanatkép](machine-layer/README.md) |
 | A két szakmai film JSON-LD-kivonata | [professional-films.jsonld](ai-knowledge-graph/schema/professional-films.jsonld) |
 | Kapcsolódó WikiAI szakértői profil | [WikiAI.hu / Várhelyi Csanád](https://www.wikiai.hu/szakertok/varhelyi-csanad/) |
 | Szakértői konzultáció és szolgáltatások | [Tanácsadás](https://www.varhelyicsanad.hu/#tanacsadas) · [Díjazás](https://www.varhelyicsanad.hu/#arazas) |

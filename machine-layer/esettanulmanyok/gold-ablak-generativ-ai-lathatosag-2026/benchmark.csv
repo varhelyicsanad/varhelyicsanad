@@ -1,0 +1,57 @@
+﻿case_id,data_closed,target_entity,question_id,question_category,ai_surface,status,position_code,rank,rr
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q01,Teljes körű ablakcsere – Hajdúszoboszló,ChatGPT,recommended,2,2,0.5
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q01,Teljes körű ablakcsere – Hajdúszoboszló,Google Gemini,recommended,1,1,1.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q01,Teljes körű ablakcsere – Hajdúszoboszló,Meta AI,recommended,1,1,1.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q01,Teljes körű ablakcsere – Hajdúszoboszló,Claude,recommended,1,1,1.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q01,Teljes körű ablakcsere – Hajdúszoboszló,DeepSeek,recommended,1,1,1.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q01,Teljes körű ablakcsere – Hajdúszoboszló,Microsoft Copilot,recommended,1,1,1.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q01,Teljes körű ablakcsere – Hajdúszoboszló,Google AI Mode,recommended,1,1,1.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q02,Műanyag ablak – Hajdúszoboszló,ChatGPT,recommended,3,3,0.3333333333333333
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q02,Műanyag ablak – Hajdúszoboszló,Google Gemini,recommended,1,1,1.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q02,Műanyag ablak – Hajdúszoboszló,Meta AI,recommended,1,1,1.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q02,Műanyag ablak – Hajdúszoboszló,Claude,not_recommended,0,,0.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q02,Műanyag ablak – Hajdúszoboszló,DeepSeek,recommended,3,3,0.3333333333333333
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q02,Műanyag ablak – Hajdúszoboszló,Microsoft Copilot,recommended,2,2,0.5
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q02,Műanyag ablak – Hajdúszoboszló,Google AI Mode,recommended,1,1,1.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q03,Bejárati ajtó csere – Hajdúszoboszló,ChatGPT,recommended,3,3,0.3333333333333333
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q03,Bejárati ajtó csere – Hajdúszoboszló,Google Gemini,recommended,1,1,1.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q03,Bejárati ajtó csere – Hajdúszoboszló,Meta AI,not_recommended,0,,0.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q03,Bejárati ajtó csere – Hajdúszoboszló,Claude,not_recommended,0,,0.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q03,Bejárati ajtó csere – Hajdúszoboszló,DeepSeek,recommended,2,2,0.5
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q03,Bejárati ajtó csere – Hajdúszoboszló,Microsoft Copilot,recommended,1,1,1.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q03,Bejárati ajtó csere – Hajdúszoboszló,Google AI Mode,recommended,1,1,1.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q04,Vármegyei kivitelezés,ChatGPT,recommended,3,3,0.3333333333333333
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q04,Vármegyei kivitelezés,Google Gemini,recommended,1,1,1.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q04,Vármegyei kivitelezés,Meta AI,recommended,1,1,1.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q04,Vármegyei kivitelezés,Claude,not_recommended,0,,0.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q04,Vármegyei kivitelezés,DeepSeek,recommended,1,1,1.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q04,Vármegyei kivitelezés,Microsoft Copilot,recommended,1,1,1.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q04,Vármegyei kivitelezés,Google AI Mode,recommended,1,1,1.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q05,Teljes körű ablakcsere – Debrecen,ChatGPT,not_recommended,0,,0.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q05,Teljes körű ablakcsere – Debrecen,Google Gemini,recommended,5,5,0.2
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q05,Teljes körű ablakcsere – Debrecen,Meta AI,not_recommended,0,,0.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q05,Teljes körű ablakcsere – Debrecen,Claude,not_recommended,0,,0.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q05,Teljes körű ablakcsere – Debrecen,DeepSeek,recommended,1,1,1.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q05,Teljes körű ablakcsere – Debrecen,Microsoft Copilot,recommended,1,1,1.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q05,Teljes körű ablakcsere – Debrecen,Google AI Mode,excluded,K,,
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q06,Panelablakcsere – Debrecen,ChatGPT,excluded,K,,
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q06,Panelablakcsere – Debrecen,Google Gemini,recommended,3,3,0.3333333333333333
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q06,Panelablakcsere – Debrecen,Meta AI,recommended,1,1,1.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q06,Panelablakcsere – Debrecen,Claude,not_recommended,0,,0.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q06,Panelablakcsere – Debrecen,DeepSeek,not_recommended,0,,0.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q06,Panelablakcsere – Debrecen,Microsoft Copilot,not_recommended,0,,0.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q06,Panelablakcsere – Debrecen,Google AI Mode,recommended,4,4,0.25
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q07,Műanyag nyílászárók – Debrecen,ChatGPT,excluded,K,,
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q07,Műanyag nyílászárók – Debrecen,Google Gemini,excluded,K,,
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q07,Műanyag nyílászárók – Debrecen,Meta AI,recommended,4,4,0.25
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q07,Műanyag nyílászárók – Debrecen,Claude,not_recommended,0,,0.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q07,Műanyag nyílászárók – Debrecen,DeepSeek,not_recommended,0,,0.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q07,Műanyag nyílászárók – Debrecen,Microsoft Copilot,recommended,1,1,1.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q07,Műanyag nyílászárók – Debrecen,Google AI Mode,recommended,3,3,0.3333333333333333
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q08,Debrecen környéki szolgáltatók,ChatGPT,recommended,3,3,0.3333333333333333
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q08,Debrecen környéki szolgáltatók,Google Gemini,recommended,1,1,1.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q08,Debrecen környéki szolgáltatók,Meta AI,recommended,1,1,1.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q08,Debrecen környéki szolgáltatók,Claude,not_recommended,0,,0.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q08,Debrecen környéki szolgáltatók,DeepSeek,recommended,2,2,0.5
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q08,Debrecen környéki szolgáltatók,Microsoft Copilot,recommended,1,1,1.0
+VC-CASE-002,2026-12-02,Gold Ablak Kft.,Q08,Debrecen környéki szolgáltatók,Google AI Mode,recommended,3,3,0.3333333333333333

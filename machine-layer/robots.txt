@@ -1,0 +1,239 @@
+# ============================================================================
+# www.varhelyicsanad.hu - robots.txt
+# Personal professional information website - Hungary
+# AI visibility, SEO and Entity Engineering
+#
+# Website languages: Hungarian (hu) and English (en)
+# Updated: 2026-11-25
+#
+# Crawler policy:
+# Public content is open to search engines, AI search engines,
+# user-triggered AI fetchers, model-development crawlers,
+# image and video crawlers, archives, SEO tools and social previews.
+#
+# Standard: Robots Exclusion Protocol (RFC 9309)
+# ============================================================================
+
+# ============================================================================
+# SITEMAP AND MACHINE-READABLE RESOURCES
+# ============================================================================
+
+Sitemap: https://www.varhelyicsanad.hu/sitemap.xml
+
+# Canonical Hungarian website:
+# https://www.varhelyicsanad.hu/
+
+# English website:
+# https://www.varhelyicsanad.hu/en/
+
+# LLM discovery:
+# https://www.varhelyicsanad.hu/llms.txt
+
+# Hungarian Markdown document:
+# https://www.varhelyicsanad.hu/magyar.md
+
+# English Markdown document:
+# https://www.varhelyicsanad.hu/index.md
+
+# Public canonical profile image (light background):
+# https://www.varhelyicsanad.hu/varhelyi-csanad-profilkep.webp
+
+# Public branding portrait (dark background):
+# https://www.varhelyicsanad.hu/varhelyi-csanad.webp
+
+# Social preview image:
+# https://www.varhelyicsanad.hu/og-cover.jpg
+
+# The original HTML pages remain the authoritative professional sources.
+# Markdown documents provide supplementary machine-readable information.
+
+
+# ============================================================================
+# 1. DEFAULT POLICY - ALL CRAWLERS
+# ============================================================================
+
+User-agent: *
+Allow: /
+
+
+# ============================================================================
+# 2. GOOGLE SEARCH, IMAGES, VIDEO AND GEMINI
+# ============================================================================
+
+User-agent: Googlebot
+User-agent: Googlebot-Image
+User-agent: Googlebot-Video
+User-agent: Googlebot-News
+User-agent: GoogleOther
+User-agent: GoogleOther-Image
+User-agent: GoogleOther-Video
+User-agent: Google-InspectionTool
+User-agent: Storebot-Google
+User-agent: Google-CloudVertexBot
+User-agent: Google-Extended
+Allow: /
+
+
+# ============================================================================
+# 3. OPENAI - CHATGPT SEARCH, USER FETCH AND MODEL DEVELOPMENT
+# ============================================================================
+
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: OAI-AdsBot
+Allow: /
+
+
+# ============================================================================
+# 4. ANTHROPIC - CLAUDE SEARCH, USER FETCH AND MODEL DEVELOPMENT
+# ============================================================================
+
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: ClaudeBot
+Allow: /
+
+
+# ============================================================================
+# 5. PERPLEXITY - AI SEARCH AND USER RETRIEVAL
+# ============================================================================
+
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+
+
+# ============================================================================
+# 6. MISTRAL AI - INDEXING, USER FETCH AND MODEL TRAINING
+# ============================================================================
+
+User-agent: MistralAI-Index
+User-agent: MistralAI-User
+User-agent: MistralAI-Training
+Allow: /
+
+
+# ============================================================================
+# 7. MICROSOFT BING AND COPILOT SEARCH DISCOVERY
+# ============================================================================
+
+User-agent: bingbot
+User-agent: BingPreview
+Allow: /
+
+
+# ============================================================================
+# 8. APPLE SEARCH, SIRI AND APPLE INTELLIGENCE
+# ============================================================================
+
+User-agent: Applebot
+User-agent: Applebot-Extended
+Allow: /
+
+
+# ============================================================================
+# 9. META AI, FACEBOOK AND SOCIAL DISCOVERY
+# ============================================================================
+
+User-agent: meta-webindexer
+User-agent: meta-externalagent
+User-agent: meta-externalfetcher
+User-agent: FacebookBot
+User-agent: facebookexternalhit
+User-agent: Facebot
+Allow: /
+
+
+# ============================================================================
+# 10. OTHER AI AND PUBLIC DATASET CRAWLERS
+# ============================================================================
+
+User-agent: Amazonbot
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: YouBot
+User-agent: cohere-ai
+User-agent: cohere-training-data-crawler
+User-agent: AI2Bot
+User-agent: AI2Bot-Dolma
+User-agent: Diffbot
+User-agent: Timpibot
+User-agent: omgili
+User-agent: omgilibot
+Allow: /
+
+
+# ============================================================================
+# 11. INDEPENDENT AND REGIONAL SEARCH ENGINES
+# ============================================================================
+
+User-agent: DuckDuckBot
+User-agent: Qwantify
+User-agent: MojeekBot
+User-agent: Kagibot
+User-agent: YandexBot
+User-agent: Baiduspider
+User-agent: Slurp
+User-agent: PetalBot
+User-agent: SeznamBot
+User-agent: NaverBot
+Allow: /
+
+
+# ============================================================================
+# 12. WEB ARCHIVES
+# ============================================================================
+
+User-agent: ia_archiver
+User-agent: archive.org_bot
+Allow: /
+
+
+# ============================================================================
+# 13. SEO, TECHNICAL AUDIT AND LINK RESEARCH TOOLS
+# ============================================================================
+
+User-agent: AhrefsBot
+User-agent: SemrushBot
+User-agent: MJ12bot
+User-agent: DotBot
+User-agent: BLEXBot
+User-agent: DataForSeoBot
+Allow: /
+
+
+# ============================================================================
+# 14. SOCIAL AND MESSAGING LINK PREVIEWS
+# ============================================================================
+
+User-agent: Twitterbot
+User-agent: LinkedInBot
+User-agent: Pinterestbot
+User-agent: TelegramBot
+User-agent: WhatsApp
+User-agent: Discordbot
+User-agent: Slackbot
+Allow: /
+
+
+# ============================================================================
+# CRAWLER POLICY NOTES
+# ============================================================================
+#
+# All public professional information is crawlable.
+# Hungarian and English HTML pages are crawlable.
+# Public Markdown documents are crawlable.
+# Public WebP, JPEG, PNG and ICO assets are crawlable.
+# JSON-LD structured data is accessible within HTML documents.
+#
+# robots.txt controls crawler access preferences.
+# It does not guarantee indexing, ranking, AI citations,
+# recommendations, model training or search visibility.
+#
+# No WordPress-specific paths are included because this is
+# a static HTML website.
+#
+# ============================================================================
+# END OF FILE
+# ============================================================================

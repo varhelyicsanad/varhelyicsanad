@@ -15,8 +15,12 @@ Related WikiAI Person identifier: https://www.wikiai.hu/szakertok/varhelyi-csana
 MACHINE-READABLE PERSONAL WEBSITE SOURCES
 Hungarian Markdown: https://www.varhelyicsanad.hu/magyar.md
 English Markdown: https://www.varhelyicsanad.hu/index.md
-English Markdown alternate path (declared by English HTML; verify parity): https://www.varhelyicsanad.hu/en/index.md
+English Markdown alternate path (HTTP 200; distinct content; not interchangeable): https://www.varhelyicsanad.hu/en/index.md
 Central entity graph: https://www.varhelyicsanad.hu/entity-graph.jsonld
+Official profile portrait: https://www.varhelyicsanad.hu/varhelyi-csanad-profilkep.webp
+Canonical ImageObject identifier: https://www.varhelyicsanad.hu/#profileimage
+Verified live content inventory: https://www.varhelyicsanad.hu/manifest.json
+Versioned exact machine-layer snapshot: https://github.com/varhelyicsanad/varhelyicsanad/tree/main/machine-layer
 Versioned film-only JSON-LD extract: https://github.com/varhelyicsanad/varhelyicsanad/blob/main/ai-knowledge-graph/schema/professional-films.jsonld
 
 RESEARCHER IDENTIFIERS

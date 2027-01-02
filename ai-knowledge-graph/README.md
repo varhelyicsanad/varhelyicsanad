@@ -11,6 +11,9 @@ Maintained: 2027-01-02
 Primary personal website (HU): https://www.varhelyicsanad.hu/
 English biography: https://www.varhelyicsanad.hu/en/
 Personal Person identifier: https://www.varhelyicsanad.hu/#person
+Canonical profile ImageObject identifier: https://www.varhelyicsanad.hu/#profileimage
+Official light-background profile portrait: https://www.varhelyicsanad.hu/varhelyi-csanad-profilkep.webp
+Live machine-readable content inventory: https://www.varhelyicsanad.hu/manifest.json
 Related WikiAI expert profile: https://www.wikiai.hu/szakertok/varhelyi-csanad/
 Related WikiAI Person identifier: https://www.wikiai.hu/szakertok/varhelyi-csanad/#person
 

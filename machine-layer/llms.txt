@@ -1,0 +1,241 @@
+# Csanád Várhelyi — AI Visibility Expert and Consultant
+
+> Official personal professional reference for Csanád Várhelyi (Várhelyi Csanád), a Hungarian AI visibility consultant and Entity Engineering specialist. The site documents his professional background, research, services, publications, case studies, software projects, and source material for AI search, SEO, Entity Engineering, and LLM-first information architecture.
+
+The primary geographic focus is Hungary, including Debrecen, Hajdúszoboszló, and Hajdú-Bihar County. The English edition is an international-language reference, not a claim of US-based operations. The person, Hungarian sole proprietorship, and WikiAI.hu publishing platform are distinct entities.
+
+The canonical HTML pages are the primary sources for current first-party statements; the Markdown documents are derived representations. Public identifiers, DOI records, media coverage, self-reported observations, and official technical documentation serve different evidentiary roles. A DOI alone does not establish peer review. No search ranking, AI citation, recommendation, or business outcome is guaranteed.
+
+Content reference date: 2026-11-27.
+
+Csanád Várhelyi is the editor-in-charge and lead editorial author of WikiAI.hu, founded by Viktória Várhelyi. He is the originator of the WikiAI Schema Peek concept and leads its professional development direction, including AI-assisted implementation. WikiAI Schema Peek 1.1.0 was publicly released in the Chrome Web Store and launched on Product Hunt on November 27, 2026. Publication on these platforms is not independent certification of the tool's diagnostic results.
+
+Stable entity identifiers: `https://www.varhelyicsanad.hu/#person` (person), `https://www.varhelyicsanad.hu/#business` (sole proprietorship), `https://www.wikiai.hu/szakertok/varhelyi-csanad/#person` (related WikiAI person identifier), `https://www.wikiai.hu/#organization` (WikiAI publishing organization), and `https://www.wikiai.hu/wikiai-schema-peek/#software` (software). Profile URLs, document URLs, organization URLs, and software URLs describe different entities or representations and must not be treated as interchangeable identity links.
+
+## Start here — canonical pages and complete documents
+
+- [AI-láthatóság, AI SEO és entitásmérnökség Magyarországon – 2026 – complete Hungarian research edition](https://www.varhelyicsanad.hu/publikaciok/ai-lathatosag-entitasmernokseg-magyarorszag-2026/): Hungarian 3.0 edition of DOI 10.5281/zenodo.24680066; [full Markdown](https://www.varhelyicsanad.hu/publikaciok/ai-lathatosag-entitasmernokseg-magyarorszag-2026/index.md), [original Hungarian edition](https://www.wikiai.hu/ai-lathatosag-ai-seo-entitasmernokseg-magyarorszag-2026/), [public data export](https://github.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026). Same study, not a separate DOI.
+- [People-First, LLM-First: A magyar vállalkozások digitális értelmezhetősége az AI által közvetített keresés korszakában – complete Hungarian translation](https://www.varhelyicsanad.hu/publikaciok/people-first-llm-first-magyar-vallalkozasok/): Hungarian edition of DOI 10.5281/zenodo.23295826; original English work remains the DOI-identified publication. [Full Markdown](https://www.varhelyicsanad.hu/publikaciok/people-first-llm-first-magyar-vallalkozasok/index.md).
+- [A géppel olvasható web – complete Hungarian translation](https://www.varhelyicsanad.hu/publikaciok/geppel-olvashato-web/): Hungarian edition of DOI 10.5281/zenodo.20422832; original English work remains the DOI-identified publication. [Full Markdown](https://www.varhelyicsanad.hu/publikaciok/geppel-olvashato-web/index.md).
+- [Az LLM-first weboldal-architektúra elméleti és módszertani keretrendszere – Hungarian-language edition](https://www.varhelyicsanad.hu/publikaciok/llm-first-webarchitektura/): Hungarian edition of DOI 10.5281/zenodo.20069426; original English work remains the DOI-identified publication. [Full Markdown](https://www.varhelyicsanad.hu/publikaciok/llm-first-webarchitektura/index.md).
+- [ChatGPT & Google AI visibility 2027 – Hungarian business guide](https://www.varhelyicsanad.hu/chatgpt-google-ai-lathatosag-2027/): Original practical guide by Csanád Várhelyi, published 2026-12-29, with documented research, 30 natural-language questions, an English abstract and measurement plan.
+- [ChatGPT & Google AI visibility 2027 – Markdown](https://www.varhelyicsanad.hu/chatgpt-google-ai-lathatosag-2027/index.md): Derived Hungarian representation; canonical HTML remains the primary source.
+
+- [English professional profile](https://www.varhelyicsanad.hu/en/): Canonical English HTML; complete professional reference and embedded Schema.org JSON-LD.
+- [English Markdown](https://www.varhelyicsanad.hu/index.md): Full English content in UTF-8 Markdown; derived from the English profile. Existing root-level document URL retained.
+- [English Markdown alternate path](https://www.varhelyicsanad.hu/en/index.md): Path declared in the English HTML. The root-level and language-directory paths need an HTTP, MIME type, redirect, and content-parity check after deployment; do not assume both are canonical or independently authoritative.
+- [Hungarian professional profile](https://www.varhelyicsanad.hu/): Original Hungarian HTML and primary personal information source.
+- [Hungarian Markdown](https://www.varhelyicsanad.hu/magyar.md): Full Hungarian content in UTF-8 Markdown; derived from the Hungarian profile.
+- [WikiAI.hu expert profile](https://www.wikiai.hu/szakertok/varhelyi-csanad/): Related public expert profile on the WikiAI.hu publishing platform; not independent verification.
+- [Structured Entity Graph](https://www.varhelyicsanad.hu/entity-graph.jsonld): Standalone Schema.org knowledge graph covering professional identity, services, publications, evidence, and source relationships. Consult the canonical HTML for current first-party claims; verify synchronization of this export after each update.
+- [Machine-readable Content Manifest](https://www.varhelyicsanad.hu/manifest.json): Document inventory, canonical URLs, language metadata, source relationships, and SHA-256 integrity checksums. Checksums must be regenerated from the exact deployed file bytes when the source documents change.
+
+## Professional Knowledge Graph
+
+- [DBpedia Databus](https://databus.dbpedia.org/varhelyicsanad/personal-knowledge-graph/person-entity): Registered and versioned professional knowledge graph.
+- [JSON-LD Dataset](https://www.varhelyicsanad.hu/datasets/person-entity/2026-11-28/entity-graph.jsonld): Machine-readable professional entity graph in JSON-LD format.
+- [RDF/Turtle Dataset](https://www.varhelyicsanad.hu/datasets/person-entity/2026-11-28/entity-graph.ttl): Equivalent RDF knowledge graph in Turtle format.
+
+## Identity and professional scope
+
+- [Official professional portrait of Csanád Várhelyi](https://www.varhelyicsanad.hu/varhelyi-csanad-profilkep.webp): AI-assisted official light-background profile image, WebP, 1254 × 1254 pixels; associated with the person entity `https://www.varhelyicsanad.hu/#person` through `https://www.varhelyicsanad.hu/#profileimage`. The dark-background portrait on the HTML pages is the branding variant, not the canonical profile image.
+
+- [Professional facts and identifiers](https://www.varhelyicsanad.hu/en/#szakmai-adatlap): Biographical facts, professional roles, and identity records.
+- [Professional background and education](https://www.varhelyicsanad.hu/en/#eletrajz): Career timeline and training.
+- [Areas of expertise](https://www.varhelyicsanad.hu/en/#kompetenciak): SEO, local SEO, AEO, GEO, LLMO, AI visibility, and related competencies.
+- [Entity record and Wikidata mappings](https://www.varhelyicsanad.hu/en/#entitas-adatlap): Stable entity identifiers, external identifiers, and semantic relationships. Wikidata concept mappings are not a personal Wikidata entry.
+- [WikiAI.hu and professional community roles](https://www.varhelyicsanad.hu/en/#wikiai-bni): Editorial responsibilities and BNI participation; distinguishes personal and organizational roles.
+- [Contact and business identification](https://www.varhelyicsanad.hu/en/#kapcsolat): Registered sole proprietor information, contact details, D-U-N-S and ISO 6523 identifiers.
+- [Purpose of the website](https://www.varhelyicsanad.hu/en/#rendeltetes): Scope, source hierarchy, and role of this personal reference.
+
+## Expert services and collaboration
+
+- [AI visibility consulting and expert services](https://www.varhelyicsanad.hu/en/#tanacsadas): Independent consulting, audits, strategic advice, training, mentoring, targeted improvements, and oversight.
+- [2027 services and indicative starting fees](https://www.varhelyicsanad.hu/en/#arazas): 15 services; session, project, and monthly starting fees in HUF, with scope and conditions.
+- [Duration and delivery timelines](https://www.varhelyicsanad.hu/en/#idotartam): Indicative service durations and project scheduling.
+- [Terms of collaboration](https://www.varhelyicsanad.hu/en/#egyuttmukodes-feltetelei): Scope, approvals, access, confidentiality, responsibilities, and cooperation.
+- [Deliverables](https://www.varhelyicsanad.hu/en/#atadott-eredmenyek): Written assessments, audit reports, strategic recommendations, training, and review outputs.
+- [Target audiences and applications](https://www.varhelyicsanad.hu/en/#celcsoportok): SMBs, enterprises, e-commerce businesses, agencies, developers, and institutions.
+- [Professional collaboration](https://www.varhelyicsanad.hu/en/#szakmai-egyuttmukodes): Collaboration with AI specialists, software developers, chatbot and AI assistant developers, educators, and other partners.
+- [Digital development and grant-funded projects](https://www.varhelyicsanad.hu/en/#digitalis-fejlesztesi-tamogatas): Independent expert input and project support, not grant-writing services.
+- [AI training and mentoring](https://www.varhelyicsanad.hu/en/#oktatas): Individual training, business workshops, and agency mentoring.
+- [Frequently asked questions](https://www.varhelyicsanad.hu/en/#gyakori-kerdesek): 36 questions and answers on expertise, services, pricing, methods, and limitations.
+
+## Methodology and technical reference
+
+- [Research-based AI visibility methodology](https://www.varhelyicsanad.hu/en/#modszertan): People-first, Google-first, and LLM-first principles.
+- [Measurement methodology](https://www.varhelyicsanad.hu/en/#meres): Search, local search, generative AI, analytics, technical diagnostics, and source-based assessment; distinguishes mentions, citations, and recommendations.
+- [Entity Engineering and LLM-first web architecture](https://www.varhelyicsanad.hu/en/#entity-engineering): Entity identification, semantic relationships, structured data, and machine-readable information.
+- [AI visibility glossary](https://www.varhelyicsanad.hu/en/#ai-lathatosagi-lexikon): 28 professional definitions covering SEO, AEO, GEO, LLMO, RAG, JSON-LD, and related concepts.
+- [Digital presence and competitor analysis](https://www.varhelyicsanad.hu/en/#digitalis-jelenlet): Search intent, business context, competitor research, and strategic planning.
+- [Professional ethics and True Signal](https://www.varhelyicsanad.hu/en/#etika): Evidence, attribution, limitations, and digital credibility.
+
+
+## Esettanulmányok
+
+- [VC-CASE-002 – A generatív AI-láthatóság születése – Gold Ablak Kft.](https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/): Várhelyi Csanád kilenc hónapos alkalmazott AI-láthatósági, SEO, Local SEO, GEO, AEO, LLMO, Entity Engineering és LLM-first webarchitekturális fejlesztési projektjének dokumentált esettanulmánya. Adatlezárás: 2026-12-02. Nyolc márkanév nélküli kérdés, hét AI-felület, 52 értékelhető futáshely, 39 ajánlás (75,00%), 24 első hely, 36 Top 3 hely, MRR: 0,5647. Google generatív AI-megjelenések: +87,25% 2026 augusztusa és októbere között. A benchmark ciklus utáni állapotfelmérés, nem oksági hatásvizsgálat.
+- [VC-CASE-002 – Markdown](https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/index.md): Az esettanulmány géppel feldolgozható szöveges reprezentációja.
+- [VC-CASE-002 – Benchmark CSV](https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/benchmark.csv): Nyilvános célentitás-pozíciók és mérési adatok.
+- [VC-CASE-002 – Benchmark JSON](https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/benchmark.json): Strukturált benchmark-adatállomány és statisztikai összesítések.
+
+
+## Software project — WikiAI Schema Peek
+
+WikiAI Schema Peek 1.1.0 is a free, source-available Chrome extension and a separate online demonstration for technical SEO, structured-data inspection, and Entity Engineering. It supports inspection of JSON-LD, Schema.org types and properties, declared @id references, observed sameAs relationships, and selected validation rules; it can export a local JSON report. The Chrome extension processes the current page on user action; the standalone demo analyzes pasted JSON-LD without fetching the active browser page. Analysis is performed locally in the browser; no account or AI API is required for analysis. The interface supports Hungarian and English.
+
+Csanád Várhelyi is responsible for the product concept, professional design and development direction, with AI-assisted implementation. WikiAI.hu is the publishing platform. The software is a distinct entity, not another identity profile of the person or the organization.
+
+Public release date: 2026-11-27. Official Chrome Web Store installation is free and does not require Developer Mode. The GitHub ZIP is an alternative manual-installation package. Source-available licensing is not a claim of unrestricted open-source redistribution rights; refer to the actual license and contribution terms. This diagnostic tool is not a complete JSON-LD/RDF or Schema.org conformance validator, an identity verification service, a substitute for Google's Rich Results Test, or a guarantee of search rankings or AI recommendations.
+
+- [Software project on the English personal profile](https://www.varhelyicsanad.hu/en/#szoftverek): Software project description and personal professional relationship.
+- [Software project on the Hungarian personal profile](https://www.varhelyicsanad.hu/#szoftverek): Hungarian description of the same software project.
+- [WikiAI Schema Peek — official product documentation](https://www.wikiai.hu/wikiai-schema-peek/): Primary product information, installation options, features, privacy information, license, and limitations.
+- [Chrome Web Store — official extension installation](https://chrome.google.com/webstore/detail/glegjhmdanhbloojggfdphgohgfmmheh): Public Chrome extension listing; version 1.1.0 at release.
+- [Product Hunt — WikiAI Schema Peek launch](https://www.producthunt.com/products/wikiai-schema-peek?launch=wikiai-schema-peek): Public product launch and maker discussion.
+- [Product Hunt — product overview](https://www.producthunt.com/products/wikiai-schema-peek): Product profile for the same software, not a separate product.
+- [Product Hunt — original launch URL supplied in the project record](https://www.producthunt.com/posts/wikiai-schema-peek): Earlier public launch address; prefer the current product-launch URL above. Redirect behavior has not been independently rechecked.
+- [Product Hunt — maker's pinned comment](https://www.producthunt.com/products/wikiai-schema-peek?comment=6080587): Maker introduction and November 27 release update.
+- [Hugging Face — online Schema Peek demo](https://huggingface.co/spaces/wikiaihu/wikiai-schema-peek): Separate static browser-based demonstration for pasted JSON-LD; no Chrome installation required.
+- [GitHub — WikiAI Schema Peek repository](https://github.com/WikiAI-hu/wikiai-schema-peek): Public source-available code and release documentation.
+- [GitHub — product README](https://github.com/WikiAI-hu/wikiai-schema-peek/blob/main/README.md): Technical description, usage, distribution and scope.
+- [GitHub — Chrome ZIP version 1.1.0](https://raw.githubusercontent.com/WikiAI-hu/wikiai-schema-peek/main/downloads/WikiAI-Schema-Peek-1.1.0-Chrome.zip): Alternative manual installation archive.
+- [GitHub — Chrome ZIP SHA-256](https://github.com/WikiAI-hu/wikiai-schema-peek/blob/main/docs/CHROME-ZIP-SHA256.txt): Published integrity checksum for the archive.
+- [GitHub — license](https://github.com/WikiAI-hu/wikiai-schema-peek/blob/main/LICENSE.md): Project usage and licensing terms; third-party rights and applicable legal exceptions remain distinct.
+- [GitHub — contribution guidelines](https://github.com/WikiAI-hu/wikiai-schema-peek/blob/main/CONTRIBUTING.md): Professional collaboration and contribution conditions.
+- [GitHub — Hugging Face demo source](https://github.com/WikiAI-hu/hf-entity-lab-publisher/tree/main/schema-peek-space): Source and deployment representation of the standalone demonstration.
+- [English technical article — WikiAI Schema Peek: A Practical JSON-LD and Entity Engineering Tool for Chrome](https://www.wikiai.hu/wikiai-schema-peek-a-practical-json-ld-and-entity-engineering-tool-for-chrome/): English explanation of the tool, workflow and limitations.
+
+## Research and publications — authored sources
+
+- [Publications and research](https://www.varhelyicsanad.hu/en/#publikaciok): DOI publications, professional articles, and author profiles.
+- [A Theoretical and Methodological Framework for LLM-First Website Architecture: Conceptual Clarification, Industry Positioning, and Application Directions in the Era of Generative Search](https://doi.org/10.5281/zenodo.20069426): Conceptual and methodological framework for LLM-first website architecture and generative search. DOI record.
+- [The Machine-Readable Web](https://doi.org/10.5281/zenodo.20422832): Machine readability, AI search, and digital trust. DOI record.
+- [People-First, LLM-First: Digital Interpretability of Hungarian Enterprises in the Era of AI-Mediated Search: WikiAI.hu as an Applied Business Knowledge Platform](https://doi.org/10.5281/zenodo.23295826)
+- [AI Visibility and Entity Engineering in Hungary: An Empirical Study of Generative Search, Recommendation Stability, and Source Attribution Across Seven AI Systems](https://doi.org/10.5281/zenodo.24680066): People-first and LLM-first digital interpretability of Hungarian enterprises, with WikiAI.hu as an applied knowledge platform. DOI record.
+- [ORCID](https://orcid.org/0009-0006-7599-3731): Researcher identifier and associated publication information.
+- [Google Scholar](https://scholar.google.com/citations?user=8v2EfToAAAAJ): Author and publication profile.
+- [OpenAlex](https://openalex.org/authors/A5135596920): Author record A5135596920.
+- [Medium publications](https://medium.com/@varhelyicsanad): Existing author-published professional articles; not newly updated in the November 27 profile work.
+- [Substack publication site](https://varhelyicsanad.substack.com/): Personal publication website; distinct from the author's account.
+- [AI Visibility, Entity Engineering and the Future of Search — Csanád Várhelyi](https://varhelyicsanad.substack.com/p/csanad-varhelyi-ai-visibility-entity-engineering): English author-published Substack article.
+- [Entity Engineering: Building Machine-Readable Websites with JSON-LD and LLM-First Architecture](https://dev.to/varhelyicsanad/entity-engineering-building-machine-readable-websites-with-json-ld-and-llm-first-architecture-1dl9): English DEV Community article on technical SEO, linked data and AI-readable web architecture.
+- [Why AI Visibility Begins with Entity Engineering, Not Just SEO](https://www.quora.com/profile/Csan%C3%A1d-V%C3%A1rhelyi/Why-AI-Visibility-Begins-with-Entity-Engineering-Not-Just-SEO-A-website-can-rank-well-on-Google-and-still-be-difficult): English Quora author post, with AI-assisted writing disclosure; related to the People-First, LLM-First research.
+
+### Original DOI records and additional publication copies
+
+The DOI links above identify four works. The Zenodo record pages and their Academia.edu copies are alternate representations of those works, not additional independent research publications. The copies do not establish peer review, academic affiliation, or independent corroboration.
+
+- [Zenodo — LLM-First Website Architecture, record 20069426](https://zenodo.org/records/20069426): Working paper, May 7, 2026, CC BY 4.0.
+- [Academia.edu — LLM-First Website Architecture, copy 182064487](https://www.academia.edu/182064487/A_Theoretical_and_Methodological_Framework_for_LLM_First_Website_Architecture): Additional copy of DOI 10.5281/zenodo.20069426.
+- [Zenodo — The Machine-Readable Web, record 20422832](https://zenodo.org/records/20422832): Publication, May 28, 2026, CC BY 4.0.
+- [Academia.edu — The Machine-Readable Web, copy 182064187](https://www.academia.edu/182064187/The_Machine_Readable_Web_A_historical_economic_and_methodological_publication_on_AI_search_large_language_models_and_digital_trust): Additional copy of DOI 10.5281/zenodo.20422832.
+- [Zenodo — People-First, LLM-First, record 23295826](https://zenodo.org/records/23295826): Report, October 11, 2026, CC BY 4.0.
+- [Academia.edu — People-First, LLM-First, copy 182064352](https://www.academia.edu/182064352/People_First_LLM_First_Digital_Interpretability_of_Hungarian_Enterprises_in_the_Era_of_AI_Mediated_Search_WikiAI_hu_as_an_Applied_Business_Knowledge_Platform): Additional copy of DOI 10.5281/zenodo.23295826.
+- [WikiAI.hu Knowledge Base](https://www.wikiai.hu/tudastar/): Related professional publications on the separate publishing platform.
+
+## Selected English WikiAI.hu articles
+
+English-language professional reading linked from the English edition of the personal website. These are authored or editorial sources, not independent verification of the expert's claims. The Schema Peek technical article is also listed in the software section above.
+
+- [English articles on the personal profile](https://www.varhelyicsanad.hu/en/#english-wikiai-articles): Curated English reading section.
+- [From Entity Recognition to Name-Free Expert Recommendation](https://www.wikiai.hu/person-entity-recognition-expert-recommendation-generative-search-hungary/): Observational study of person-entity recognition and name-free expert recommendation in generative search.
+- [Inside the WikiAI.hu Knowledge Base](https://www.wikiai.hu/wikiai-knowledge-base-entity-engineering-ai-visibility/): The knowledge base, Entity Engineering, AI visibility and related research.
+- [People-First, LLM-First: Digital Interpretability for Hungarian Businesses](https://www.wikiai.hu/people-first-llm-first-digital-interpretability-hungarian-businesses/): English editorial summary associated with the Zenodo report.
+
+## Professional films — first-party educational sources
+
+Two Hungarian-language, AI-assisted professional films based on Csanád Várhelyi's own professional concept. These are authored educational sources, not independent media coverage or proof of SEO/AI recommendation outcomes.
+
+- [Professional films — English profile](https://www.varhelyicsanad.hu/en/#szakmai-dokumentumfilm): Canonical English-language context for both films.
+- [Szakmai filmek — magyar szakmai profil](https://www.varhelyicsanad.hu/#szakmai-dokumentumfilm): Canonical Hungarian-language context for both films.
+- [AI Visibility: SEO, GEO, AEO, LLMO and Entity Engineering | Csanád Várhelyi](https://www.youtube.com/watch?v=OKe_5pFEXBw): Original Hungarian title: AI-láthatóság: SEO, GEO, AEO, LLMO és Entity Engineering | Várhelyi Csanád. Published 2027-01-01; 3:12; language: hu. Digital identity, entity relationships, SEO, local SEO, GEO, AEO, LLMO, Entity Engineering, LLM-first Website Architecture and Distributed Entity Architecture. VideoObject @id: `https://www.varhelyicsanad.hu/#video-ai-lathatosag-2027`.
+- [The Digital Reputation Gap – AI Visibility in the Age of ChatGPT and Google | Csanád Várhelyi](https://www.youtube.com/watch?v=N-YadqGIQD0): Original Hungarian title: A digitális reputációs rés – AI-láthatóság a ChatGPT és a Google korában | Várhelyi Csanád. Published 2027-01-02; 4:16; language: hu. Digital reputation gap, generative search, AI recommendability, ChatGPT, Google, and Entity Engineering. VideoObject @id: `https://www.varhelyicsanad.hu/#video-digitalis-reputacios-res-2027`.
+
+Author entity: https://www.varhelyicsanad.hu/#person. Film identifiers, metadata and author relationships are documented in the [central entity graph](https://www.varhelyicsanad.hu/entity-graph.jsonld).
+
+## Evidence, case studies, and media
+
+The site distinguishes first-party reports and observational studies from third-party records. Consult the original source and its date before drawing conclusions.
+
+- [Evidence and verification sources](https://www.varhelyicsanad.hu/en/#szakmai-bizonyitekok): Evidence register, public records, and verification limits.
+- [Selected professional references](https://www.varhelyicsanad.hu/en/#referenciak): Documented project relationships and scope; not a guarantee of results.
+- [Case study VC-CASE-001](https://www.varhelyicsanad.hu/en/#esettanulmany-vc-case-001): An anonymized first-party case study of a WordPress-to-LLM-first migration, completed February 22, 2025; qualitative client feedback, no invented numerical outcomes.
+- [Person entity recognition and expert recommendation in generative search](https://www.wikiai.hu/person-entity-recognition-expert-recommendation-generative-search-hungary/): Author-reported observational study; distinguishes name-based recognition from unnamed expert recommendations.
+- [Google Knowledge Panel and Knowledge Graph case study](https://www.wikiai.hu/google-tudaspanel-knowledge-graph-varhelyi-csanad-esettanulmany/): First-party documentation of an observed search appearance on October 18, 2026.
+- [HVTV television podcast](https://www.youtube.com/watch?v=nFFLQn7L3T0): Original external video interview, July 19, 2026, about AI-readable websites and businesses.
+- [Hajdúszoboszló municipal newspaper](https://archiv.hajduszoboszlo.eu/Hszob/webdocs/Files/PortalDocMix/sukiwizt.1tv_Hajd%C3%BAszoboszl%C3%B3_AUGUSZTUS%20h%C3%B3_lgkssbb%20flmr.pdf#page=4): August 2026 issue, page 4; original external article by Zoltán Bánhegyi, in Hungarian.
+- [TEDxDebrecen 2026](https://www.ted.com/tedx/events/67921): Official event record; the personal profile describes attendance, not a speaking engagement.
+- [Arany Vállalkozás 2026](https://www.aranyvallalkozas.eu/company/varhelyi-csanad-ai-weblapfejleszto-seo-aeo-llmo-szakerto-726447): External award listing; not a technical certification.
+- [Media appearances, talks and podcasts](https://www.varhelyicsanad.hu/en/#media): Additional sources and documented professional appearances.
+- [AI PERCEK podcast](https://www.wikiai.hu/ai-percek-wikiai-podcast/): WikiAI.hu series, episodes and transcripts.
+- [AI PERCEK — Spotify podcast](https://open.spotify.com/show/0kBSFHE2qHO8xSzi7pB5BJ): Related podcast distribution profile, not a personal identity record.
+
+## External identity and professional profiles
+
+Public identity references listed in the professional profile. These links are not blanket endorsements or independent proof of every professional claim.
+
+- [Google Knowledge Graph](https://www.google.com/search?kgmid=/g/11mzcpwnjr): Person identifier /g/11mzcpwnjr.
+- [LinkedIn](https://www.linkedin.com/in/varhelyicsanad): Professional profile.
+- [GitHub](https://github.com/varhelyicsanad): Personal developer and research profile.
+- [Hugging Face](https://huggingface.co/varhelyicsanad): Personal AI and technical profile.
+- [YouTube](https://www.youtube.com/@venaidvcsanad): Personal video channel.
+- [TikTok](https://www.tiktok.com/@varhelyicsanad): Personal account.
+- [X](https://x.com/varhelyicsanad): Personal account.
+- [Facebook](https://www.facebook.com/varhelyi.csanad): Personal profile.
+- [BNI Hungary](https://bni-hungary.com/hu-HU/memberdetails?encryptedMemberId=0aaM5GmIDkmMsqAZ%2B67QPw%3D%3D&name=Csan%C3%A1d+V%C3%A1rhelyi): Personal member profile.
+- [Crunchbase](https://www.crunchbase.com/person/csan%C3%A1d-v%C3%A1rhelyi): Personal profile; separate from the WikiAI.hu organization.
+- [Instagram](https://www.instagram.com/varhelyicsanad/): Personal account.
+- [WordPress.org](https://profiles.wordpress.org/csanad/): Personal developer/community profile.
+- [Gravatar](https://gravatar.com/varhelyicsanad): Personal identity profile and linked account information.
+- [XING](https://www.xing.com/profile/Csanad_Varhelyi): Personal professional network profile.
+- [Substack author profile](https://substack.com/@varhelyicsanad): Personal author account; the publication site and articles are separately listed above.
+- [Quora](https://www.quora.com/profile/Csan%C3%A1d-V%C3%A1rhelyi): Personal author and professional profile.
+- [Academia.edu](https://independentresearcher.academia.edu/Csan%C3%A1dV%C3%A1rhelyi): Independent researcher profile and publication copies; not evidence of an institutional appointment.
+- [DEV Community](https://dev.to/varhelyicsanad): Personal technical author and developer profile.
+- [About.me](https://about.me/varhelyi-csanad): Personal professional profile; public availability of individual optional profile features should be checked independently.
+- [Product Hunt maker profile](https://www.producthunt.com/@csanad_varhelyi): Personal maker and hunter profile, distinct from the product launch.
+- [Gravatar Markdown representation](https://gravatar.com/varhelyicsanad.md): Profile-declared machine-readable representation; endpoint content and availability require separate verification.
+- [Gravatar vCard](https://gravatar.com/varhelyicsanad.vcf): Profile-declared contact-card representation; endpoint content and availability require separate verification.
+
+## Professional service-provider directory profiles
+
+These directories describe professional service-provider activity. They are not automatically equivalent to the natural person or to the WikiAI.hu publishing organization.
+
+- [ProvenExpert](https://www.provenexpert.com/en-us/varhelyi-csanad-ai-visibility-expert-consultant/): Expert service-provider profile associated with the independent professional practice, not a blanket Person.sameAs identity assertion.
+- [Qjob](https://qjob.hu/user/305747): Professional provider directory profile.
+- [AI Atlasz](https://ai-atlasz.hu/szakember/5bde5c4c-adfe-48ed-9b35-a7741ed91bf6): Expert directory profile.
+- [JóSzaki](https://joszaki.hu/szakember/varhelyi-csanad-weboldalkeszites-es-ai-lathatosag): Professional provider directory profile.
+- [Complete source directory](https://www.varhelyicsanad.hu/en/#forrasok): Full set of public references, professional profiles, and supporting technical and conceptual resources.
+
+## WikiAI.hu — distinct publishing organization and project resources
+
+WikiAI.hu is a separate Hungarian professional knowledge and publishing platform. Viktória Várhelyi is its founder; Csanád Várhelyi is its editor-in-charge and lead editorial author. The following organizational accounts, software repositories and machine-readable mirrors are not personal identity profiles and do not constitute independent corroboration of their own source content.
+
+- [WikiAI.hu — official website](https://www.wikiai.hu/): Publishing platform and professional knowledge source.
+- [WikiAI.hu — GitHub organization](https://github.com/WikiAI-hu): Organizational repositories and technical projects.
+- [WikiAI.hu — entity and knowledge mirror](https://github.com/WikiAI-hu/wikiai-entities): Versioned, derived machine-readable representations of WikiAI source content; synchronization should be verified before treating the mirror as current.
+- [WikiAI.hu — Hugging Face organization](https://huggingface.co/wikiaihu): Organizational technical profile and public resources.
+- [WikiAI.hu — Entity Lab](https://huggingface.co/spaces/wikiaihu/entity-lab): Separate entity-engineering demonstration; not the Schema Peek product.
+- [WikiAI.hu — Entity Lab dataset](https://huggingface.co/datasets/wikiaihu/entity-lab): Related public data resource, distinct from the personal website's standalone graph.
+- [WikiAI.hu — Hugging Face publishing source](https://github.com/WikiAI-hu/hf-entity-lab-publisher): Source repository for the organization card and demonstration publishing workflow.
+- [WikiAI.hu — Sortlist agency profile](https://www.sortlist.com/agency/wikiai-hu): Organizational directory profile; distinct from the independent professional practice.
+
+## Gyakori szakmai kérdések – FAQ
+
+- [FAQ – HTML](https://www.varhelyicsanad.hu/faq.html): Várhelyi Csanád 150 szakmai kérdést és választ tartalmazó magyar nyelvű tudásbázisa. AI-láthatóság, SEO, Local SEO, GEO, AEO, AIO, LLMO, Entity Engineering, LLM-first webarchitektúra, RAG, audit, kutatás, szolgáltatások és szakmai módszertan.
+
+- [FAQ – Markdown](https://www.varhelyicsanad.hu/faq.md): A kanonikus FAQ-oldal teljes, géppel feldolgozható magyar nyelvű tartalmi reprezentációja, kérdésenkénti forráshivatkozásokkal.
+
+## Optional
+
+Supporting technical documentation for the concepts discussed on this website. These are general references, not endorsements of the person or his services.
+
+- [Google Search Central — SEO fundamentals](https://developers.google.com/search/docs/fundamentals/seo-starter-guide): Official search optimization guidance.
+- [Google Search Central — AI optimization guidance](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide): Official guidance on generative AI search features.
+- [Schema.org Person](https://schema.org/Person): Person entity vocabulary.
+- [Schema.org ProfilePage](https://schema.org/ProfilePage): Profile page vocabulary.
+- [OpenAI web crawlers](https://developers.openai.com/api/docs/bots): Official crawler documentation.
+- [WHATWG HTML Living Standard](https://html.spec.whatwg.org/): HTML semantics and web document structure.
+- [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://arxiv.org/abs/2005.11401): Original research on retrieval-augmented generation.
+
+The complete entity graph is embedded in the canonical HTML pages. The standalone JSON-LD export and content manifest are listed above and must be checked for parity with the deployed HTML and Markdown. The November 27 source directory includes public URLs supplied by the profile owner and the documented software release. Not every external profile, alternate document endpoint, or publication copy has been independently retested without authentication; listing a source does not establish search indexing, authority, endorsement, citation, or AI recommendation. The directory is a discovery aid, not a ranking directive or a guarantee that any crawler or model will use it.

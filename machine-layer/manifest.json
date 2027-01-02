@@ -1,0 +1,728 @@
+{
+  "manifest_version": "1.1.0",
+  "manifest_date": "2027-01-02",
+  "manifest_url": "https://www.varhelyicsanad.hu/manifest.json",
+  "manifest_type": "custom machine-readable content inventory",
+  "website_url": "https://www.varhelyicsanad.hu/",
+  "name": "Csanád Várhelyi — AI Visibility Expert and Consultant",
+  "language": "en",
+  "content_languages": [
+    "hu",
+    "en"
+  ],
+  "entity_ids": {
+    "person": "https://www.varhelyicsanad.hu/#person",
+    "business": "https://www.varhelyicsanad.hu/#business",
+    "website": "https://www.varhelyicsanad.hu/#website",
+    "hungarian_profile": "https://www.varhelyicsanad.hu/#webpage",
+    "english_profile": "https://www.varhelyicsanad.hu/en/#webpage",
+    "profile_image": "https://www.varhelyicsanad.hu/#profileimage"
+  },
+  "canonical_pages": {
+    "hu": "https://www.varhelyicsanad.hu/",
+    "en": "https://www.varhelyicsanad.hu/en/"
+  },
+  "scope": "Nine current canonical HTML documents, ten Markdown representations, the central graph, source directory, crawler preferences, XML sitemap, separate web app manifest, two case-study data exports and two portrait assets. Historical versioned datasets and other presentation assets are outside this inventory.",
+  "integrity": {
+    "algorithm": "SHA-256",
+    "basis": "Exact response body bytes of the listed public resources, fetched via HTTPS on 2027-01-02. SHA-256 measures file integrity, not truth of claims.",
+    "media_type_basis": "Observed HTTP Content-Type; charset retained in the response header when supplied.",
+    "live_deployment_verified": true,
+    "live_resources_measured": 28,
+    "http_200_count": 28,
+    "maintenance": "Refresh the inventory and checksums whenever a listed resource changes. Verify derived representations separately from byte-level integrity.",
+    "self_reference": "This manifest is excluded from its own checksum inventory to avoid a circular hash.",
+    "derived_content_alignment_verified": false,
+    "known_alignment_notes": [
+      "All 9 HTML page graphs and the central graph refer to the same canonical profile ImageObject and image URL; all 9 sitemap image entries point to that URL. This does not establish complete parity between the HTML and standalone graph.",
+      "Both English Markdown endpoints return HTTP 200 and text/markdown, but differ in bytes and content. They are distinct published representations, not verified interchangeable copies.",
+      "Historic source_sha256 metadata in profile Markdown refers to earlier source snapshots; observed live HTML hashes are recorded separately. No derived-content regeneration or complete semantic parity is claimed."
+    ],
+    "sitemap_flags_basis": "Parsed the current XML sitemap and exact URL matches. Portrait image entries are recorded separately from URL entries."
+  },
+  "provenance": "Canonical HTML pages are first-party publication sources. Derived machine-readable documents, data exports and author-maintained repositories are supplementary representations, not independent validation or guaranteed indexing.",
+  "profile_image": {
+    "@id": "https://www.varhelyicsanad.hu/#profileimage",
+    "person_id": "https://www.varhelyicsanad.hu/#person",
+    "canonical_url": "https://www.varhelyicsanad.hu/varhelyi-csanad-profilkep.webp",
+    "visual_brand_variant_url": "https://www.varhelyicsanad.hu/varhelyi-csanad.webp",
+    "width": 1254,
+    "height": 1254,
+    "media_type": "image/webp"
+  },
+  "resource_count": 28,
+  "resources": [
+    {
+      "path": "/index.html",
+      "url": "https://www.varhelyicsanad.hu/",
+      "role": "canonical_html",
+      "media_type": "text/html",
+      "http_content_type": "text/html",
+      "http_status": 200,
+      "final_url": "https://www.varhelyicsanad.hu/",
+      "languages": [
+        "hu"
+      ],
+      "snapshot_date": "2027-01-02",
+      "size_bytes": 770269,
+      "sha256": "b0c1179381406c418df2df20aa8b2d4a866d7224c75ad6977c622e3491b5a534",
+      "listed_in_sitemap": true,
+      "verification_status": "live_http_200_bytes_measured",
+      "charset": "UTF-8",
+      "description": "First-party canonical HTML.",
+      "canonical_url": "https://www.varhelyicsanad.hu/",
+      "authority": "first_party_source",
+      "document_id": "https://www.varhelyicsanad.hu/#webpage",
+      "sitemap_lastmod": "2027-01-02"
+    },
+    {
+      "path": "/en/index.html",
+      "url": "https://www.varhelyicsanad.hu/en/",
+      "role": "canonical_html",
+      "media_type": "text/html",
+      "http_content_type": "text/html",
+      "http_status": 200,
+      "final_url": "https://www.varhelyicsanad.hu/en/",
+      "languages": [
+        "en"
+      ],
+      "snapshot_date": "2027-01-02",
+      "size_bytes": 743647,
+      "sha256": "b8c4140ca94fa2060727b1a0112a985764b9c22191b03aa06c89a2e47e09119a",
+      "listed_in_sitemap": true,
+      "verification_status": "live_http_200_bytes_measured",
+      "charset": "UTF-8",
+      "description": "First-party canonical HTML.",
+      "canonical_url": "https://www.varhelyicsanad.hu/en/",
+      "authority": "first_party_source",
+      "document_id": "https://www.varhelyicsanad.hu/en/#webpage",
+      "sitemap_lastmod": "2027-01-02"
+    },
+    {
+      "path": "/faq.html",
+      "url": "https://www.varhelyicsanad.hu/faq.html",
+      "role": "canonical_html",
+      "media_type": "text/html",
+      "http_content_type": "text/html",
+      "http_status": 200,
+      "final_url": "https://www.varhelyicsanad.hu/faq.html",
+      "languages": [
+        "hu"
+      ],
+      "snapshot_date": "2027-01-02",
+      "size_bytes": 402815,
+      "sha256": "f8b08c5a552e05878b4a3af25966ddb7bbdbf366a95d0193d5b9f9746f5f353f",
+      "listed_in_sitemap": true,
+      "verification_status": "live_http_200_bytes_measured",
+      "charset": "UTF-8",
+      "description": "First-party canonical HTML.",
+      "canonical_url": "https://www.varhelyicsanad.hu/faq.html",
+      "authority": "first_party_source",
+      "sitemap_lastmod": "2027-01-02"
+    },
+    {
+      "path": "/chatgpt-google-ai-lathatosag-2027/index.html",
+      "url": "https://www.varhelyicsanad.hu/chatgpt-google-ai-lathatosag-2027/",
+      "role": "canonical_html",
+      "media_type": "text/html",
+      "http_content_type": "text/html",
+      "http_status": 200,
+      "final_url": "https://www.varhelyicsanad.hu/chatgpt-google-ai-lathatosag-2027/",
+      "languages": [
+        "hu"
+      ],
+      "snapshot_date": "2027-01-02",
+      "size_bytes": 147281,
+      "sha256": "c04d15aa117d4e08b3f9f6cb9bdaccfba122bae4bb4f6f2e941de9dff2c49bb8",
+      "listed_in_sitemap": true,
+      "verification_status": "live_http_200_bytes_measured",
+      "charset": "UTF-8",
+      "description": "First-party canonical HTML.",
+      "canonical_url": "https://www.varhelyicsanad.hu/chatgpt-google-ai-lathatosag-2027/",
+      "authority": "first_party_source",
+      "document_id": "https://www.varhelyicsanad.hu/chatgpt-google-ai-lathatosag-2027/#webpage",
+      "sitemap_lastmod": "2027-01-02"
+    },
+    {
+      "path": "/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/index.html",
+      "url": "https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/",
+      "role": "canonical_html",
+      "media_type": "text/html",
+      "http_content_type": "text/html",
+      "http_status": 200,
+      "final_url": "https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/",
+      "languages": [
+        "hu"
+      ],
+      "snapshot_date": "2027-01-02",
+      "size_bytes": 254244,
+      "sha256": "ac25f04cd405e589d4b98f825ffbb5cc4555b81f1085e201aa8b5ff21c9d270a",
+      "listed_in_sitemap": true,
+      "verification_status": "live_http_200_bytes_measured",
+      "charset": "UTF-8",
+      "description": "First-party canonical HTML.",
+      "canonical_url": "https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/",
+      "authority": "first_party_source",
+      "document_id": "https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/#webpage",
+      "sitemap_lastmod": "2027-01-02"
+    },
+    {
+      "path": "/publikaciok/ai-lathatosag-entitasmernokseg-magyarorszag-2026/index.html",
+      "url": "https://www.varhelyicsanad.hu/publikaciok/ai-lathatosag-entitasmernokseg-magyarorszag-2026/",
+      "role": "canonical_html",
+      "media_type": "text/html",
+      "http_content_type": "text/html",
+      "http_status": 200,
+      "final_url": "https://www.varhelyicsanad.hu/publikaciok/ai-lathatosag-entitasmernokseg-magyarorszag-2026/",
+      "languages": [
+        "hu"
+      ],
+      "snapshot_date": "2027-01-02",
+      "size_bytes": 574116,
+      "sha256": "d4f6b3c749c4bac9098cd08d9bf3f460fdc981ad559c2ad76a820f6f791babc2",
+      "listed_in_sitemap": true,
+      "verification_status": "live_http_200_bytes_measured",
+      "charset": "UTF-8",
+      "description": "First-party canonical HTML.",
+      "canonical_url": "https://www.varhelyicsanad.hu/publikaciok/ai-lathatosag-entitasmernokseg-magyarorszag-2026/",
+      "authority": "first_party_source",
+      "document_id": "https://www.varhelyicsanad.hu/publikaciok/ai-lathatosag-entitasmernokseg-magyarorszag-2026/#webpage",
+      "sitemap_lastmod": "2027-01-02"
+    },
+    {
+      "path": "/publikaciok/geppel-olvashato-web/index.html",
+      "url": "https://www.varhelyicsanad.hu/publikaciok/geppel-olvashato-web/",
+      "role": "canonical_html",
+      "media_type": "text/html",
+      "http_content_type": "text/html",
+      "http_status": 200,
+      "final_url": "https://www.varhelyicsanad.hu/publikaciok/geppel-olvashato-web/",
+      "languages": [
+        "hu"
+      ],
+      "snapshot_date": "2027-01-02",
+      "size_bytes": 213832,
+      "sha256": "2ac3713c96ba665e8dcaebf61c52b80885e4061057bfd2b6636180c9cec1ce9d",
+      "listed_in_sitemap": true,
+      "verification_status": "live_http_200_bytes_measured",
+      "charset": "UTF-8",
+      "description": "First-party canonical HTML.",
+      "canonical_url": "https://www.varhelyicsanad.hu/publikaciok/geppel-olvashato-web/",
+      "authority": "first_party_source",
+      "document_id": "https://www.varhelyicsanad.hu/publikaciok/geppel-olvashato-web/#webpage",
+      "sitemap_lastmod": "2027-01-02"
+    },
+    {
+      "path": "/publikaciok/llm-first-webarchitektura/index.html",
+      "url": "https://www.varhelyicsanad.hu/publikaciok/llm-first-webarchitektura/",
+      "role": "canonical_html",
+      "media_type": "text/html",
+      "http_content_type": "text/html",
+      "http_status": 200,
+      "final_url": "https://www.varhelyicsanad.hu/publikaciok/llm-first-webarchitektura/",
+      "languages": [
+        "hu"
+      ],
+      "snapshot_date": "2027-01-02",
+      "size_bytes": 196521,
+      "sha256": "888054d986a5ddf691eb0bff995be69b9b1f6101798b75d5458cf8851ac5d254",
+      "listed_in_sitemap": true,
+      "verification_status": "live_http_200_bytes_measured",
+      "charset": "UTF-8",
+      "description": "First-party canonical HTML.",
+      "canonical_url": "https://www.varhelyicsanad.hu/publikaciok/llm-first-webarchitektura/",
+      "authority": "first_party_source",
+      "document_id": "https://www.varhelyicsanad.hu/publikaciok/llm-first-webarchitektura/#webpage",
+      "sitemap_lastmod": "2027-01-02"
+    },
+    {
+      "path": "/publikaciok/people-first-llm-first-magyar-vallalkozasok/index.html",
+      "url": "https://www.varhelyicsanad.hu/publikaciok/people-first-llm-first-magyar-vallalkozasok/",
+      "role": "canonical_html",
+      "media_type": "text/html",
+      "http_content_type": "text/html",
+      "http_status": 200,
+      "final_url": "https://www.varhelyicsanad.hu/publikaciok/people-first-llm-first-magyar-vallalkozasok/",
+      "languages": [
+        "hu"
+      ],
+      "snapshot_date": "2027-01-02",
+      "size_bytes": 286404,
+      "sha256": "73a24a12b79c37ff7c17292b7e90e6f0a331477f5ea2c75f28f5960c278c0209",
+      "listed_in_sitemap": true,
+      "verification_status": "live_http_200_bytes_measured",
+      "charset": "UTF-8",
+      "description": "First-party canonical HTML.",
+      "canonical_url": "https://www.varhelyicsanad.hu/publikaciok/people-first-llm-first-magyar-vallalkozasok/",
+      "authority": "first_party_source",
+      "document_id": "https://www.varhelyicsanad.hu/publikaciok/people-first-llm-first-magyar-vallalkozasok/#webpage",
+      "sitemap_lastmod": "2027-01-02"
+    },
+    {
+      "path": "/magyar.md",
+      "url": "https://www.varhelyicsanad.hu/magyar.md",
+      "role": "markdown_representation",
+      "media_type": "text/markdown",
+      "http_content_type": "text/markdown; charset=utf-8",
+      "http_status": 200,
+      "final_url": "https://www.varhelyicsanad.hu/magyar.md",
+      "languages": [
+        "hu"
+      ],
+      "snapshot_date": "2027-01-02",
+      "size_bytes": 261304,
+      "sha256": "142b1e32d6c47cf0e870d83069e54aab39292721e1cbc8a7b98b66231cde2998",
+      "listed_in_sitemap": false,
+      "verification_status": "live_http_200_bytes_measured",
+      "charset": "UTF-8",
+      "description": "Published derived representation; live bytes verified, semantic parity not asserted.",
+      "canonical_url": "https://www.varhelyicsanad.hu/",
+      "authority": "derived_representation",
+      "derived_from": [
+        {
+          "url": "https://www.varhelyicsanad.hu/",
+          "observed_live_sha256": "b0c1179381406c418df2df20aa8b2d4a866d7224c75ad6977c622e3491b5a534",
+          "relationship": "declared_source_not_asserted_regeneration"
+        }
+      ],
+      "declared_source_sha256": "3dabd2698b0bab84f6e829a2f22cc2d083d3b88d27ed99c252f80836cc47294a",
+      "declared_source_hash_matches_live_html": false
+    },
+    {
+      "path": "/index.md",
+      "url": "https://www.varhelyicsanad.hu/index.md",
+      "role": "markdown_representation",
+      "media_type": "text/markdown",
+      "http_content_type": "text/markdown; charset=utf-8",
+      "http_status": 200,
+      "final_url": "https://www.varhelyicsanad.hu/index.md",
+      "languages": [
+        "en"
+      ],
+      "snapshot_date": "2027-01-02",
+      "size_bytes": 218498,
+      "sha256": "288b2f132884122f26b0f3ce46240230e31186c0fdc436257620813eb8860930",
+      "listed_in_sitemap": false,
+      "verification_status": "live_http_200_bytes_measured",
+      "charset": "UTF-8",
+      "description": "Published derived representation; live bytes verified, semantic parity not asserted.",
+      "canonical_url": "https://www.varhelyicsanad.hu/en/",
+      "authority": "derived_representation",
+      "derived_from": [
+        {
+          "url": "https://www.varhelyicsanad.hu/en/",
+          "observed_live_sha256": "b8c4140ca94fa2060727b1a0112a985764b9c22191b03aa06c89a2e47e09119a",
+          "relationship": "declared_source_not_asserted_regeneration"
+        }
+      ],
+      "declared_source_sha256": "c9787c7a698d892b7f2ab5da72355ea69455a743bdb8a503bceb048ac33a6b6c",
+      "declared_source_hash_matches_live_html": false,
+      "url_alignment_status": "both_200_distinct_bytes_and_content"
+    },
+    {
+      "path": "/en/index.md",
+      "url": "https://www.varhelyicsanad.hu/en/index.md",
+      "role": "markdown_representation",
+      "media_type": "text/markdown",
+      "http_content_type": "text/markdown; charset=utf-8",
+      "http_status": 200,
+      "final_url": "https://www.varhelyicsanad.hu/en/index.md",
+      "languages": [
+        "en"
+      ],
+      "snapshot_date": "2027-01-02",
+      "size_bytes": 233004,
+      "sha256": "e4f10e9ee90235331b6c9214235d112dfb5f4e13e08d10b3af6f4f60227a00a1",
+      "listed_in_sitemap": false,
+      "verification_status": "live_http_200_bytes_measured",
+      "charset": "UTF-8",
+      "description": "Published derived representation; live bytes verified, semantic parity not asserted.",
+      "canonical_url": "https://www.varhelyicsanad.hu/en/",
+      "authority": "derived_representation",
+      "derived_from": [
+        {
+          "url": "https://www.varhelyicsanad.hu/en/",
+          "observed_live_sha256": "b8c4140ca94fa2060727b1a0112a985764b9c22191b03aa06c89a2e47e09119a",
+          "relationship": "declared_source_not_asserted_regeneration"
+        }
+      ],
+      "declared_source_sha256": "608460fc05d87e7acc80e380d664a20137080b0bba919de4ad87c65f82c302ef",
+      "declared_source_hash_matches_live_html": false,
+      "url_alignment_status": "both_200_distinct_bytes_and_content"
+    },
+    {
+      "path": "/faq.md",
+      "url": "https://www.varhelyicsanad.hu/faq.md",
+      "role": "markdown_representation",
+      "media_type": "text/markdown",
+      "http_content_type": "text/markdown; charset=utf-8",
+      "http_status": 200,
+      "final_url": "https://www.varhelyicsanad.hu/faq.md",
+      "languages": [
+        "hu"
+      ],
+      "snapshot_date": "2027-01-02",
+      "size_bytes": 154792,
+      "sha256": "8e9acca9280027dce3cf74f7250b1c3c72cdfc9edef55137276c2819fe3b403d",
+      "listed_in_sitemap": false,
+      "verification_status": "live_http_200_bytes_measured",
+      "charset": "UTF-8",
+      "description": "Published derived representation; live bytes verified, semantic parity not asserted.",
+      "canonical_url": "https://www.varhelyicsanad.hu/faq.html",
+      "authority": "derived_representation",
+      "derived_from": [
+        {
+          "url": "https://www.varhelyicsanad.hu/faq.html",
+          "observed_live_sha256": "f8b08c5a552e05878b4a3af25966ddb7bbdbf366a95d0193d5b9f9746f5f353f",
+          "relationship": "declared_source_not_asserted_regeneration"
+        }
+      ]
+    },
+    {
+      "path": "/chatgpt-google-ai-lathatosag-2027/index.md",
+      "url": "https://www.varhelyicsanad.hu/chatgpt-google-ai-lathatosag-2027/index.md",
+      "role": "markdown_representation",
+      "media_type": "text/markdown",
+      "http_content_type": "text/markdown; charset=utf-8",
+      "http_status": 200,
+      "final_url": "https://www.varhelyicsanad.hu/chatgpt-google-ai-lathatosag-2027/index.md",
+      "languages": [
+        "hu"
+      ],
+      "snapshot_date": "2027-01-02",
+      "size_bytes": 52660,
+      "sha256": "727e47ed0033fb2fbd64c8b0671c6c9101ecaab0d72e6fb0839d614dc35cd018",
+      "listed_in_sitemap": false,
+      "verification_status": "live_http_200_bytes_measured",
+      "charset": "UTF-8",
+      "description": "Published derived representation; live bytes verified, semantic parity not asserted.",
+      "canonical_url": "https://www.varhelyicsanad.hu/chatgpt-google-ai-lathatosag-2027/",
+      "authority": "derived_representation",
+      "derived_from": [
+        {
+          "url": "https://www.varhelyicsanad.hu/chatgpt-google-ai-lathatosag-2027/",
+          "observed_live_sha256": "c04d15aa117d4e08b3f9f6cb9bdaccfba122bae4bb4f6f2e941de9dff2c49bb8",
+          "relationship": "declared_source_not_asserted_regeneration"
+        }
+      ]
+    },
+    {
+      "path": "/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/index.md",
+      "url": "https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/index.md",
+      "role": "markdown_representation",
+      "media_type": "text/markdown",
+      "http_content_type": "text/markdown; charset=utf-8",
+      "http_status": 200,
+      "final_url": "https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/index.md",
+      "languages": [
+        "hu"
+      ],
+      "snapshot_date": "2027-01-02",
+      "size_bytes": 89786,
+      "sha256": "3856a74ab2b153575fcd87e3248e34446984e00aacc6f666f6a935461e5653c7",
+      "listed_in_sitemap": false,
+      "verification_status": "live_http_200_bytes_measured",
+      "charset": "UTF-8",
+      "description": "Published derived representation; live bytes verified, semantic parity not asserted.",
+      "canonical_url": "https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/",
+      "authority": "derived_representation",
+      "derived_from": [
+        {
+          "url": "https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/",
+          "observed_live_sha256": "ac25f04cd405e589d4b98f825ffbb5cc4555b81f1085e201aa8b5ff21c9d270a",
+          "relationship": "declared_source_not_asserted_regeneration"
+        }
+      ]
+    },
+    {
+      "path": "/publikaciok/ai-lathatosag-entitasmernokseg-magyarorszag-2026/index.md",
+      "url": "https://www.varhelyicsanad.hu/publikaciok/ai-lathatosag-entitasmernokseg-magyarorszag-2026/index.md",
+      "role": "markdown_representation",
+      "media_type": "text/markdown",
+      "http_content_type": "text/markdown; charset=utf-8",
+      "http_status": 200,
+      "final_url": "https://www.varhelyicsanad.hu/publikaciok/ai-lathatosag-entitasmernokseg-magyarorszag-2026/index.md",
+      "languages": [
+        "hu"
+      ],
+      "snapshot_date": "2027-01-02",
+      "size_bytes": 246387,
+      "sha256": "15c9957d971790707ed5e71c2500bc608badf3f00795641d055b990f9b145d92",
+      "listed_in_sitemap": false,
+      "verification_status": "live_http_200_bytes_measured",
+      "charset": "UTF-8",
+      "description": "Published derived representation; live bytes verified, semantic parity not asserted.",
+      "canonical_url": "https://www.varhelyicsanad.hu/publikaciok/ai-lathatosag-entitasmernokseg-magyarorszag-2026/",
+      "authority": "derived_representation",
+      "derived_from": [
+        {
+          "url": "https://www.varhelyicsanad.hu/publikaciok/ai-lathatosag-entitasmernokseg-magyarorszag-2026/",
+          "observed_live_sha256": "d4f6b3c749c4bac9098cd08d9bf3f460fdc981ad559c2ad76a820f6f791babc2",
+          "relationship": "declared_source_not_asserted_regeneration"
+        }
+      ]
+    },
+    {
+      "path": "/publikaciok/geppel-olvashato-web/index.md",
+      "url": "https://www.varhelyicsanad.hu/publikaciok/geppel-olvashato-web/index.md",
+      "role": "markdown_representation",
+      "media_type": "text/markdown",
+      "http_content_type": "text/markdown; charset=utf-8",
+      "http_status": 200,
+      "final_url": "https://www.varhelyicsanad.hu/publikaciok/geppel-olvashato-web/index.md",
+      "languages": [
+        "hu"
+      ],
+      "snapshot_date": "2027-01-02",
+      "size_bytes": 71308,
+      "sha256": "909066f37a34557b67d6cdb5d5628316b702710c985cac509dc08a8712e16194",
+      "listed_in_sitemap": false,
+      "verification_status": "live_http_200_bytes_measured",
+      "charset": "UTF-8",
+      "description": "Published derived representation; live bytes verified, semantic parity not asserted.",
+      "canonical_url": "https://www.varhelyicsanad.hu/publikaciok/geppel-olvashato-web/",
+      "authority": "derived_representation",
+      "derived_from": [
+        {
+          "url": "https://www.varhelyicsanad.hu/publikaciok/geppel-olvashato-web/",
+          "observed_live_sha256": "2ac3713c96ba665e8dcaebf61c52b80885e4061057bfd2b6636180c9cec1ce9d",
+          "relationship": "declared_source_not_asserted_regeneration"
+        }
+      ]
+    },
+    {
+      "path": "/publikaciok/llm-first-webarchitektura/index.md",
+      "url": "https://www.varhelyicsanad.hu/publikaciok/llm-first-webarchitektura/index.md",
+      "role": "markdown_representation",
+      "media_type": "text/markdown",
+      "http_content_type": "text/markdown; charset=utf-8",
+      "http_status": 200,
+      "final_url": "https://www.varhelyicsanad.hu/publikaciok/llm-first-webarchitektura/index.md",
+      "languages": [
+        "hu"
+      ],
+      "snapshot_date": "2027-01-02",
+      "size_bytes": 69992,
+      "sha256": "72f6ffbf2c3e647a1c7b9d48d775a5ca7384708a3f75604abc3b5e08b8e037eb",
+      "listed_in_sitemap": false,
+      "verification_status": "live_http_200_bytes_measured",
+      "charset": "UTF-8",
+      "description": "Published derived representation; live bytes verified, semantic parity not asserted.",
+      "canonical_url": "https://www.varhelyicsanad.hu/publikaciok/llm-first-webarchitektura/",
+      "authority": "derived_representation",
+      "derived_from": [
+        {
+          "url": "https://www.varhelyicsanad.hu/publikaciok/llm-first-webarchitektura/",
+          "observed_live_sha256": "888054d986a5ddf691eb0bff995be69b9b1f6101798b75d5458cf8851ac5d254",
+          "relationship": "declared_source_not_asserted_regeneration"
+        }
+      ]
+    },
+    {
+      "path": "/publikaciok/people-first-llm-first-magyar-vallalkozasok/index.md",
+      "url": "https://www.varhelyicsanad.hu/publikaciok/people-first-llm-first-magyar-vallalkozasok/index.md",
+      "role": "markdown_representation",
+      "media_type": "text/markdown",
+      "http_content_type": "text/markdown; charset=utf-8",
+      "http_status": 200,
+      "final_url": "https://www.varhelyicsanad.hu/publikaciok/people-first-llm-first-magyar-vallalkozasok/index.md",
+      "languages": [
+        "hu"
+      ],
+      "snapshot_date": "2027-01-02",
+      "size_bytes": 78441,
+      "sha256": "b3970a2272dcb4a5191f97854d3c9b3b330b8ee10e3b79b25c08e59ede1fc84f",
+      "listed_in_sitemap": false,
+      "verification_status": "live_http_200_bytes_measured",
+      "charset": "UTF-8",
+      "description": "Published derived representation; live bytes verified, semantic parity not asserted.",
+      "canonical_url": "https://www.varhelyicsanad.hu/publikaciok/people-first-llm-first-magyar-vallalkozasok/",
+      "authority": "derived_representation",
+      "derived_from": [
+        {
+          "url": "https://www.varhelyicsanad.hu/publikaciok/people-first-llm-first-magyar-vallalkozasok/",
+          "observed_live_sha256": "73a24a12b79c37ff7c17292b7e90e6f0a331477f5ea2c75f28f5960c278c0209",
+          "relationship": "declared_source_not_asserted_regeneration"
+        }
+      ]
+    },
+    {
+      "path": "/entity-graph.jsonld",
+      "url": "https://www.varhelyicsanad.hu/entity-graph.jsonld",
+      "role": "central_entity_graph",
+      "media_type": "application/ld+json",
+      "http_content_type": "application/ld+json; charset=utf-8",
+      "http_status": 200,
+      "final_url": "https://www.varhelyicsanad.hu/entity-graph.jsonld",
+      "languages": [
+        "hu",
+        "en"
+      ],
+      "snapshot_date": "2027-01-02",
+      "size_bytes": 1071557,
+      "sha256": "64ffd50bc48494a1c36cc1994f6c6f50261ae4976fb12c3f574145f7fa8c4d2e",
+      "listed_in_sitemap": false,
+      "verification_status": "live_http_200_bytes_measured",
+      "charset": "UTF-8",
+      "description": "Live standalone Schema.org JSON-LD export.",
+      "authority": "derived_representation",
+      "graph_node_count": 940,
+      "distinct_node_id_count": 940,
+      "profileimage_id": "https://www.varhelyicsanad.hu/#profileimage",
+      "source_alignment": "profile-image linkage verified in all nine HTML graphs; complete graph parity not asserted"
+    },
+    {
+      "path": "/llms.txt",
+      "url": "https://www.varhelyicsanad.hu/llms.txt",
+      "role": "machine_readable_source_directory",
+      "media_type": "text/plain",
+      "http_content_type": "text/plain; charset=UTF-8",
+      "http_status": 200,
+      "final_url": "https://www.varhelyicsanad.hu/llms.txt",
+      "languages": [
+        "hu",
+        "en"
+      ],
+      "snapshot_date": "2027-01-02",
+      "size_bytes": 35091,
+      "sha256": "99ec94dc8a92c53db2d7ee27634a8ecbef7880a1fcac4e1e3e6eb5306550ad28",
+      "listed_in_sitemap": false,
+      "verification_status": "live_http_200_bytes_measured",
+      "charset": "UTF-8",
+      "description": "Live author-maintained source index; not a ranking directive."
+    },
+    {
+      "path": "/robots.txt",
+      "url": "https://www.varhelyicsanad.hu/robots.txt",
+      "role": "crawler_access_preferences",
+      "media_type": "text/plain",
+      "http_content_type": "text/plain",
+      "http_status": 200,
+      "final_url": "https://www.varhelyicsanad.hu/robots.txt",
+      "languages": [],
+      "snapshot_date": "2027-01-02",
+      "size_bytes": 7275,
+      "sha256": "5c958d35c629b3d575e06a812340aefb9f82d5270d5f1347d244e27e9106590d",
+      "listed_in_sitemap": false,
+      "verification_status": "live_http_200_bytes_measured",
+      "charset": "UTF-8",
+      "description": "Live crawler directives; no indexing guarantee."
+    },
+    {
+      "path": "/sitemap.xml",
+      "url": "https://www.varhelyicsanad.hu/sitemap.xml",
+      "role": "xml_sitemap",
+      "media_type": "application/xml",
+      "http_content_type": "application/xml",
+      "http_status": 200,
+      "final_url": "https://www.varhelyicsanad.hu/sitemap.xml",
+      "languages": [],
+      "snapshot_date": "2027-01-02",
+      "size_bytes": 3192,
+      "sha256": "a80b599031a850ad8addce92896aa5d604b9a0c10a78c8e66c7d6026cd51238c",
+      "listed_in_sitemap": false,
+      "verification_status": "live_http_200_bytes_measured",
+      "charset": "UTF-8",
+      "description": "Canonical HTML sitemap with portrait image entries.",
+      "url_count": 9,
+      "image_entry_count": 9
+    },
+    {
+      "path": "/site.webmanifest",
+      "url": "https://www.varhelyicsanad.hu/site.webmanifest",
+      "role": "web_app_manifest",
+      "media_type": null,
+      "http_content_type": null,
+      "http_status": 200,
+      "final_url": "https://www.varhelyicsanad.hu/site.webmanifest",
+      "languages": [],
+      "snapshot_date": "2027-01-02",
+      "size_bytes": 263,
+      "sha256": "7a9e07ce1f7386689917602ddc5a75750ad842e605ff764f67173529c181bf04",
+      "listed_in_sitemap": false,
+      "verification_status": "live_http_200_bytes_measured",
+      "charset": "UTF-8",
+      "description": "Separate browser-facing web app manifest; valid JSON, no Content-Type header observed; not this custom content inventory.",
+      "expected_media_type": "application/manifest+json"
+    },
+    {
+      "path": "/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/benchmark.csv",
+      "url": "https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/benchmark.csv",
+      "role": "benchmark_data",
+      "media_type": "text/csv",
+      "http_content_type": "text/csv",
+      "http_status": 200,
+      "final_url": "https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/benchmark.csv",
+      "languages": [
+        "hu"
+      ],
+      "snapshot_date": "2027-01-02",
+      "size_bytes": 6480,
+      "sha256": "f1c40728a6181a9fbd3843e53ab35f2765255c70bc08482c07a59b1d94ee23de",
+      "listed_in_sitemap": false,
+      "verification_status": "live_http_200_bytes_measured",
+      "charset": "UTF-8",
+      "description": "Published case-study data; unchanged, historical measurement scope.",
+      "authority": "first_party_observational_data"
+    },
+    {
+      "path": "/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/benchmark.json",
+      "url": "https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/benchmark.json",
+      "role": "benchmark_data",
+      "media_type": "application/json",
+      "http_content_type": "application/json",
+      "http_status": 200,
+      "final_url": "https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/benchmark.json",
+      "languages": [
+        "hu"
+      ],
+      "snapshot_date": "2027-01-02",
+      "size_bytes": 25948,
+      "sha256": "5304b83be2b335193ac7f50ae0ca5f53eb2d5079394273c1318dd1eeab177c3f",
+      "listed_in_sitemap": false,
+      "verification_status": "live_http_200_bytes_measured",
+      "charset": "UTF-8",
+      "description": "Published case-study data; unchanged, historical measurement scope.",
+      "authority": "first_party_observational_data"
+    },
+    {
+      "path": "/varhelyi-csanad-profilkep.webp",
+      "url": "https://www.varhelyicsanad.hu/varhelyi-csanad-profilkep.webp",
+      "role": "canonical_profile_image",
+      "media_type": "image/webp",
+      "http_content_type": "image/webp",
+      "http_status": 200,
+      "final_url": "https://www.varhelyicsanad.hu/varhelyi-csanad-profilkep.webp",
+      "languages": [],
+      "snapshot_date": "2027-01-02",
+      "size_bytes": 38902,
+      "sha256": "9477c274204b659eed8186ee2e4a7804e12d27efac51b162f78bbb828affb327",
+      "listed_in_sitemap": false,
+      "verification_status": "live_http_200_bytes_measured",
+      "description": "Official light-background profile portrait.",
+      "width": 1254,
+      "height": 1254,
+      "listed_in_image_sitemap": true,
+      "document_id": "https://www.varhelyicsanad.hu/#profileimage"
+    },
+    {
+      "path": "/varhelyi-csanad.webp",
+      "url": "https://www.varhelyicsanad.hu/varhelyi-csanad.webp",
+      "role": "visual_brand_portrait",
+      "media_type": "image/webp",
+      "http_content_type": "image/webp",
+      "http_status": 200,
+      "final_url": "https://www.varhelyicsanad.hu/varhelyi-csanad.webp",
+      "languages": [],
+      "snapshot_date": "2027-01-02",
+      "size_bytes": 48830,
+      "sha256": "6bab9bee920ea7d4b0523b46be449bbacbfd51d37302b3e0a7ece286bd2fac31",
+      "listed_in_sitemap": false,
+      "verification_status": "live_http_200_bytes_measured",
+      "description": "Dark-background visual branding portrait; not the canonical profile image.",
+      "width": 1050,
+      "height": 1050,
+      "listed_in_image_sitemap": false
+    }
+  ]
+}

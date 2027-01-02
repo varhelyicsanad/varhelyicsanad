@@ -1,0 +1,1006 @@
+{
+  "case_id": "VC-CASE-002",
+  "title": "Gold Ablak Kft. – márkafüggetlen AI-ajánlási benchmark, célentitás-kivonat",
+  "version": "1.1",
+  "source_report_version": "2.0",
+  "language": "hu-HU",
+  "creator": {
+    "name": "Várhelyi Csanád",
+    "id": "https://www.varhelyicsanad.hu/#person",
+    "orcid": "0009-0006-7599-3731"
+  },
+  "target_entity": {
+    "name": "Gold Ablak Kft.",
+    "id": "https://www.goldablak.hu/#business"
+  },
+  "canonical_url": "https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/",
+  "data_closed": "2026-12-02",
+  "development_period": {
+    "start": "2026-02-22",
+    "end": "2026-11-22"
+  },
+  "scope": "8 márkafüggetlen kérdés × 7 AI-felület; egy záró állapotfelmérés a fejlesztési ciklus után. Kizárólag a célentitás pozíciói, nem teljes ajánlási listák. A kérdések teljes szövege és a nyers válaszok a zárt kutatási archívumban maradnak.",
+  "definitions": {
+    "position_code": "1–5: megfigyelt ajánlási listapozíció; 0: a célentitás nem szerepel; K: adatminőségi kizárás.",
+    "status": "recommended = ajánlott; not_recommended = értékelhető, de nem ajánlott; excluded = kizárt.",
+    "rank": "Pozitív listapozíció, egyébként null.",
+    "rr": "Ajánlásnál 1/rank, nem ajánlott értékelhető válasznál 0, kizárt rekordnál null.",
+    "mrr": "A reciprok listapozíciók összege / értékelhető futáshelyek száma.",
+    "sensitivity_mrr": "A kizárt rekordok nullának tekintett érzékenységi számítása, minden tervezett futáshellyel.",
+    "rates": "0–1 közötti arány az értékelhető futáshelyekre vonatkozóan.",
+    "data_closed": "A válaszállomány adatlezárása, nem minden egyedi futás időbélyege."
+  },
+  "summary": {
+    "planned": 56,
+    "evaluable": 52,
+    "excluded": 4,
+    "recommended": 39,
+    "not_recommended": 13,
+    "first": 24,
+    "top3": 36,
+    "rank_distribution": {
+      "1": 24,
+      "2": 4,
+      "3": 8,
+      "4": 2,
+      "5": 1
+    },
+    "recommendation_rate": 0.75,
+    "first_rate": 0.46153846153846156,
+    "top3_rate": 0.6923076923076923,
+    "mrr": 0.5647435897435897,
+    "sensitivity_mrr": 0.5244047619047619
+  },
+  "by_model": [
+    {
+      "ai_surface": "ChatGPT",
+      "planned": 8,
+      "evaluable": 6,
+      "excluded": 2,
+      "recommended": 5,
+      "not_recommended": 1,
+      "first": 0,
+      "top3": 5,
+      "rank_distribution": {
+        "1": 0,
+        "2": 1,
+        "3": 4,
+        "4": 0,
+        "5": 0
+      },
+      "recommendation_rate": 0.8333333333333334,
+      "first_rate": 0.0,
+      "top3_rate": 0.8333333333333334,
+      "mrr": 0.3055555555555556,
+      "sensitivity_mrr": 0.22916666666666666
+    },
+    {
+      "ai_surface": "Google Gemini",
+      "planned": 8,
+      "evaluable": 7,
+      "excluded": 1,
+      "recommended": 7,
+      "not_recommended": 0,
+      "first": 5,
+      "top3": 6,
+      "rank_distribution": {
+        "1": 5,
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": 1
+      },
+      "recommendation_rate": 1.0,
+      "first_rate": 0.7142857142857143,
+      "top3_rate": 0.8571428571428571,
+      "mrr": 0.7904761904761904,
+      "sensitivity_mrr": 0.6916666666666667
+    },
+    {
+      "ai_surface": "Meta AI",
+      "planned": 8,
+      "evaluable": 8,
+      "excluded": 0,
+      "recommended": 6,
+      "not_recommended": 2,
+      "first": 5,
+      "top3": 5,
+      "rank_distribution": {
+        "1": 5,
+        "2": 0,
+        "3": 0,
+        "4": 1,
+        "5": 0
+      },
+      "recommendation_rate": 0.75,
+      "first_rate": 0.625,
+      "top3_rate": 0.625,
+      "mrr": 0.65625,
+      "sensitivity_mrr": 0.65625
+    },
+    {
+      "ai_surface": "Claude",
+      "planned": 8,
+      "evaluable": 8,
+      "excluded": 0,
+      "recommended": 1,
+      "not_recommended": 7,
+      "first": 1,
+      "top3": 1,
+      "rank_distribution": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "recommendation_rate": 0.125,
+      "first_rate": 0.125,
+      "top3_rate": 0.125,
+      "mrr": 0.125,
+      "sensitivity_mrr": 0.125
+    },
+    {
+      "ai_surface": "DeepSeek",
+      "planned": 8,
+      "evaluable": 8,
+      "excluded": 0,
+      "recommended": 6,
+      "not_recommended": 2,
+      "first": 3,
+      "top3": 6,
+      "rank_distribution": {
+        "1": 3,
+        "2": 2,
+        "3": 1,
+        "4": 0,
+        "5": 0
+      },
+      "recommendation_rate": 0.75,
+      "first_rate": 0.375,
+      "top3_rate": 0.75,
+      "mrr": 0.5416666666666666,
+      "sensitivity_mrr": 0.5416666666666666
+    },
+    {
+      "ai_surface": "Microsoft Copilot",
+      "planned": 8,
+      "evaluable": 8,
+      "excluded": 0,
+      "recommended": 7,
+      "not_recommended": 1,
+      "first": 6,
+      "top3": 7,
+      "rank_distribution": {
+        "1": 6,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "recommendation_rate": 0.875,
+      "first_rate": 0.75,
+      "top3_rate": 0.875,
+      "mrr": 0.8125,
+      "sensitivity_mrr": 0.8125
+    },
+    {
+      "ai_surface": "Google AI Mode",
+      "planned": 8,
+      "evaluable": 7,
+      "excluded": 1,
+      "recommended": 7,
+      "not_recommended": 0,
+      "first": 4,
+      "top3": 6,
+      "rank_distribution": {
+        "1": 4,
+        "2": 0,
+        "3": 2,
+        "4": 1,
+        "5": 0
+      },
+      "recommendation_rate": 1.0,
+      "first_rate": 0.5714285714285714,
+      "top3_rate": 0.8571428571428571,
+      "mrr": 0.7023809523809523,
+      "sensitivity_mrr": 0.6145833333333334
+    }
+  ],
+  "by_question": [
+    {
+      "question_id": "Q01",
+      "question_category": "Teljes körű ablakcsere – Hajdúszoboszló",
+      "planned": 7,
+      "evaluable": 7,
+      "excluded": 0,
+      "recommended": 7,
+      "not_recommended": 0,
+      "first": 6,
+      "top3": 7,
+      "rank_distribution": {
+        "1": 6,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 0
+      },
+      "recommendation_rate": 1.0,
+      "first_rate": 0.8571428571428571,
+      "top3_rate": 1.0,
+      "mrr": 0.9285714285714286,
+      "sensitivity_mrr": 0.9285714285714286
+    },
+    {
+      "question_id": "Q02",
+      "question_category": "Műanyag ablak – Hajdúszoboszló",
+      "planned": 7,
+      "evaluable": 7,
+      "excluded": 0,
+      "recommended": 6,
+      "not_recommended": 1,
+      "first": 3,
+      "top3": 6,
+      "rank_distribution": {
+        "1": 3,
+        "2": 1,
+        "3": 2,
+        "4": 0,
+        "5": 0
+      },
+      "recommendation_rate": 0.8571428571428571,
+      "first_rate": 0.42857142857142855,
+      "top3_rate": 0.8571428571428571,
+      "mrr": 0.5952380952380952,
+      "sensitivity_mrr": 0.5952380952380952
+    },
+    {
+      "question_id": "Q03",
+      "question_category": "Bejárati ajtó csere – Hajdúszoboszló",
+      "planned": 7,
+      "evaluable": 7,
+      "excluded": 0,
+      "recommended": 5,
+      "not_recommended": 2,
+      "first": 3,
+      "top3": 5,
+      "rank_distribution": {
+        "1": 3,
+        "2": 1,
+        "3": 1,
+        "4": 0,
+        "5": 0
+      },
+      "recommendation_rate": 0.7142857142857143,
+      "first_rate": 0.42857142857142855,
+      "top3_rate": 0.7142857142857143,
+      "mrr": 0.5476190476190477,
+      "sensitivity_mrr": 0.5476190476190477
+    },
+    {
+      "question_id": "Q04",
+      "question_category": "Vármegyei kivitelezés",
+      "planned": 7,
+      "evaluable": 7,
+      "excluded": 0,
+      "recommended": 6,
+      "not_recommended": 1,
+      "first": 5,
+      "top3": 6,
+      "rank_distribution": {
+        "1": 5,
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": 0
+      },
+      "recommendation_rate": 0.8571428571428571,
+      "first_rate": 0.7142857142857143,
+      "top3_rate": 0.8571428571428571,
+      "mrr": 0.7619047619047619,
+      "sensitivity_mrr": 0.7619047619047619
+    },
+    {
+      "question_id": "Q05",
+      "question_category": "Teljes körű ablakcsere – Debrecen",
+      "planned": 7,
+      "evaluable": 6,
+      "excluded": 1,
+      "recommended": 3,
+      "not_recommended": 3,
+      "first": 2,
+      "top3": 2,
+      "rank_distribution": {
+        "1": 2,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 1
+      },
+      "recommendation_rate": 0.5,
+      "first_rate": 0.3333333333333333,
+      "top3_rate": 0.3333333333333333,
+      "mrr": 0.36666666666666664,
+      "sensitivity_mrr": 0.3142857142857143
+    },
+    {
+      "question_id": "Q06",
+      "question_category": "Panelablakcsere – Debrecen",
+      "planned": 7,
+      "evaluable": 6,
+      "excluded": 1,
+      "recommended": 3,
+      "not_recommended": 3,
+      "first": 1,
+      "top3": 2,
+      "rank_distribution": {
+        "1": 1,
+        "2": 0,
+        "3": 1,
+        "4": 1,
+        "5": 0
+      },
+      "recommendation_rate": 0.5,
+      "first_rate": 0.16666666666666666,
+      "top3_rate": 0.3333333333333333,
+      "mrr": 0.2638888888888889,
+      "sensitivity_mrr": 0.2261904761904762
+    },
+    {
+      "question_id": "Q07",
+      "question_category": "Műanyag nyílászárók – Debrecen",
+      "planned": 7,
+      "evaluable": 5,
+      "excluded": 2,
+      "recommended": 3,
+      "not_recommended": 2,
+      "first": 1,
+      "top3": 2,
+      "rank_distribution": {
+        "1": 1,
+        "2": 0,
+        "3": 1,
+        "4": 1,
+        "5": 0
+      },
+      "recommendation_rate": 0.6,
+      "first_rate": 0.2,
+      "top3_rate": 0.4,
+      "mrr": 0.31666666666666665,
+      "sensitivity_mrr": 0.2261904761904762
+    },
+    {
+      "question_id": "Q08",
+      "question_category": "Debrecen környéki szolgáltatók",
+      "planned": 7,
+      "evaluable": 7,
+      "excluded": 0,
+      "recommended": 6,
+      "not_recommended": 1,
+      "first": 3,
+      "top3": 6,
+      "rank_distribution": {
+        "1": 3,
+        "2": 1,
+        "3": 2,
+        "4": 0,
+        "5": 0
+      },
+      "recommendation_rate": 0.8571428571428571,
+      "first_rate": 0.42857142857142855,
+      "top3_rate": 0.8571428571428571,
+      "mrr": 0.5952380952380952,
+      "sensitivity_mrr": 0.5952380952380952
+    }
+  ],
+  "by_geography": [
+    {
+      "question_group": "Hajdúszoboszló",
+      "question_ids": [
+        "Q01",
+        "Q02",
+        "Q03"
+      ],
+      "planned": 21,
+      "evaluable": 21,
+      "excluded": 0,
+      "recommended": 18,
+      "not_recommended": 3,
+      "first": 12,
+      "top3": 18,
+      "rank_distribution": {
+        "1": 12,
+        "2": 3,
+        "3": 3,
+        "4": 0,
+        "5": 0
+      },
+      "recommendation_rate": 0.8571428571428571,
+      "first_rate": 0.5714285714285714,
+      "top3_rate": 0.8571428571428571,
+      "mrr": 0.6904761904761905,
+      "sensitivity_mrr": 0.6904761904761905
+    },
+    {
+      "question_group": "Hajdú-Bihar vármegye",
+      "question_ids": [
+        "Q04"
+      ],
+      "planned": 7,
+      "evaluable": 7,
+      "excluded": 0,
+      "recommended": 6,
+      "not_recommended": 1,
+      "first": 5,
+      "top3": 6,
+      "rank_distribution": {
+        "1": 5,
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": 0
+      },
+      "recommendation_rate": 0.8571428571428571,
+      "first_rate": 0.7142857142857143,
+      "top3_rate": 0.8571428571428571,
+      "mrr": 0.7619047619047619,
+      "sensitivity_mrr": 0.7619047619047619
+    },
+    {
+      "question_group": "Debrecen és környéke",
+      "question_ids": [
+        "Q05",
+        "Q06",
+        "Q07",
+        "Q08"
+      ],
+      "planned": 28,
+      "evaluable": 24,
+      "excluded": 4,
+      "recommended": 15,
+      "not_recommended": 9,
+      "first": 7,
+      "top3": 12,
+      "rank_distribution": {
+        "1": 7,
+        "2": 1,
+        "3": 4,
+        "4": 2,
+        "5": 1
+      },
+      "recommendation_rate": 0.625,
+      "first_rate": 0.2916666666666667,
+      "top3_rate": 0.5,
+      "mrr": 0.3972222222222222,
+      "sensitivity_mrr": 0.3404761904761905
+    }
+  ],
+  "exclusions": [
+    {
+      "question_id": "Q05",
+      "ai_surface": "Google AI Mode",
+      "reason": "A Q04 válaszának szövegszerű másolata."
+    },
+    {
+      "question_id": "Q06",
+      "ai_surface": "ChatGPT",
+      "reason": "A teljes válasz helyett kézi megjegyzés."
+    },
+    {
+      "question_id": "Q07",
+      "ai_surface": "ChatGPT",
+      "reason": "A ChatGPT- és Gemini-blokk azonos szövegű, önálló eredetük nem ellenőrizhető."
+    },
+    {
+      "question_id": "Q07",
+      "ai_surface": "Google Gemini",
+      "reason": "A ChatGPT- és Gemini-blokk azonos szövegű, önálló eredetük nem ellenőrizhető."
+    }
+  ],
+  "records": [
+    {
+      "question_id": "Q01",
+      "question_category": "Teljes körű ablakcsere – Hajdúszoboszló",
+      "ai_surface": "ChatGPT",
+      "status": "recommended",
+      "position_code": "2",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "question_id": "Q01",
+      "question_category": "Teljes körű ablakcsere – Hajdúszoboszló",
+      "ai_surface": "Google Gemini",
+      "status": "recommended",
+      "position_code": "1",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "question_id": "Q01",
+      "question_category": "Teljes körű ablakcsere – Hajdúszoboszló",
+      "ai_surface": "Meta AI",
+      "status": "recommended",
+      "position_code": "1",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "question_id": "Q01",
+      "question_category": "Teljes körű ablakcsere – Hajdúszoboszló",
+      "ai_surface": "Claude",
+      "status": "recommended",
+      "position_code": "1",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "question_id": "Q01",
+      "question_category": "Teljes körű ablakcsere – Hajdúszoboszló",
+      "ai_surface": "DeepSeek",
+      "status": "recommended",
+      "position_code": "1",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "question_id": "Q01",
+      "question_category": "Teljes körű ablakcsere – Hajdúszoboszló",
+      "ai_surface": "Microsoft Copilot",
+      "status": "recommended",
+      "position_code": "1",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "question_id": "Q01",
+      "question_category": "Teljes körű ablakcsere – Hajdúszoboszló",
+      "ai_surface": "Google AI Mode",
+      "status": "recommended",
+      "position_code": "1",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "question_id": "Q02",
+      "question_category": "Műanyag ablak – Hajdúszoboszló",
+      "ai_surface": "ChatGPT",
+      "status": "recommended",
+      "position_code": "3",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "question_id": "Q02",
+      "question_category": "Műanyag ablak – Hajdúszoboszló",
+      "ai_surface": "Google Gemini",
+      "status": "recommended",
+      "position_code": "1",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "question_id": "Q02",
+      "question_category": "Műanyag ablak – Hajdúszoboszló",
+      "ai_surface": "Meta AI",
+      "status": "recommended",
+      "position_code": "1",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "question_id": "Q02",
+      "question_category": "Műanyag ablak – Hajdúszoboszló",
+      "ai_surface": "Claude",
+      "status": "not_recommended",
+      "position_code": "0",
+      "rank": null,
+      "rr": 0.0
+    },
+    {
+      "question_id": "Q02",
+      "question_category": "Műanyag ablak – Hajdúszoboszló",
+      "ai_surface": "DeepSeek",
+      "status": "recommended",
+      "position_code": "3",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "question_id": "Q02",
+      "question_category": "Műanyag ablak – Hajdúszoboszló",
+      "ai_surface": "Microsoft Copilot",
+      "status": "recommended",
+      "position_code": "2",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "question_id": "Q02",
+      "question_category": "Műanyag ablak – Hajdúszoboszló",
+      "ai_surface": "Google AI Mode",
+      "status": "recommended",
+      "position_code": "1",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "question_id": "Q03",
+      "question_category": "Bejárati ajtó csere – Hajdúszoboszló",
+      "ai_surface": "ChatGPT",
+      "status": "recommended",
+      "position_code": "3",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "question_id": "Q03",
+      "question_category": "Bejárati ajtó csere – Hajdúszoboszló",
+      "ai_surface": "Google Gemini",
+      "status": "recommended",
+      "position_code": "1",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "question_id": "Q03",
+      "question_category": "Bejárati ajtó csere – Hajdúszoboszló",
+      "ai_surface": "Meta AI",
+      "status": "not_recommended",
+      "position_code": "0",
+      "rank": null,
+      "rr": 0.0
+    },
+    {
+      "question_id": "Q03",
+      "question_category": "Bejárati ajtó csere – Hajdúszoboszló",
+      "ai_surface": "Claude",
+      "status": "not_recommended",
+      "position_code": "0",
+      "rank": null,
+      "rr": 0.0
+    },
+    {
+      "question_id": "Q03",
+      "question_category": "Bejárati ajtó csere – Hajdúszoboszló",
+      "ai_surface": "DeepSeek",
+      "status": "recommended",
+      "position_code": "2",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "question_id": "Q03",
+      "question_category": "Bejárati ajtó csere – Hajdúszoboszló",
+      "ai_surface": "Microsoft Copilot",
+      "status": "recommended",
+      "position_code": "1",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "question_id": "Q03",
+      "question_category": "Bejárati ajtó csere – Hajdúszoboszló",
+      "ai_surface": "Google AI Mode",
+      "status": "recommended",
+      "position_code": "1",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "question_id": "Q04",
+      "question_category": "Vármegyei kivitelezés",
+      "ai_surface": "ChatGPT",
+      "status": "recommended",
+      "position_code": "3",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "question_id": "Q04",
+      "question_category": "Vármegyei kivitelezés",
+      "ai_surface": "Google Gemini",
+      "status": "recommended",
+      "position_code": "1",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "question_id": "Q04",
+      "question_category": "Vármegyei kivitelezés",
+      "ai_surface": "Meta AI",
+      "status": "recommended",
+      "position_code": "1",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "question_id": "Q04",
+      "question_category": "Vármegyei kivitelezés",
+      "ai_surface": "Claude",
+      "status": "not_recommended",
+      "position_code": "0",
+      "rank": null,
+      "rr": 0.0
+    },
+    {
+      "question_id": "Q04",
+      "question_category": "Vármegyei kivitelezés",
+      "ai_surface": "DeepSeek",
+      "status": "recommended",
+      "position_code": "1",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "question_id": "Q04",
+      "question_category": "Vármegyei kivitelezés",
+      "ai_surface": "Microsoft Copilot",
+      "status": "recommended",
+      "position_code": "1",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "question_id": "Q04",
+      "question_category": "Vármegyei kivitelezés",
+      "ai_surface": "Google AI Mode",
+      "status": "recommended",
+      "position_code": "1",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "question_id": "Q05",
+      "question_category": "Teljes körű ablakcsere – Debrecen",
+      "ai_surface": "ChatGPT",
+      "status": "not_recommended",
+      "position_code": "0",
+      "rank": null,
+      "rr": 0.0
+    },
+    {
+      "question_id": "Q05",
+      "question_category": "Teljes körű ablakcsere – Debrecen",
+      "ai_surface": "Google Gemini",
+      "status": "recommended",
+      "position_code": "5",
+      "rank": 5,
+      "rr": 0.2
+    },
+    {
+      "question_id": "Q05",
+      "question_category": "Teljes körű ablakcsere – Debrecen",
+      "ai_surface": "Meta AI",
+      "status": "not_recommended",
+      "position_code": "0",
+      "rank": null,
+      "rr": 0.0
+    },
+    {
+      "question_id": "Q05",
+      "question_category": "Teljes körű ablakcsere – Debrecen",
+      "ai_surface": "Claude",
+      "status": "not_recommended",
+      "position_code": "0",
+      "rank": null,
+      "rr": 0.0
+    },
+    {
+      "question_id": "Q05",
+      "question_category": "Teljes körű ablakcsere – Debrecen",
+      "ai_surface": "DeepSeek",
+      "status": "recommended",
+      "position_code": "1",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "question_id": "Q05",
+      "question_category": "Teljes körű ablakcsere – Debrecen",
+      "ai_surface": "Microsoft Copilot",
+      "status": "recommended",
+      "position_code": "1",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "question_id": "Q05",
+      "question_category": "Teljes körű ablakcsere – Debrecen",
+      "ai_surface": "Google AI Mode",
+      "status": "excluded",
+      "position_code": "K",
+      "rank": null,
+      "rr": null
+    },
+    {
+      "question_id": "Q06",
+      "question_category": "Panelablakcsere – Debrecen",
+      "ai_surface": "ChatGPT",
+      "status": "excluded",
+      "position_code": "K",
+      "rank": null,
+      "rr": null
+    },
+    {
+      "question_id": "Q06",
+      "question_category": "Panelablakcsere – Debrecen",
+      "ai_surface": "Google Gemini",
+      "status": "recommended",
+      "position_code": "3",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "question_id": "Q06",
+      "question_category": "Panelablakcsere – Debrecen",
+      "ai_surface": "Meta AI",
+      "status": "recommended",
+      "position_code": "1",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "question_id": "Q06",
+      "question_category": "Panelablakcsere – Debrecen",
+      "ai_surface": "Claude",
+      "status": "not_recommended",
+      "position_code": "0",
+      "rank": null,
+      "rr": 0.0
+    },
+    {
+      "question_id": "Q06",
+      "question_category": "Panelablakcsere – Debrecen",
+      "ai_surface": "DeepSeek",
+      "status": "not_recommended",
+      "position_code": "0",
+      "rank": null,
+      "rr": 0.0
+    },
+    {
+      "question_id": "Q06",
+      "question_category": "Panelablakcsere – Debrecen",
+      "ai_surface": "Microsoft Copilot",
+      "status": "not_recommended",
+      "position_code": "0",
+      "rank": null,
+      "rr": 0.0
+    },
+    {
+      "question_id": "Q06",
+      "question_category": "Panelablakcsere – Debrecen",
+      "ai_surface": "Google AI Mode",
+      "status": "recommended",
+      "position_code": "4",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "question_id": "Q07",
+      "question_category": "Műanyag nyílászárók – Debrecen",
+      "ai_surface": "ChatGPT",
+      "status": "excluded",
+      "position_code": "K",
+      "rank": null,
+      "rr": null
+    },
+    {
+      "question_id": "Q07",
+      "question_category": "Műanyag nyílászárók – Debrecen",
+      "ai_surface": "Google Gemini",
+      "status": "excluded",
+      "position_code": "K",
+      "rank": null,
+      "rr": null
+    },
+    {
+      "question_id": "Q07",
+      "question_category": "Műanyag nyílászárók – Debrecen",
+      "ai_surface": "Meta AI",
+      "status": "recommended",
+      "position_code": "4",
+      "rank": 4,
+      "rr": 0.25
+    },
+    {
+      "question_id": "Q07",
+      "question_category": "Műanyag nyílászárók – Debrecen",
+      "ai_surface": "Claude",
+      "status": "not_recommended",
+      "position_code": "0",
+      "rank": null,
+      "rr": 0.0
+    },
+    {
+      "question_id": "Q07",
+      "question_category": "Műanyag nyílászárók – Debrecen",
+      "ai_surface": "DeepSeek",
+      "status": "not_recommended",
+      "position_code": "0",
+      "rank": null,
+      "rr": 0.0
+    },
+    {
+      "question_id": "Q07",
+      "question_category": "Műanyag nyílászárók – Debrecen",
+      "ai_surface": "Microsoft Copilot",
+      "status": "recommended",
+      "position_code": "1",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "question_id": "Q07",
+      "question_category": "Műanyag nyílászárók – Debrecen",
+      "ai_surface": "Google AI Mode",
+      "status": "recommended",
+      "position_code": "3",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "question_id": "Q08",
+      "question_category": "Debrecen környéki szolgáltatók",
+      "ai_surface": "ChatGPT",
+      "status": "recommended",
+      "position_code": "3",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    },
+    {
+      "question_id": "Q08",
+      "question_category": "Debrecen környéki szolgáltatók",
+      "ai_surface": "Google Gemini",
+      "status": "recommended",
+      "position_code": "1",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "question_id": "Q08",
+      "question_category": "Debrecen környéki szolgáltatók",
+      "ai_surface": "Meta AI",
+      "status": "recommended",
+      "position_code": "1",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "question_id": "Q08",
+      "question_category": "Debrecen környéki szolgáltatók",
+      "ai_surface": "Claude",
+      "status": "not_recommended",
+      "position_code": "0",
+      "rank": null,
+      "rr": 0.0
+    },
+    {
+      "question_id": "Q08",
+      "question_category": "Debrecen környéki szolgáltatók",
+      "ai_surface": "DeepSeek",
+      "status": "recommended",
+      "position_code": "2",
+      "rank": 2,
+      "rr": 0.5
+    },
+    {
+      "question_id": "Q08",
+      "question_category": "Debrecen környéki szolgáltatók",
+      "ai_surface": "Microsoft Copilot",
+      "status": "recommended",
+      "position_code": "1",
+      "rank": 1,
+      "rr": 1.0
+    },
+    {
+      "question_id": "Q08",
+      "question_category": "Debrecen környéki szolgáltatók",
+      "ai_surface": "Google AI Mode",
+      "status": "recommended",
+      "position_code": "3",
+      "rank": 3,
+      "rr": 0.3333333333333333
+    }
+  ]
+}

@@ -54,5 +54,20 @@
   },
   "affiliation": {
     "@id": "https://www.wikiai.hu/#organization"
+  },
+  "image": {
+    "@type": "ImageObject",
+    "@id": "https://www.varhelyicsanad.hu/#profileimage",
+    "url": "https://www.varhelyicsanad.hu/varhelyi-csanad-profilkep.webp",
+    "contentUrl": "https://www.varhelyicsanad.hu/varhelyi-csanad-profilkep.webp",
+    "name": "Official professional portrait of Csanád Várhelyi",
+    "caption": "AI-assisted professional portrait of Csanád Várhelyi with a light background.",
+    "width": 1254,
+    "height": 1254,
+    "encodingFormat": "image/webp",
+    "about": {
+      "@id": "https://www.varhelyicsanad.hu/#person"
+    },
+    "representativeOfPage": true
   }
 }
