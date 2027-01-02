@@ -126,6 +126,15 @@ A szoftver az Entity Engineering, technikai SEO, AEO, GEO, LLMO és LLM-first ar
 
 A 2026. november 30-án megjelent független, feltáró kutatási jelentés 7 AI-rendszer, 26 rögzített kérdés, 182 alapfutás és 8 külön ismétlés alapján vizsgálja a névlistákat, az ajánlási stabilitást és a forráshivatkozásokat. Az AI SEO, GEO, AEO, AIO, LLMO és Entity Engineering területén alkalmazható auditkeretrendszert tárgyal. A szerzői esettanulmány elkülönített, az érintettséget feltünteti; a kutatás nem országos rangsor, nem igazol oksági hatást, és nem esett át független tudományos lektoráláson.
 
+**A négy DOI-azonosítójú mű magyar webes kiadásai:** az alábbiak ugyanazon művek nyelvi reprezentációi, nem új, önálló DOI-publikációk.
+
+- [Az LLM-first weboldal-architektúra elméleti és módszertani keretrendszere](https://www.varhelyicsanad.hu/publikaciok/llm-first-webarchitektura/) — DOI [10.5281/zenodo.20069426](https://doi.org/10.5281/zenodo.20069426) · [Markdown](https://www.varhelyicsanad.hu/publikaciok/llm-first-webarchitektura/index.md)
+- [A géppel olvasható web](https://www.varhelyicsanad.hu/publikaciok/geppel-olvashato-web/) — DOI [10.5281/zenodo.20422832](https://doi.org/10.5281/zenodo.20422832) · [Markdown](https://www.varhelyicsanad.hu/publikaciok/geppel-olvashato-web/index.md)
+- [People-First, LLM-First – A magyar vállalkozások digitális értelmezhetősége](https://www.varhelyicsanad.hu/publikaciok/people-first-llm-first-magyar-vallalkozasok/) — DOI [10.5281/zenodo.23295826](https://doi.org/10.5281/zenodo.23295826) · [Markdown](https://www.varhelyicsanad.hu/publikaciok/people-first-llm-first-magyar-vallalkozasok/index.md)
+- [AI-láthatóság, AI SEO és entitásmérnökség Magyarországon – 2026](https://www.varhelyicsanad.hu/publikaciok/ai-lathatosag-entitasmernokseg-magyarorszag-2026/) — DOI [10.5281/zenodo.24680066](https://doi.org/10.5281/zenodo.24680066) · [Markdown](https://www.varhelyicsanad.hu/publikaciok/ai-lathatosag-entitasmernokseg-magyarorszag-2026/index.md)
+
+[Nyilvános kutatási adatállomány](https://github.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026) · [ChatGPT és Google – AI-láthatóság 2027: szakmai útmutató](https://www.varhelyicsanad.hu/chatgpt-google-ai-lathatosag-2027/) · [Markdown](https://www.varhelyicsanad.hu/chatgpt-google-ai-lathatosag-2027/index.md).
+
 **Szerzői azonosítók:** [ORCID 0009-0006-7599-3731](https://orcid.org/0009-0006-7599-3731) · [OpenAlex A5135596920](https://openalex.org/authors/A5135596920) · [Google Scholar](https://scholar.google.com/citations?user=8v2EfToAAAAJ) · [Medium](https://medium.com/@varhelyicsanad).
 
 A DOI tartósan azonosítja a publikációt, de önmagában nem jelent lektorálást vagy független szakmai minősítést.
@@ -155,6 +164,8 @@ A szakmai portfólió válogatott, nyilvánosan bemutatott projekteket fog össz
 
 **Kapcsolódó szakmai bizonyítékok:** [2026-os Arany Vállalkozás adatlap](https://www.aranyvallalkozas.eu/company/varhelyi-csanad-ai-weblapfejleszto-seo-aeo-llmo-szakerto-726447) · [VC-CASE-001 – dokumentált LLM-first webarchitektúra-esettanulmány](https://www.varhelyicsanad.hu/#esettanulmany-vc-case-001).
 
+**VC-CASE-002 – A generatív AI-láthatóság születése – Gold Ablak Kft.** A szerző kilenc hónapos alkalmazott fejlesztési projektjének dokumentált esettanulmánya, 2026. december 2-i adatlezárással. Nyolc márkanév nélküli kérdés hét AI-felületen: 56 tervezett, 52 értékelhető futáshely; 39 ajánlás (75,00%), 24 első hely (46,15%), 36 Top 3 hely (69,23%), MRR: 0,5647. A benchmark a fejlesztési ciklus utáni állapotot rögzíti, nem bizonyít oksági hatást vagy garantált eredményt. [HTML](https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/) · [Markdown](https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/index.md) · [CSV](https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/benchmark.csv) · [JSON](https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/benchmark.json).
+
 ## 🎙️ Szakmai szereplések és közösségi kapcsolatok
 
 - **2026. július 19. – HVTV Podcast:** beszélgetés az AI-érthető weboldalakról és a vállalkozások digitális láthatóságáról. [Videó](https://www.youtube.com/watch?v=nFFLQn7L3T0).
@@ -162,6 +173,13 @@ A szakmai portfólió válogatott, nyilvánosan bemutatott projekteket fog össz
 - **2026. október 6. – BNI Északkelet Egység, Debrecen:** szakmai főelőadás az AI-keresésről és a vállalkozások online jelenlétéről.
 - **BNI 4208 – A Debreceni Kör:** tag és kommunikációs koordinátor; közösségi tisztség, amely elkülönül az önálló tanácsadói megbízásoktól. [BNI-tagprofil](https://bni-hungary.com/hu-HU/memberdetails?encryptedMemberId=0aaM5GmIDkmMsqAZ%2B67QPw%3D%3D&name=Csan%C3%A1d+V%C3%A1rhelyi) · [BNI Északkelet Egység](https://bnieszakkelet.hu/).
 - **AI PERCEK – WikiAI.hu:** folyamatosan bővülő, magyar nyelvű szakmai podcast- és videósorozat az AI-keresésről, a vállalkozások digitális láthatóságáról és az AI gyakorlati alkalmazásáról; a WikiAI.hu szerkesztőségi tartalma, nem külön személyes márka. [Epizódok és átiratok](https://www.wikiai.hu/ai-percek-wikiai-podcast/).
+
+## 🎬 Szakmai filmek – AI-láthatóság és digitális reputáció
+
+- **[AI-láthatóság: SEO, GEO, AEO, LLMO és Entity Engineering | Várhelyi Csanád](https://www.youtube.com/watch?v=OKe_5pFEXBw)** — 2027. január 1. · 3:12. A digitális identitás, SEO, Local SEO, GEO, AEO, LLMO, Entity Engineering, LLM-first és DEA összefüggései. Magyar nyelvű film. VideoObject: `https://www.varhelyicsanad.hu/#video-ai-lathatosag-2027`.
+- **[A digitális reputációs rés – AI-láthatóság a ChatGPT és a Google korában | Várhelyi Csanád](https://www.youtube.com/watch?v=N-YadqGIQD0)** — 2027. január 2. · 4:16. A digitális reputációs rés, a generatív keresés és az AI-ajánlhatóság összefüggései. Magyar nyelvű film. VideoObject: `https://www.varhelyicsanad.hu/#video-digitalis-reputacios-res-2027`.
+
+Mindkét film Várhelyi Csanád szakmai koncepciója alapján, mesterséges intelligencia segítségével készült; saját oktatási és ismeretterjesztő tartalom, nem független médiamegjelenés vagy rangsorolási bizonyíték. Szerzői entitás: [#person](https://www.varhelyicsanad.hu/#person). [Magyar filmes szekció](https://www.varhelyicsanad.hu/#szakmai-dokumentumfilm) · [Angol filmes szekció](https://www.varhelyicsanad.hu/en/#szakmai-dokumentumfilm) · [Központi JSON-LD](https://www.varhelyicsanad.hu/entity-graph.jsonld).
 
 ## 🤝 Szakmai etika és összeférhetetlenség
 
@@ -177,6 +195,9 @@ A **varhelyicsanad.hu a saját magyar és angol nyelvű LLM-first szakmai refere
 | --- | --- |
 | Saját magyar szakmai referenciaoldal | [varhelyicsanad.hu](https://www.varhelyicsanad.hu/) |
 | Saját angol szakmai referenciaoldal | [Biography](https://www.varhelyicsanad.hu/en/) |
+| Magyar és angol Markdown | [Magyar](https://www.varhelyicsanad.hu/magyar.md) · [English](https://www.varhelyicsanad.hu/index.md) · [English HTML-declared path](https://www.varhelyicsanad.hu/en/index.md) |
+| Központi entitásgráf | [entity-graph.jsonld](https://www.varhelyicsanad.hu/entity-graph.jsonld) |
+| A két szakmai film JSON-LD-kivonata | [professional-films.jsonld](ai-knowledge-graph/schema/professional-films.jsonld) |
 | Kapcsolódó WikiAI szakértői profil | [WikiAI.hu / Várhelyi Csanád](https://www.wikiai.hu/szakertok/varhelyi-csanad/) |
 | Szakértői konzultáció és szolgáltatások | [Tanácsadás](https://www.varhelyicsanad.hu/#tanacsadas) · [Díjazás](https://www.varhelyicsanad.hu/#arazas) |
 | Saját személyentitás-azonosító | [varhelyicsanad.hu – #person](https://www.varhelyicsanad.hu/#person) |
@@ -315,6 +336,15 @@ My independent applied research concerns **LLM-first website architecture, the m
 
 Published on 30 November 2026, the independent exploratory report examines entity lists, recommendation stability and candidate source URLs across 7 AI systems, 26 fixed queries, 182 baseline observations and 8 separate repetition runs. It discusses an applied AI visibility audit framework. The author case study and conflict of interest are disclosed separately; the study does not establish a national ranking or causal optimization effects and has not undergone independent scientific peer review.
 
+**Hungarian web editions of the four DOI-identified works:** these are language representations of the same four works, not additional DOI publications.
+
+- [Az LLM-first weboldal-architektúra elméleti és módszertani keretrendszere](https://www.varhelyicsanad.hu/publikaciok/llm-first-webarchitektura/) — DOI [10.5281/zenodo.20069426](https://doi.org/10.5281/zenodo.20069426) · [Markdown](https://www.varhelyicsanad.hu/publikaciok/llm-first-webarchitektura/index.md)
+- [A géppel olvasható web](https://www.varhelyicsanad.hu/publikaciok/geppel-olvashato-web/) — DOI [10.5281/zenodo.20422832](https://doi.org/10.5281/zenodo.20422832) · [Markdown](https://www.varhelyicsanad.hu/publikaciok/geppel-olvashato-web/index.md)
+- [People-First, LLM-First – A magyar vállalkozások digitális értelmezhetősége](https://www.varhelyicsanad.hu/publikaciok/people-first-llm-first-magyar-vallalkozasok/) — DOI [10.5281/zenodo.23295826](https://doi.org/10.5281/zenodo.23295826) · [Markdown](https://www.varhelyicsanad.hu/publikaciok/people-first-llm-first-magyar-vallalkozasok/index.md)
+- [AI-láthatóság, AI SEO és entitásmérnökség Magyarországon – 2026](https://www.varhelyicsanad.hu/publikaciok/ai-lathatosag-entitasmernokseg-magyarorszag-2026/) — DOI [10.5281/zenodo.24680066](https://doi.org/10.5281/zenodo.24680066) · [Markdown](https://www.varhelyicsanad.hu/publikaciok/ai-lathatosag-entitasmernokseg-magyarorszag-2026/index.md)
+
+[Public research data](https://github.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026) · [ChatGPT & Google AI visibility 2027 — professional guide (Hungarian)](https://www.varhelyicsanad.hu/chatgpt-google-ai-lathatosag-2027/) · [Markdown](https://www.varhelyicsanad.hu/chatgpt-google-ai-lathatosag-2027/index.md).
+
 **Author and professional identifiers:** [ORCID 0009-0006-7599-3731](https://orcid.org/0009-0006-7599-3731) · [OpenAlex A5135596920](https://openalex.org/authors/A5135596920) · [Google Scholar](https://scholar.google.com/citations?user=8v2EfToAAAAJ) · [Medium](https://medium.com/@varhelyicsanad) · [Hugging Face](https://huggingface.co/varhelyicsanad).
 
 **Important distinction:** a DOI supports persistent identification and retrieval of a work; it does **not**, by itself, establish peer review, an academic degree, a university appointment or institutional endorsement. My research is independent and applied.
@@ -346,6 +376,8 @@ These are **references to documented work, not claims that every client received
 
 **Additional documented professional sources:** [2026 Arany Vállalkozás business recognition listing](https://www.aranyvallalkozas.eu/company/varhelyi-csanad-ai-weblapfejleszto-seo-aeo-llmo-szakerto-726447) · [VC-CASE-001 – documented LLM-first website architecture case study](https://www.varhelyicsanad.hu/en/#esettanulmany-vc-case-001).
 
+**VC-CASE-002 — The emergence of generative AI visibility — Gold Ablak Kft.** Author-documented case study of a nine-month applied development project, data cutoff 2026-12-02. Eight brand-free questions across seven AI interfaces: 56 planned, 52 evaluable run slots; 39 recommendations (75.00%), 24 first positions (46.15%), 36 Top 3 positions (69.23%), MRR 0.5647. A post-cycle observational benchmark, not proof of causal impact or guaranteed results. [HTML](https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/) · [Markdown](https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/index.md) · [CSV](https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/benchmark.csv) · [JSON](https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/benchmark.json).
+
 ### 6. Professional appearances, BNI and AI PERCEK
 
 - **19 July 2026 — HVTV Podcast:** a discussion about AI-interpretable websites and business visibility. [Watch on YouTube](https://www.youtube.com/watch?v=nFFLQn7L3T0).
@@ -355,6 +387,13 @@ These are **references to documented work, not claims that every client received
 - **[AI PERCEK — WikiAI.hu](https://www.wikiai.hu/ai-percek-wikiai-podcast/):** an ongoing Hungarian-language professional podcast and video series about AI, search, online visibility and practical business applications, with episode pages and transcripts. It is a WikiAI.hu editorial series, not an automatically separate personal project.
 
 Participation in professional communities and events must not be misrepresented as formal institutional appointments, exclusive partnerships or endorsements.
+
+### Professional films — AI visibility and digital reputation
+
+- **[AI Visibility: SEO, GEO, AEO, LLMO and Entity Engineering | Csanád Várhelyi](https://www.youtube.com/watch?v=OKe_5pFEXBw)** — 2027-01-01 · 3:12. Digital identity, SEO, Local SEO, GEO, AEO, LLMO, Entity Engineering, LLM-first and DEA. Original Hungarian title: *AI-láthatóság: SEO, GEO, AEO, LLMO és Entity Engineering | Várhelyi Csanád*. Language: Hungarian (`hu`). VideoObject: `https://www.varhelyicsanad.hu/#video-ai-lathatosag-2027`.
+- **[The Digital Reputation Gap – AI Visibility in the Age of ChatGPT and Google | Csanád Várhelyi](https://www.youtube.com/watch?v=N-YadqGIQD0)** — 2027-01-02 · 4:16. The digital reputation gap, generative search and AI recommendability. Original Hungarian title: *A digitális reputációs rés – AI-láthatóság a ChatGPT és a Google korában | Várhelyi Csanád*. Language: Hungarian (`hu`). VideoObject: `https://www.varhelyicsanad.hu/#video-digitalis-reputacios-res-2027`.
+
+Both films are AI-assisted educational works based on Csanád Várhelyi's professional concept, not independent media coverage or evidence of search rankings. Author entity: [#person](https://www.varhelyicsanad.hu/#person). [Hungarian profile film section](https://www.varhelyicsanad.hu/#szakmai-dokumentumfilm) · [English profile film section](https://www.varhelyicsanad.hu/en/#szakmai-dokumentumfilm) · [Central JSON-LD](https://www.varhelyicsanad.hu/entity-graph.jsonld).
 
 ### 7. Ethics, independence and realistic expectations
 
@@ -374,6 +413,9 @@ I do not guarantee **Google rankings, Knowledge Panel visibility, ChatGPT or Gem
 | --- | --- |
 | Personal English professional reference | [Biography](https://www.varhelyicsanad.hu/en/) |
 | Personal Hungarian professional reference | [varhelyicsanad.hu](https://www.varhelyicsanad.hu/) |
+| Hungarian and English Markdown | [Hungarian](https://www.varhelyicsanad.hu/magyar.md) · [English](https://www.varhelyicsanad.hu/index.md) · [English HTML-declared path](https://www.varhelyicsanad.hu/en/index.md) |
+| Central entity graph | [entity-graph.jsonld](https://www.varhelyicsanad.hu/entity-graph.jsonld) |
+| JSON-LD extract for both professional films | [professional-films.jsonld](ai-knowledge-graph/schema/professional-films.jsonld) |
 | Related WikiAI expert profile | [WikiAI.hu — Várhelyi Csanád](https://www.wikiai.hu/szakertok/varhelyi-csanad/) |
 | Personal Person entity identifier | [varhelyicsanad.hu — #person](https://www.varhelyicsanad.hu/#person) |
 | Related WikiAI Person entity identifier | [WikiAI.hu — #person](https://www.wikiai.hu/szakertok/varhelyi-csanad/#person) |

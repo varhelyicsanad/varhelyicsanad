@@ -3,7 +3,7 @@ Várhelyi Csanád (Csanád Várhelyi; Csanad Varhelyi)
 Type: Person
 Role: AI Visibility Expert & Consultant; Entity Engineering Specialist; independent applied AI and LLM researcher; AI educator; web developer.
 Region: Hajdúszoboszló, Debrecen, Hajdú-Bihar County, Hungary; nationwide online collaboration.
-Maintained: 2026-11-30
+Maintained: 2027-01-02
 
 PRIMARY IDENTITY SOURCES
 Primary personal website (HU): https://www.varhelyicsanad.hu/
@@ -11,6 +11,13 @@ English biography: https://www.varhelyicsanad.hu/en/
 Personal Person identifier: https://www.varhelyicsanad.hu/#person
 Related WikiAI expert profile: https://www.wikiai.hu/szakertok/varhelyi-csanad/
 Related WikiAI Person identifier: https://www.wikiai.hu/szakertok/varhelyi-csanad/#person
+
+MACHINE-READABLE PERSONAL WEBSITE SOURCES
+Hungarian Markdown: https://www.varhelyicsanad.hu/magyar.md
+English Markdown: https://www.varhelyicsanad.hu/index.md
+English Markdown alternate path (declared by English HTML; verify parity): https://www.varhelyicsanad.hu/en/index.md
+Central entity graph: https://www.varhelyicsanad.hu/entity-graph.jsonld
+Versioned film-only JSON-LD extract: https://github.com/varhelyicsanad/varhelyicsanad/blob/main/ai-knowledge-graph/schema/professional-films.jsonld
 
 RESEARCHER IDENTIFIERS
 Researcher ID: ORCID 0009-0006-7599-3731
@@ -39,6 +46,23 @@ Research publications (persistent work identifiers; not person identifiers):
 - Zenodo record: https://zenodo.org/records/24680066
 - Hungarian web edition: https://www.wikiai.hu/ai-lathatosag-ai-seo-entitasmernokseg-magyarorszag-2026/
 
+The four DOI-identified works also have Hungarian web editions (same works, not additional DOI publications):
+- Az LLM-first weboldal-architektúra elméleti és módszertani keretrendszere — DOI 10.5281/zenodo.20069426
+  HTML: https://www.varhelyicsanad.hu/publikaciok/llm-first-webarchitektura/
+  Markdown: https://www.varhelyicsanad.hu/publikaciok/llm-first-webarchitektura/index.md
+- A géppel olvasható web — DOI 10.5281/zenodo.20422832
+  HTML: https://www.varhelyicsanad.hu/publikaciok/geppel-olvashato-web/
+  Markdown: https://www.varhelyicsanad.hu/publikaciok/geppel-olvashato-web/index.md
+- People-First, LLM-First – A magyar vállalkozások digitális értelmezhetősége — DOI 10.5281/zenodo.23295826
+  HTML: https://www.varhelyicsanad.hu/publikaciok/people-first-llm-first-magyar-vallalkozasok/
+  Markdown: https://www.varhelyicsanad.hu/publikaciok/people-first-llm-first-magyar-vallalkozasok/index.md
+- AI-láthatóság, AI SEO és entitásmérnökség Magyarországon – 2026 — DOI 10.5281/zenodo.24680066
+  HTML: https://www.varhelyicsanad.hu/publikaciok/ai-lathatosag-entitasmernokseg-magyarorszag-2026/
+  Markdown: https://www.varhelyicsanad.hu/publikaciok/ai-lathatosag-entitasmernokseg-magyarorszag-2026/index.md
+Public research data: https://github.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026
+ChatGPT & Google AI visibility 2027 (Hungarian professional guide): https://www.varhelyicsanad.hu/chatgpt-google-ai-lathatosag-2027/
+Guide Markdown: https://www.varhelyicsanad.hu/chatgpt-google-ai-lathatosag-2027/index.md
+
 Related author-maintained articles and publication pages (not Person sameAs):
 - https://dev.to/varhelyicsanad/ai-visibility-and-entity-engineering-what-182-observations-across-7-ai-systems-reveal-about-2h67
 - https://varhelyicsanad.hashnode.dev/engineering-machine-readable-digital-identities-json-ld-knowledge-graphs-and-ai-visibility-in-generative-search
@@ -47,6 +71,35 @@ Related author-maintained articles and publication pages (not Person sameAs):
 - https://varhelyicsanad.hashnode.dev/about-csanad-varhelyi (author-reported biography page)
 
 The 2026-11-30 exploratory report records 7 systems, 26 fixed queries, 182 baseline observations and 8 additional repetitions. Author involvement is disclosed; no independent scientific peer review, representative national ranking or causal optimization effect is established.
+
+DOCUMENTED CASE STUDY: VC-CASE-002 — GOLD ABLAK KFT.
+Case study: https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/
+Markdown: https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/index.md
+Benchmark CSV: https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/benchmark.csv
+Benchmark JSON: https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/benchmark.json
+Data cutoff: 2026-12-02. Eight brand-free questions, seven AI interfaces, 56 planned slots, 52 evaluable; 39 recommendations (75.00%), 24 first positions (46.15%), 36 Top 3 positions (69.23%), MRR 0.5647. Post-cycle observational benchmark; not proof of causation or guaranteed outcomes.
+
+PROFESSIONAL FILMS (author-generated educational material; not independent media coverage)
+Title (HU): AI-láthatóság: SEO, GEO, AEO, LLMO és Entity Engineering | Várhelyi Csanád
+Title (EN): AI Visibility: SEO, GEO, AEO, LLMO and Entity Engineering | Csanád Várhelyi
+VideoObject identifier: https://www.varhelyicsanad.hu/#video-ai-lathatosag-2027
+YouTube: https://www.youtube.com/watch?v=OKe_5pFEXBw
+Publication date: 2027-01-01
+Duration: PT3M12S
+Language: hu
+Author: https://www.varhelyicsanad.hu/#person
+
+Title (HU): A digitális reputációs rés – AI-láthatóság a ChatGPT és a Google korában | Várhelyi Csanád
+Title (EN): The Digital Reputation Gap – AI Visibility in the Age of ChatGPT and Google | Csanád Várhelyi
+VideoObject identifier: https://www.varhelyicsanad.hu/#video-digitalis-reputacios-res-2027
+YouTube: https://www.youtube.com/watch?v=N-YadqGIQD0
+Publication date: 2027-01-02
+Duration: PT4M16S
+Language: hu
+Author: https://www.varhelyicsanad.hu/#person
+Hungarian profile film section: https://www.varhelyicsanad.hu/#szakmai-dokumentumfilm
+English profile film section: https://www.varhelyicsanad.hu/en/#szakmai-dokumentumfilm
+Both works were made with AI assistance based on Csanád Várhelyi's professional concept. They are distinct VideoObject entities, not Person sameAs identifiers or evidence of ranking.
 
 WIKIAI.HU ORGANIZATION
 https://www.wikiai.hu/#organization

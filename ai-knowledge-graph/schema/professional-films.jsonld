@@ -1,0 +1,127 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@id": "https://www.varhelyicsanad.hu/#video-ai-lathatosag-2027",
+      "@type": "VideoObject",
+      "about": [
+        {
+          "@id": "https://www.varhelyicsanad.hu/#person"
+        },
+        {
+          "@id": "https://www.varhelyicsanad.hu/#seo"
+        },
+        {
+          "@id": "https://www.varhelyicsanad.hu/#local-seo"
+        },
+        {
+          "@id": "https://www.varhelyicsanad.hu/#aeo"
+        },
+        {
+          "@id": "https://www.varhelyicsanad.hu/#geo"
+        },
+        {
+          "@id": "https://www.varhelyicsanad.hu/#llmo"
+        },
+        {
+          "@id": "https://www.varhelyicsanad.hu/#entity-term"
+        },
+        {
+          "@id": "https://www.varhelyicsanad.hu/#llm-first"
+        },
+        {
+          "@id": "https://www.varhelyicsanad.hu/#ai-lathatosag"
+        }
+      ],
+      "alternateName": "AI Visibility: SEO, GEO, AEO, LLMO and Entity Engineering | Csanád Várhelyi",
+      "author": {
+        "@id": "https://www.varhelyicsanad.hu/#person"
+      },
+      "creator": {
+        "@id": "https://www.varhelyicsanad.hu/#person"
+      },
+      "description": "Hogyan értelmezi a mesterséges intelligencia a digitális világot, amelyben emberek, vállalkozások és helyek információkon keresztül kapcsolódnak egymáshoz? Várhelyi Csanád AI-láthatósági szakértő és Entity Engineering specialista filmje a digitális világ gépi értelmezhetőségét mutatja be. Egy weboldal önmagában nem biztosítja a mögötte álló entitás egyértelmű azonosíthatóságát. Az Entity Engineering a digitális entitások és kapcsolataik strukturált leírásával foglalkozik, hogy a digitális identitás különböző információs környezetekben is következetesen értelmezhető legyen. Az LLM-first Website Architecture már a tervezéskor figyelembe veszi a gépi értelmezhetőséget. A Distributed Entity Architecture (DEA) Várhelyi Csanád kutatási koncepciója, amely az elosztott digitális identitást vizsgálja; az információ értékét nem csupán mennyisége, hanem pontossága és ellenőrizhetősége is meghatározza. A keresőoptimalizálás (SEO) továbbra is a digitális megtalálhatóság fontos alapja, a Local SEO pedig a helyi vállalkozások földrajzilag releváns keresésekben való megtalálhatóságát támogatja. A keresőmotorok találati listái mellett a mesterséges intelligencia már összefüggő válaszokat is generál. A GEO (Generative Engine Optimization) célja, hogy a releváns tartalmak generatív keresési válaszokban is megjelenhessenek; az AEO (Answer Engine Optimization) közvetlen, érthető válaszokra, az LLMO (Large Language Model Optimization) a digitális tartalom nagy nyelvi modellek általi értelmezhetőségére összpontosít. Az AI-láthatóság kutatása több mesterséges intelligencia rendszer válaszainak vizsgálatára is kiterjed, mert az eredmények rendszerenként eltérhetnek. A digitális jelenlét jövőjében nem elegendő láthatónak lenni: az emberek és a mesterséges intelligencia rendszerei számára egyaránt érthetőnek is kell lennünk.",
+      "duration": "PT3M12S",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/OKe_5pFEXBw",
+      "genre": "Professional film",
+      "inLanguage": "hu",
+      "keywords": [
+        "AI-láthatóság",
+        "AI visibility",
+        "SEO",
+        "Local SEO",
+        "GEO",
+        "AEO",
+        "LLMO",
+        "Entity Engineering",
+        "LLM-first Website Architecture",
+        "Distributed Entity Architecture"
+      ],
+      "name": "AI-láthatóság: SEO, GEO, AEO, LLMO és Entity Engineering | Várhelyi Csanád",
+      "publisher": {
+        "@id": "https://www.varhelyicsanad.hu/#person"
+      },
+      "thumbnailUrl": "https://www.varhelyicsanad.hu/assets/documentary-poster.webp",
+      "uploadDate": "2027-01-01",
+      "url": "https://www.youtube.com/watch?v=OKe_5pFEXBw"
+    },
+    {
+      "@id": "https://www.varhelyicsanad.hu/#video-digitalis-reputacios-res-2027",
+      "@type": "VideoObject",
+      "about": [
+        {
+          "@id": "https://www.varhelyicsanad.hu/#person"
+        },
+        {
+          "@id": "https://www.varhelyicsanad.hu/#seo"
+        },
+        {
+          "@id": "https://www.varhelyicsanad.hu/#geo"
+        },
+        {
+          "@id": "https://www.varhelyicsanad.hu/#aeo"
+        },
+        {
+          "@id": "https://www.varhelyicsanad.hu/#llmo"
+        },
+        {
+          "@id": "https://www.varhelyicsanad.hu/#entity-term"
+        },
+        {
+          "@id": "https://www.varhelyicsanad.hu/#ai-lathatosag"
+        }
+      ],
+      "alternateName": "The Digital Reputation Gap – AI Visibility in the Age of ChatGPT and Google | Csanád Várhelyi",
+      "author": {
+        "@id": "https://www.varhelyicsanad.hu/#person"
+      },
+      "creator": {
+        "@id": "https://www.varhelyicsanad.hu/#person"
+      },
+      "description": "Várhelyi Csanád AI-láthatósági szakértő és szaktanácsadó szakmai dokumentumfilmje a digitális reputációs résről, a generatív keresésről, az AI-ajánlhatóságról és az entitásmérnökségről (Entity Engineering). A film bemutatja, miért fontos a vállalkozások ellenőrizhető, következetesen értelmezhető digitális jelenléte a ChatGPT, a Google és más AI-rendszerek korában.",
+      "duration": "PT4M16S",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/N-YadqGIQD0",
+      "genre": "Professional film",
+      "inLanguage": "hu",
+      "keywords": [
+        "digitális reputáció",
+        "digital reputation gap",
+        "AI-láthatóság",
+        "AI visibility",
+        "ChatGPT",
+        "Google",
+        "GEO",
+        "AEO",
+        "LLMO",
+        "Entity Engineering"
+      ],
+      "name": "A digitális reputációs rés – AI-láthatóság a ChatGPT és a Google korában | Várhelyi Csanád",
+      "publisher": {
+        "@id": "https://www.varhelyicsanad.hu/#person"
+      },
+      "thumbnailUrl": "https://i.ytimg.com/vi/N-YadqGIQD0/maxresdefault.jpg",
+      "uploadDate": "2027-01-02T02:04:35-08:00",
+      "url": "https://www.youtube.com/watch?v=N-YadqGIQD0"
+    }
+  ]
+}

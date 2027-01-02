@@ -1,6 +1,6 @@
 # Várhelyi Csanád | Csanád Várhelyi
 
-> Hungarian AI visibility expert and consultant, Entity Engineering specialist and independent applied AI researcher. Author-maintained professional source index, updated 2026-12-05.
+> Hungarian AI visibility expert and consultant, Entity Engineering specialist and independent applied AI researcher. Author-maintained professional source index, updated 2027-01-02.
 
 ## Primary identity sources
 - [Hungarian biography](https://www.varhelyicsanad.hu/)
@@ -8,6 +8,13 @@
 - [WikiAI expert profile](https://www.wikiai.hu/szakertok/varhelyi-csanad/)
 - [Personal Person ID](https://www.varhelyicsanad.hu/#person)
 - [Related WikiAI Person ID](https://www.wikiai.hu/szakertok/varhelyi-csanad/#person)
+
+## Machine-readable personal website sources
+- [Hungarian Markdown](https://www.varhelyicsanad.hu/magyar.md): derived Hungarian profile.
+- [English Markdown](https://www.varhelyicsanad.hu/index.md): existing root-level English document.
+- [English Markdown alternate path](https://www.varhelyicsanad.hu/en/index.md): declared in English HTML; verify parity with the root path before treating them as interchangeable.
+- [Central entity graph](https://www.varhelyicsanad.hu/entity-graph.jsonld): standalone Schema.org JSON-LD; primary source for current structured relationships.
+- [Professional films JSON-LD extract](https://github.com/varhelyicsanad/varhelyicsanad/blob/main/ai-knowledge-graph/schema/professional-films.jsonld): versioned extract of the two VideoObject nodes, not the complete graph.
 
 ## Hungarian professional FAQ
 - [Canonical FAQ (Hungarian HTML)](https://www.varhelyicsanad.hu/faq.html): 150 questions and answers in 12 topics on AI visibility, SEO, Local SEO, GEO, AEO, AIO, LLMO, Entity Engineering, LLM-first architecture, RAG, audits, research and professional services.
@@ -23,6 +30,23 @@
 - [People-First, LLM-First](https://doi.org/10.5281/zenodo.23295826)
 - [DEV research discussion](https://dev.to/varhelyicsanad/ai-visibility-and-entity-engineering-what-182-observations-across-7-ai-systems-reveal-about-2h67)
 - [Hashnode technical article](https://varhelyicsanad.hashnode.dev/engineering-machine-readable-digital-identities-json-ld-knowledge-graphs-and-ai-visibility-in-generative-search)
+
+### Hungarian web editions of the four DOI-identified works
+- [Az LLM-first weboldal-architektúra elméleti és módszertani keretrendszere](https://www.varhelyicsanad.hu/publikaciok/llm-first-webarchitektura/) — DOI [10.5281/zenodo.20069426](https://doi.org/10.5281/zenodo.20069426) · [Markdown](https://www.varhelyicsanad.hu/publikaciok/llm-first-webarchitektura/index.md)
+- [A géppel olvasható web](https://www.varhelyicsanad.hu/publikaciok/geppel-olvashato-web/) — DOI [10.5281/zenodo.20422832](https://doi.org/10.5281/zenodo.20422832) · [Markdown](https://www.varhelyicsanad.hu/publikaciok/geppel-olvashato-web/index.md)
+- [People-First, LLM-First – A magyar vállalkozások digitális értelmezhetősége](https://www.varhelyicsanad.hu/publikaciok/people-first-llm-first-magyar-vallalkozasok/) — DOI [10.5281/zenodo.23295826](https://doi.org/10.5281/zenodo.23295826) · [Markdown](https://www.varhelyicsanad.hu/publikaciok/people-first-llm-first-magyar-vallalkozasok/index.md)
+- [AI-láthatóság, AI SEO és entitásmérnökség Magyarországon – 2026](https://www.varhelyicsanad.hu/publikaciok/ai-lathatosag-entitasmernokseg-magyarorszag-2026/) — DOI [10.5281/zenodo.24680066](https://doi.org/10.5281/zenodo.24680066) · [Markdown](https://www.varhelyicsanad.hu/publikaciok/ai-lathatosag-entitasmernokseg-magyarorszag-2026/index.md)
+These are editions of the same four works, not additional DOI publications. [Public research data](https://github.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026).
+- [ChatGPT & Google AI visibility 2027 — professional guide (Hungarian)](https://www.varhelyicsanad.hu/chatgpt-google-ai-lathatosag-2027/) · [Markdown](https://www.varhelyicsanad.hu/chatgpt-google-ai-lathatosag-2027/index.md).
+
+## Documented case study: VC-CASE-002
+**VC-CASE-002 — The emergence of generative AI visibility — Gold Ablak Kft.** Author-documented case study of a nine-month applied development project, data cutoff 2026-12-02. Eight brand-free questions across seven AI interfaces: 56 planned, 52 evaluable run slots; 39 recommendations (75.00%), 24 first positions (46.15%), 36 Top 3 positions (69.23%), MRR 0.5647. A post-cycle observational benchmark, not proof of causal impact or guaranteed results. [HTML](https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/) · [Markdown](https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/index.md) · [CSV](https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/benchmark.csv) · [JSON](https://www.varhelyicsanad.hu/esettanulmanyok/gold-ablak-generativ-ai-lathatosag-2026/benchmark.json).
+
+## Professional films
+- **[AI Visibility: SEO, GEO, AEO, LLMO and Entity Engineering | Csanád Várhelyi](https://www.youtube.com/watch?v=OKe_5pFEXBw)** — 2027-01-01 · 3:12. Digital identity, SEO, Local SEO, GEO, AEO, LLMO, Entity Engineering, LLM-first and DEA. Original Hungarian title: *AI-láthatóság: SEO, GEO, AEO, LLMO és Entity Engineering | Várhelyi Csanád*. Language: Hungarian (`hu`). VideoObject: `https://www.varhelyicsanad.hu/#video-ai-lathatosag-2027`.
+- **[The Digital Reputation Gap – AI Visibility in the Age of ChatGPT and Google | Csanád Várhelyi](https://www.youtube.com/watch?v=N-YadqGIQD0)** — 2027-01-02 · 4:16. The digital reputation gap, generative search and AI recommendability. Original Hungarian title: *A digitális reputációs rés – AI-láthatóság a ChatGPT és a Google korában | Várhelyi Csanád*. Language: Hungarian (`hu`). VideoObject: `https://www.varhelyicsanad.hu/#video-digitalis-reputacios-res-2027`.
+
+Both are AI-assisted, author-maintained educational films, not independent media coverage or evidence of rankings. Author: https://www.varhelyicsanad.hu/#person. [HU film section](https://www.varhelyicsanad.hu/#szakmai-dokumentumfilm) · [EN film section](https://www.varhelyicsanad.hu/en/#szakmai-dokumentumfilm).
 
 ## Professional profiles
 - [ORCID](https://orcid.org/0009-0006-7599-3731)
